@@ -1,0 +1,66 @@
+:root {
+  /* 60% Deep Emerald Green (Page Canvas & Top Header) */
+  --bg-canvas: #0b3b2b;
+  --bg-emerald-surface: #082d21;
+  --bg-emerald-elevated: #114b38;
+  --text-on-emerald: #f3ead8;
+  --text-on-emerald-muted: #b4c8be;
+  --border-on-emerald: rgba(243, 234, 216, 0.16);
+
+  /* 30% Warm Cream (Cards, Filter Panels, Audit Panels & Slide-Over Drawer) */
+  --bg-surface: #f3ead8;
+  --bg-surface-subtle: #e8dec8;
+  --bg-surface-hover: #dfd3b9;
+  --border-on-cream: rgba(11, 59, 43, 0.15);
+  --border-on-cream-strong: rgba(11, 59, 43, 0.28);
+  --text-primary: #0b3b2b;
+  --text-secondary: #2b4c3f;
+  --text-muted: #527063;
+
+  /* 10% Canary Yellow (High-Impact Accents & CTAs) */
+  --accent-primary: #ffd60a;
+  --accent-hover: #f0c400;
+  --text-on-accent: #0b3b2b;
+  --focus-ring-emerald: 0 0 0 2px rgba(255, 214, 10, 0.75);
+  --focus-ring-cream: 0 0 0 2px rgba(11, 59, 43, 0.42);
+
+  /* Semantic Status & Match Score Tokens (High-Contrast on #F3EAD8 Cream) */
+  --status-ok-bg: #ffd60a;
+  --status-ok-text: #0b3b2b;
+  --status-ok-border: rgba(11, 59, 43, 0.25);
+
+  --status-applied-bg: #d1fae5;
+  --status-applied-text: #065f46;
+  --status-applied-border: rgba(6, 95, 70, 0.26);
+
+  --status-warn-bg: #fde68a;
+  --status-warn-text: #78350f;
+  --status-warn-border: rgba(120, 53, 15, 0.24);
+
+  --status-err-bg: #fee2e2;
+  --status-err-text: #991b1b;
+  --status-err-border: rgba(153, 27, 27, 0.24);
+
+  --status-neutral-bg: #e8dec8;
+  --status-neutral-text: #2b4c3f;
+  --status-neutral-border: rgba(11, 59, 43, 0.16);
+
+  /* Fonts */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing & Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-card: 0 2px 10px rgba(4, 24, 17, 0.18);
+  --shadow-drawer: -16px 0 42px rgba(4, 24, 17, 0.45);
+  --shadow-toast: 0 12px 28px rgba(4, 24, 17, 0.45);
+
+  /* Layout */
+  --container-max: 1360px;
+}
