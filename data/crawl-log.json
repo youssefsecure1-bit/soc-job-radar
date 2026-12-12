@@ -1,7 +1,209 @@
 {
-  "lastUpdated": "2026-12-12T17:22:14.194Z",
+  "lastUpdated": "2026-12-12T19:01:56.583Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-12T18-58-51-487Z",
+      "startedAt": "2026-12-12T18:58:51.487Z",
+      "finishedAt": "2026-12-12T19:01:50.015Z",
+      "windowDays": 3,
+      "newVerified": 1,
+      "newRaw": 4,
+      "notes": "3-day window sweep 2026-12-12: 1 verified (Deloitte Tech Assurance Associate, Saudi, grc-infosec, date not shown) and 4 raw hits. Egypt/Arab SOC L1 fresh listings were almost all duplicates of the first sweep, senior/L2/L3, nationals-only, or GIU-student-only; remote SOC L1 remained US/UK/EU/India-restricted except UnderDefense with unconfirmed Egypt eligibility. No listing explicitly offered visa/relocation.",
+      "githubStatus": "GitHub commit pending: saveSweepResults called first per workflow; exportData + push to main and recordGithubSync follow immediately.",
+      "sources": [
+        {
+          "source": "GitHub repo data",
+          "method": "browser",
+          "urlOrQuery": "https://raw.githubusercontent.com/youssefsecure1-bit/soc-job-radar/main/data/jobs.json and data/raw-jobs.json",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 32,
+          "eligibleFound": 0,
+          "notes": "Dedupe baseline: 17 verified + 15 raw already known; all skipped."
+        },
+        {
+          "source": "Bayt Egypt / general web Egypt SOC",
+          "method": "search",
+          "urlOrQuery": "\"SOC Analyst\" Tier 1 OR L1 Egypt Cairo job December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Only known Al Ahly Momkn and TIS listings plus senior/manager roles; Money Fellows internship restricted to graduating GIU students."
+        },
+        {
+          "source": "Wuzzuf",
+          "method": "search",
+          "urlOrQuery": "site:wuzzuf.net SOC analyst OR cybersecurity junior Egypt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 6,
+          "eligibleFound": 0,
+          "notes": "Only Middle SOC Engineer L2 (2-4 years, excluded) and stale/non-job pages."
+        },
+        {
+          "source": "Bayt",
+          "method": "search",
+          "urlOrQuery": "site:bayt.com Egypt \"SOC Analyst\" OR \"cyber security\" junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "Known Al Ahly Momkn/TIS/MedNet/RATP GRC only; rest senior/lead."
+        },
+        {
+          "source": "LinkedIn",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs SOC Analyst L1 Egypt OR Saudi OR UAE junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Similar-jobs mentions: Link Datacenter Soc Analyst Cairo 2 days ago and DXC Cybersecurity Associate Fresh Graduate Riyadh 4 days ago, but no direct job URLs exposed in search results; SOC Lead/L3 roles excluded."
+        },
+        {
+          "source": "General web Gulf SOC",
+          "method": "search",
+          "urlOrQuery": "\"Junior SOC Analyst\" Saudi Arabia OR UAE OR Qatar OR Jordan December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 2,
+          "notes": "Talentmate Dubai associate (raw, unnamed employer) and The Elite Job STC Tier 1 (raw, aggregator). SITA Amman known; Emirati/Saudi-national-only and 3+ year roles excluded."
+        },
+        {
+          "source": "Indeed",
+          "method": "search",
+          "urlOrQuery": "site:indeed.com Egypt SOC analyst OR cybersecurity junior Cairo",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 14,
+          "eligibleFound": 0,
+          "notes": "No eligible Egypt junior SOC; Qatar L1 required 3 years/QID, Nigeria hybrid excluded."
+        },
+        {
+          "source": "Glassdoor",
+          "method": "search",
+          "urlOrQuery": "site:glassdoor.com SOC analyst Cairo Egypt junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Cyber Force junior role already known/expired mirror; rest senior, expired or off-track."
+        },
+        {
+          "source": "Forasna",
+          "method": "search",
+          "urlOrQuery": "site:forasna.com cybersecurity OR \"IT support\" OR SOC Egypt",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 0,
+          "eligibleFound": 0,
+          "notes": "No results returned."
+        },
+        {
+          "source": "GulfTalent",
+          "method": "search",
+          "urlOrQuery": "site:gulftalent.com SOC analyst tier 1 OR junior cybersecurity Saudi UAE",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 1,
+          "notes": "IBM Tier 1 already known; Deloitte Tech Assurance Associate verified from opened page; Aramco/Accenture roles senior/lead/L2/L3 excluded."
+        },
+        {
+          "source": "Naukrigulf",
+          "method": "search",
+          "urlOrQuery": "site:naukrigulf.com \"SOC Analyst\" 0-1 OR 0-2 years Egypt OR Saudi OR UAE",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 20,
+          "eligibleFound": 0,
+          "notes": "Listings mostly 3+ years, L2/L3/senior, Saudi-national, or already known (ZainTech, VAM, IT-Security C&T)."
+        },
+        {
+          "source": "General web remote SOC",
+          "method": "search",
+          "urlOrQuery": "remote \"SOC Analyst\" L1 OR junior worldwide EMEA job December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 1,
+          "notes": "UnderDefense L1 opened on official site (raw: Egypt eligibility unconfirmed). Owens & Minor India, Eye Security German/Dutch, SonicWall Ireland excluded."
+        },
+        {
+          "source": "Himalayas",
+          "method": "search",
+          "urlOrQuery": "site:himalayas.app security analyst OR SOC remote junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 6,
+          "eligibleFound": 0,
+          "notes": "All US-only, India, or Philippines/Spanish-restricted."
+        },
+        {
+          "source": "Remotive / Remote OK / We Work Remotely",
+          "method": "search",
+          "urlOrQuery": "site:remotive.com OR site:remoteok.com OR site:weworkremotely.com security analyst SOC (plus separate Remote OK and WWR queries)",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 16,
+          "eligibleFound": 0,
+          "notes": "Fresh roles were USA-only (ECS, Epiq, Quanta), senior/lead, or 5+ years."
+        },
+        {
+          "source": "Wellfound",
+          "method": "search",
+          "urlOrQuery": "site:wellfound.com security analyst OR SOC remote junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 5,
+          "eligibleFound": 0,
+          "notes": "CrowdStrike PST/MST and San Antonio, HUMAN PST-domiciled; Alpaca GRC dated 2026-11-10 outside window."
+        },
+        {
+          "source": "Working Nomads",
+          "method": "search",
+          "urlOrQuery": "site:workingnomads.com security analyst OR SOC",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Expired, senior, or US/UK entry-level only."
+        },
+        {
+          "source": "ATS portals (Greenhouse/Lever/Workable/SmartRecruiters)",
+          "method": "search",
+          "urlOrQuery": "site:boards.greenhouse.io OR site:jobs.lever.co OR site:apply.workable.com SOC analyst junior Egypt OR remote EMEA; site:jobs.smartrecruiters.com SOC analyst junior Egypt OR Saudi OR UAE OR Jordan",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 25,
+          "eligibleFound": 0,
+          "notes": "SmartRecruiters hits known IT-Security C&T Amman/KSA, Saudi-national CTI, L2 roles; Lever/Workable hits off-track."
+        },
+        {
+          "source": "MSSP direct search",
+          "method": "search",
+          "urlOrQuery": "Help AG OR Cipher OR CyberKnight OR ZainTech OR sirar SOC analyst L1 junior job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 13,
+          "eligibleFound": 0,
+          "notes": "ZainTech Tier 1 already known (Nov 11); sirar listing stale Oct 2025; no fresh Help AG/Cipher/CyberKnight junior roles."
+        },
+        {
+          "source": "Fallback tracks web",
+          "method": "search",
+          "urlOrQuery": "\"IT Support\" OR \"Help Desk\" fresh graduate Cairo Egypt job December 2026 CCNA; \"NOC Engineer\" junior Cairo Egypt OR \"junior GRC\" Egypt Saudi UAE job December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 1,
+          "notes": "CXperts help desk raw (Dec 4). Arrow VMware L1 already known; BARQ NOC closed Nov 25; Qsource/Mobi NOC stale Oct; egjobank help desk published June 2026."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-12T16-09-55-877Z",
       "startedAt": "2026-12-12T16:09:55.877Z",

@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-12T17:22:14.194Z",
-  "sweep_id": "sweep-2026-12-12T16-09-55-877Z",
-  "total_count": 15,
+  "updated_at": "2026-12-12T19:01:56.583Z",
+  "sweep_id": "sweep-2026-12-12T18-58-51-487Z",
+  "total_count": 19,
   "jobs": [
+    {
+      "id": "talentmate-associate-security-analyst-dubai-raw",
+      "title": "Associate / Junior Security Analyst",
+      "company": "",
+      "location": "Dubai, UAE",
+      "source": "Talentmate",
+      "url": "https://www.talentmate.com/jobs/uae/dubai/associate-security-analyst/2609-57326-2",
+      "roleTrack": "soc-l1",
+      "postedDate": null,
+      "discoveredAt": "2026-12-12T19:01:50.015Z",
+      "snippet": "Entry-level Dubai SOC/SIEM triage role, fresh graduates eligible, Sentinel/Defender, Linux, Wireshark and ISO 27001 preferred, Arabic an advantage. Employer unnamed on Talentmate and no posting date shown, so verify employer and visa path before applying."
+    },
+    {
+      "id": "stc-tier-1-soc-analyst-riyadh-theelitejob-raw",
+      "title": "Tier 1 SOC Cybersecurity Operations Analyst",
+      "company": "STC",
+      "location": "Riyadh, Saudi Arabia",
+      "source": "The Elite Job",
+      "url": "https://www.theelitejob.com/us/job/2822/tier-1-soc-cybersecurity-operations-analyst",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-12",
+      "discoveredAt": "2026-12-12T19:01:50.015Z",
+      "snippet": "Aggregator listing dated 2026-12-12 claiming STC Enterprise Cyber Defense Tier 1 SOC in Riyadh, onsite, QRadar/Splunk, SAR 14,000-22,000. No experience requirements and no direct STC apply link shown; verify on official STC careers before trusting."
+    },
+    {
+      "id": "underdefense-soc-analyst-l1-remote-raw",
+      "title": "SOC Analyst (L1)",
+      "company": "UnderDefense",
+      "location": "Remote/Office",
+      "source": "UnderDefense careers",
+      "url": "https://underdefense.com/services/soc-analyst-l1/",
+      "roleTrack": "soc-l1",
+      "postedDate": null,
+      "discoveredAt": "2026-12-12T19:01:50.015Z",
+      "snippet": "Remote/office 24/7 SOC L1, Splunk/Sentinel/Elastic familiarity, practical SOC experience, no years minimum and no country restriction stated. Mirror said posted about 6 days before 2026-12-12; Egypt eligibility not explicitly confirmed."
+    },
+    {
+      "id": "cxperts-it-help-desk-cairo-linkedin-raw",
+      "title": "IT Help Desk",
+      "company": "CXperts",
+      "location": "Downtown Cairo, Egypt",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/posts/ahmed-hussien-41a7b6217_were-hiring-it-help-desk-cxperts-love-activity-7534585472690479104-eClq",
+      "roleTrack": "it-support",
+      "postedDate": "2026-12-04",
+      "discoveredAt": "2026-12-12T19:01:50.015Z",
+      "snippet": "0-1 year IT Help Desk, Mall El Boustan Downtown Cairo, rotational/overnight shifts, salary stated as 11K in post. Published 2026-12-04, just outside the 3-day window; apply by email per post."
+    },
     {
       "id": "barq-systems-soc-analyst-tier-1-linkedin-raw",
       "title": "SOC Analyst - Tier 1",

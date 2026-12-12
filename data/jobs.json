@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-12T17:22:14.194Z",
+  "lastUpdated": "2026-12-12T19:01:56.583Z",
   "runSummary": {
-    "totalJobs": 17,
-    "newAddedToday": 17,
+    "totalJobs": 18,
+    "newAddedToday": 18,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -26,9 +26,15 @@
       "Greenhouse ATS",
       "General web remote",
       "Fallback tracks web",
-      "GitHub repo data"
+      "GitHub repo data",
+      "Bayt Egypt / general web Egypt SOC",
+      "Bayt",
+      "Indeed",
+      "General web remote SOC",
+      "Remotive / Remote OK / We Work Remotely",
+      "ATS portals (Greenhouse/Lever/Workable/SmartRecruiters)"
     ],
-    "notes": "First sweep (30-day window, wider for a few still-live listings flagged in gaps). Egypt SOC L1 strongest: Al Ahly Momkn, Premier Maadi, Fixed Solutions Wazuh. Gulf: IBM Riyadh fresh-grad Tier 1 and Cigna Riyadh stand out; no listing explicitly offered visa/relocation, so all visaRelocation=false. Remote-worldwide SOC L1 open to Egypt was essentially empty (US/UK/EU/India-restricted); only a work-from-anywhere internship verified. Wuzzuf/Forasna/Indeed Egypt yielded no eligible junior SOC roles."
+    "notes": "3-day window sweep 2026-12-12: 1 verified (Deloitte Tech Assurance Associate, Saudi, grc-infosec, date not shown) and 4 raw hits. Egypt/Arab SOC L1 fresh listings were almost all duplicates of the first sweep, senior/L2/L3, nationals-only, or GIU-student-only; remote SOC L1 remained US/UK/EU/India-restricted except UnderDefense with unconfirmed Egypt eligibility. No listing explicitly offered visa/relocation."
   },
   "jobs": [
     {
@@ -661,6 +667,46 @@
         "Service desk rather than SOC track"
       ],
       "coverLetter": "Dear Capgemini hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Associate Service Desk Analyst role. First-line support draws on exactly the foundations I have built: Windows and Active Directory administration including account and access tasks, Linux familiarity, and CCNA-level networking across TCP/IP, DNS, routing and switching for network and VPN troubleshooting. My security training, CEH, HCIA-Security and DEPI incident response, adds careful identity verification habits around password resets and access requests, plus clear ticket documentation and calm communication with users under SLA pressure. I am comfortable supporting users by phone, email and chat in English and Arabic, and I learn new tooling quickly, including Microsoft 365 administration tasks. Starting at Capgemini's Cairo service desk would give me structured IT operations experience inside a global organisation while I continue developing toward security operations. I would welcome an interview to discuss my availability for onsite work and shifts. Thank you for considering my application.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "deloitte-associate-tech-assurance-gulftalent",
+      "title": "Associate - Tech Assurance",
+      "company": "Deloitte & Touche (M.E.)",
+      "location": "Saudi Arabia",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/saudi-arabia/jobs/associate-640960",
+      "postedDate": null,
+      "discoveredAt": "2026-12-12T19:01:50.015Z",
+      "experience": "1-2 years IT audit, IT risk or IT assurance",
+      "requirements": [
+        "Bachelor's in Information Systems, Computer Science, Accounting or related field",
+        "1-2 years IT audit / IT risk / IT assurance experience",
+        "Pursuing or planning CISA, CPA, CIA or CISSP",
+        "GITC/ITAC control testing, SOC 1/SOC 2 and SOX support",
+        "English required, Arabic a plus; travel within Middle East"
+      ],
+      "description": "Tech Assurance Associate in Saudi Arabia (any nationality): risk-based assessments and control testing (GITC/ITAC), SOC 1/SOC 2 third-party assurance, SOX IT controls, IT infrastructure/ERP testing, remediation plans and client deliverables.",
+      "matchScore": 66,
+      "matchReasons": [
+        "Any-nationality Saudi role open to relocation from Egypt",
+        "ISO 27001/GRC fundamentals and IT risk coursework align with control testing",
+        "Cybersecurity degree plus CEH/CCNA/HCIA-Security give technical IT-controls grounding",
+        "Arabic plus English matches the language profile"
+      ],
+      "gaps": [
+        "Asks 1-2 years IT audit/assurance; my experience is SOC labs and training, not audit engagements",
+        "No CISA/CPA/CIA in progress yet",
+        "Posting date and workplace type not shown on GulfTalent page; no visa/relocation mentioned"
+      ],
+      "coverLetter": "Dear Deloitte Middle East hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Associate role in Tech Assurance in Saudi Arabia. My background is technical security with a governance layer: alongside hands-on SOC lab work in Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, I have studied ISO 27001, IT risk and compliance fundamentals, which is what draws me to control testing and assurance work. I hold CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, and I work across Linux, Windows and Active Directory, networking and firewalls, so I can understand the IT environments behind GITC and ITAC controls rather than testing them in the abstract. I am honest that my experience so far is training and lab based rather than audit engagements, and I do not yet hold CISA, but I am prepared to pursue it and to learn Deloitte methodology quickly. I am willing to relocate to Saudi Arabia and travel within the Middle East for engagements, and I write and speak Arabic and English. I would welcome the chance to discuss how my technical grounding can contribute to your Tech Assurance team. Thank you for your consideration.",
       "salary": "",
       "status": "new"
     }
