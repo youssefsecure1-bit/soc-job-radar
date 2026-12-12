@@ -1,10 +1,668 @@
 {
-  "lastUpdated": "",
+  "lastUpdated": "2026-12-12T17:22:14.194Z",
   "runSummary": {
-    "totalJobs": 0,
-    "newAddedToday": 0,
-    "sourcesChecked": [],
-    "notes": ""
+    "totalJobs": 17,
+    "newAddedToday": 17,
+    "sourcesChecked": [
+      "Wuzzuf",
+      "Forasna",
+      "Bayt Egypt",
+      "LinkedIn",
+      "Indeed Egypt",
+      "Glassdoor",
+      "General web Egypt SOC",
+      "GulfTalent",
+      "Naukrigulf",
+      "Bayt Gulf",
+      "General web Gulf SOC",
+      "MSSP direct search",
+      "SmartRecruiters ATS",
+      "Remote OK",
+      "We Work Remotely",
+      "Remotive",
+      "Himalayas",
+      "Working Nomads",
+      "Wellfound",
+      "Greenhouse ATS",
+      "General web remote",
+      "Fallback tracks web",
+      "GitHub repo data"
+    ],
+    "notes": "First sweep (30-day window, wider for a few still-live listings flagged in gaps). Egypt SOC L1 strongest: Al Ahly Momkn, Premier Maadi, Fixed Solutions Wazuh. Gulf: IBM Riyadh fresh-grad Tier 1 and Cigna Riyadh stand out; no listing explicitly offered visa/relocation, so all visaRelocation=false. Remote-worldwide SOC L1 open to Egypt was essentially empty (US/UK/EU/India-restricted); only a work-from-anywhere internship verified. Wuzzuf/Forasna/Indeed Egypt yielded no eligible junior SOC roles."
   },
-  "jobs": []
+  "jobs": [
+    {
+      "id": "ibm-middle-east-soc-tier-1-analyst-gulftalent",
+      "title": "SOC Tier 1 Analyst",
+      "company": "IBM Middle East",
+      "location": "Riyadh",
+      "country": "Saudi Arabia",
+      "workplaceType": "onsite",
+      "seniority": "fresh-grad",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/saudi-arabia/jobs/soc-tier-1-analyst-397794",
+      "postedDate": "2026-11-25",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "0-2 years security experience; recent/fresh graduate",
+      "requirements": [
+        "Fresh graduate in Computer Science, Engineering or Information Systems",
+        "Focus in at least two of network security, infrastructure security, cloud security, analysis",
+        "Preferred: SIEM, log management, SOAR, firewalls/IPS, EDR, NDR, basic programming"
+      ],
+      "description": "IBM Security KSA SOC Delivery Center in Riyadh, 24x7 shifts: classify alerts as incidents, analyse attack method, actor and impact, incident handling support, rule-tuning recommendations, lessons-learned workshops. Any nationality.",
+      "matchScore": 93,
+      "matchReasons": [
+        "Explicit fresh-graduate 0-2 year Tier 1 role, any nationality",
+        "SIEM, log management, firewall/IPS overlap; QRadar is an IBM platform in my stack",
+        "Network security plus infrastructure focus matches CEH, CCNA, HCIA-Security",
+        "Open to relocation to Saudi Arabia"
+      ],
+      "gaps": [
+        "No visa or relocation assistance mentioned; sponsorship must be confirmed",
+        "SOAR, EDR and NDR depth is limited; OT/ICS not in my profile"
+      ],
+      "coverLetter": "Dear IBM Middle East hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the SOC Tier 1 Analyst role in IBM Security's KSA SOC Delivery Center in Riyadh. This role matches my profile closely: I am a fresh graduate with hands-on SOC lab experience in alert triage, log analysis and incident escalation across IBM QRadar, Splunk, Wazuh, Microsoft Sentinel and Elastic SIEM. QRadar in particular is part of my core stack, which I hope is relevant to an IBM delivery center. My certifications, CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP, plus DEPI incident response training, cover the network security and infrastructure focus you ask for, and I work across Linux and Windows/Active Directory with strong TCP/IP and DNS fundamentals. I am willing to relocate to Riyadh and to work 24x7 rotational shifts, and I value the structured training and lessons-learned culture described in the posting. I would be honoured to start my SOC career with IBM and to discuss my fit further. Thank you for your consideration.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "fixed-solutions-soc-analyst-tier-1-careers-sh",
+      "title": "SOC Analyst Tier 1 (Wazuh Experience Required)",
+      "company": "Fixed Solutions",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-grad",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "careers.sh",
+      "applyUrl": "https://careers.sh/en/company/fixed-solutions/jobs/536809",
+      "postedDate": "2026-11-22",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "0-1 year in cybersecurity or related IT role",
+      "requirements": [
+        "Bachelor's in IT, Computer Science or related field",
+        "Wazuh experience required",
+        "Basic computers, networks and operating systems knowledge",
+        "Certification in incident response, digital forensics, threat hunting or malware analysis",
+        "Attention to detail, communication, work under pressure"
+      ],
+      "description": "SOC Level 1 monitoring of security systems, alerts and dashboards; first-level triage, identifying suspicious activity, escalating confirmed issues, maintaining incident tickets and reports, supporting 24/7 shift operations.",
+      "matchScore": 92,
+      "matchReasons": [
+        "Wazuh is explicitly in my SIEM stack alongside Splunk, QRadar, Sentinel and Elastic",
+        "0-1 year band fits a June 2026 cybersecurity graduate exactly",
+        "DEPI incident response training aligns with the mandatory certification areas",
+        "Cairo-based, no relocation barrier"
+      ],
+      "gaps": [
+        "Mandatory certification area is specific; my DEPI incident response training may need framing against it",
+        "Workplace type not stated; 24/7 shifts required"
+      ],
+      "coverLetter": "Dear Fixed Solutions hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, and I am applying for the SOC Analyst Tier 1 role. The Wazuh requirement is what drew me first: Wazuh is part of my hands-on SIEM stack alongside Splunk, IBM QRadar, Microsoft Sentinel and Elastic SIEM, where I have practised log analysis, alert triage and incident escalation in SOC labs. That maps directly onto your first-level monitoring, dashboard review and incident ticketing workflow. My training includes CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, plus DEPI incident response training, which speaks to your mandatory certification areas and to following investigation procedures carefully under pressure. I also bring Linux and Windows/Active Directory fundamentals and solid networking knowledge across TCP/IP and DNS, which helps when judging whether activity is genuinely suspicious. I am comfortable with rotational and night shifts in a 24/7 operation and with documenting findings clearly for escalation. I would welcome the chance to discuss how my Wazuh and triage experience can contribute to your SOC from day one. Thank you for your consideration.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "al-ahly-momkn-soc-analyst-bayt",
+      "title": "SOC Analyst (Tier 1)",
+      "company": "Al Ahly Momkn",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Bayt",
+      "applyUrl": "https://www.bayt.com/en/egypt/jobs/soc-analyst-75608078/",
+      "postedDate": "2026-12-09",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "1-2 years in a SOC or similar security-focused role",
+      "requirements": [
+        "Bachelor's in Cybersecurity, IT or Computer Science; ITI and NTI graduates preferred",
+        "Networking, operating systems and common threats knowledge",
+        "Security monitoring tools, SIEM platforms, incident response procedures",
+        "CEH preferred but not required"
+      ],
+      "description": "Entry-level Tier 1 SOC in a Cairo fintech: monitor SIEM alerts and suspicious activity, analyse logs for patterns and anomalies, assist detection rules, vulnerability scans, threat intelligence, possible 24/7 coverage.",
+      "matchScore": 90,
+      "matchReasons": [
+        "CEH is named as preferred and I hold it, plus CCNA and HCIA-Security",
+        "SIEM monitoring and log analysis across Splunk, QRadar, Wazuh, Sentinel, Elastic",
+        "Fresh listing dated 2026-12-09 in Cairo",
+        "Fintech SOC is a strong first step in my target track"
+      ],
+      "gaps": [
+        "Asks 1-2 years SOC experience; mine is labs and training rather than a paid SOC seat",
+        "One mirror suggested the employer-board posting may have closed 2026-12-11; Bayt listing was live when checked"
+      ],
+      "coverLetter": "Dear Al Ahly Momkn hiring team, I am Yousef Mohamed Abdelaziz Elewa, a Cairo-based cybersecurity graduate of Arab Open University (June 2026), applying for the SOC Analyst Tier 1 position. Your listing names CEH as preferred, and I hold CEH alongside CBTP, CTIGA, CNSP, HCIA-Security and CCNA, with DEPI incident response training and Microsoft Student SOC foundations. In hands-on SOC labs I have monitored and triaged alerts across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, analysing logs for patterns and anomalies and documenting incidents for escalation, which is the core of this role. My networking background in TCP/IP, DNS, routing and switching, plus Linux and Windows/Active Directory, helps me judge alerts in context rather than in isolation. I understand a fintech SOC demands accuracy, discretion and calm work under 24/7 coverage, and I am prepared for rotational shifts. While my experience so far is training and lab based rather than a paid SOC seat, it is directly relevant and current. I would be glad to discuss how I can contribute to protecting your customers and platforms. Thank you for considering my application.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "outserving-plus-junior-cyber-security-analyst-linkedin",
+      "title": "Junior Cyber Security Analyst",
+      "company": "Outserving Plus",
+      "location": "5th Settlement, New Cairo",
+      "country": "Egypt",
+      "workplaceType": "hybrid",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/posts/youmna-mostafa-alam-el-din-7a5634319_copied-activity-7524211561553559552-oZZk",
+      "postedDate": "2026-11-05",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "0-2 years in IT or Cyber Security",
+      "requirements": [
+        "0-2 years IT or Cyber Security",
+        "Windows, Linux, TCP/IP, networking, cloud concepts",
+        "EDR, firewalls, antivirus, vulnerability scanners familiarity",
+        "Security+, CEH or CCST a plus"
+      ],
+      "description": "Hybrid junior role in New Cairo: monitor security alerts and incidents using SIEM, EDR and firewall tools, support vulnerability scanning and patching, manage access permissions, join initial investigations.",
+      "matchScore": 88,
+      "matchReasons": [
+        "0-2 year band and CEH named as a plus; I hold CEH and CCNA",
+        "SIEM, firewall and IDS/IPS experience matches the toolset",
+        "Hybrid in New Cairo, easily reachable from Cairo"
+      ],
+      "gaps": [
+        "Posted 2026-11-05, slightly outside the 30-day window; confirm still open",
+        "EDR-specific hands-on depth is limited"
+      ],
+      "coverLetter": "Dear Outserving Plus hiring team, I am Yousef Mohamed Abdelaziz Elewa, a Cairo-based cybersecurity graduate of Arab Open University (June 2026), applying for the Junior Cyber Security Analyst role in New Cairo. The 0-2 year scope fits my profile well, and I hold CEH, which your listing names as a plus, alongside CCNA, HCIA-Security, CBTP, CTIGA and CNSP. My hands-on work spans SIEM monitoring and alert triage in Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic, plus firewall and IDS/IPS concepts across FortiGate, pfSense and Palo Alto, which aligns with your SIEM, EDR and firewall monitoring duties. I also bring Linux and Windows/Active Directory administration, TCP/IP and DNS networking, and DEPI incident response training for those initial investigations. Supporting vulnerability scanning, patching follow-up and access permission reviews is exactly the kind of broad junior security work I want to grow in. The hybrid arrangement in the 5th Settlement works well for me. I would welcome an interview to discuss how I can contribute to your security operations. Thank you for your consideration.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "cigna-healthcare-cybersecurity-analyst-tanqeeb",
+      "title": "Cybersecurity Analyst",
+      "company": "Cigna Healthcare",
+      "location": "Riyadh",
+      "country": "Saudi Arabia",
+      "workplaceType": "onsite",
+      "seniority": "fresh-grad",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "TanQeeb",
+      "applyUrl": "https://saudi.tanqeeb.com/jobs-in-saudi/all/jobs/021436008.html",
+      "postedDate": "2026-11-20",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "No experience required; 0-1 years in mirrors",
+      "requirements": [
+        "Bachelor's in IT, Cybersecurity or Computer Science",
+        "Hands-on SOC/SIEM triage, threat intelligence or vulnerability management exposure",
+        "Security+ or equivalent certification",
+        "MITRE ATT&CK, networking, scripting and Nmap familiarity",
+        "Bilingual Arabic and English; willing to relocate to Riyadh"
+      ],
+      "description": "Information Protection team in Riyadh across security operations, threat intelligence and governance: SIEM alert triage with an MSSP, threat briefs and IOCs, security awareness and phishing simulations, vulnerability triage, KSA regulatory compliance support.",
+      "matchScore": 87,
+      "matchReasons": [
+        "No-experience-required band with SIEM triage at its core",
+        "Bilingual Arabic/English and willing to relocate to Riyadh",
+        "CEH plus ISO 27001/GRC fundamentals cover both operations and compliance sides",
+        "Splunk, QRadar, Wazuh, Sentinel stack for MSSP coordination"
+      ],
+      "gaps": [
+        "Security+ not held; CEH offered as equivalent",
+        "SAMA, NCA and IA regulatory experience and phishing-simulation tooling are new areas",
+        "No relocation assistance stated"
+      ],
+      "coverLetter": "Dear Cigna Healthcare hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Cybersecurity Analyst role in Riyadh. The blend of security operations, threat intelligence and governance in your Information Protection team is exactly where I want to build my career. I bring hands-on SIEM alert triage and log analysis across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic, DEPI incident response training, and certifications including CEH, CCNA and HCIA-Security. I also have ISO 27001 and IT risk fundamentals, which support the control-evidence and compliance work for KSA mandates, and I am bilingual in Arabic and English, useful for awareness content and stakeholder reporting. I am willing to relocate to Riyadh and eager to learn the SAMA and NCA frameworks and phishing-simulation tooling on the job. Working closely with your MSSP and enterprise teams in a regulated healthcare environment would be a strong start, and I would bring careful triage, clear writing and genuine enthusiasm. Thank you for considering my application; I would welcome an interview.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "orange-business-l1-network-security-engineer-techny",
+      "title": "L1 Network and Security Engineer",
+      "company": "Orange Business",
+      "location": "Heliopolis, Cairo",
+      "country": "Egypt",
+      "workplaceType": "hybrid",
+      "seniority": "fresh-junior",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Techny",
+      "applyUrl": "https://techny.dev/jobs/l1-network-and-security-engineer-orange-ec2631",
+      "postedDate": "2026-11-25",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "1-2 years IT",
+      "requirements": [
+        "B.Sc. Engineering, Telecom or Computer Science",
+        "CCNA a plus",
+        "DNS, DHCP, switching and routing",
+        "Firewalls, proxies, IPS, AD; FortiGate, Check Point, Palo Alto preferred; English fluency"
+      ],
+      "description": "Hybrid L1 first point of contact in Cairo: incident logging, troubleshooting and escalation within SLA; DNS/DHCP, L2-L3 switching and routing; firewalls, proxies, IPS and Active Directory preferred.",
+      "matchScore": 85,
+      "matchReasons": [
+        "CCNA held, plus CEH and HCIA-Security",
+        "FortiGate, pfSense and Palo Alto firewall familiarity; IDS/IPS and AD in stack",
+        "L1 incident handling mirrors SOC triage; Cairo hybrid"
+      ],
+      "gaps": [
+        "Asks 1-2 years IT experience",
+        "Vendor firewall certifications preferred and not yet held"
+      ],
+      "coverLetter": "Dear Orange Business hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the L1 Network and Security Engineer role in Heliopolis. I hold CCNA, which your listing names as a plus, together with CEH and HCIA-Security, and my networking foundation covers TCP/IP, DNS, DHCP, routing and switching. On the security side I have worked with FortiGate, pfSense and Palo Alto firewall concepts, IDS/IPS, Wireshark and Windows/Active Directory, alongside SIEM alert triage across Splunk, QRadar, Wazuh, Sentinel and Elastic. That blend suits a first point of contact who must log incidents accurately, troubleshoot methodically and escalate within SLA. I communicate clearly in English and Arabic and stay calm under ticket pressure, habits strengthened by DEPI incident response training. A hybrid L1 seat with Orange Business in Cairo would let me grow network security depth inside a major operator environment. I would welcome an interview to discuss my fit. Thank you for your time and consideration.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "zaintech-soc-analyst-tier-1-openedcareer",
+      "title": "SOC Analyst - Tier 1 (Managed SOC)",
+      "company": "ZainTECH",
+      "location": "Kuwait City",
+      "country": "Kuwait",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "OpenedCareer",
+      "applyUrl": "https://openedcareer.com/jobs/27372/soc-analyst-tier-1-managed-soc-zaintech",
+      "postedDate": "2026-11-11",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "Minimum 1 year SOC operations",
+      "requirements": [
+        "Bachelor's in Cybersecurity, InfoSec, Computer Science, IT or Engineering",
+        "Minimum 1 year SOC operations",
+        "SIEM consoles, alert triage, rotating shifts",
+        "Security+ or CEH preferred; networking and OS knowledge"
+      ],
+      "description": "Managed SOC Tier 1 in Kuwait City, 24x7 shift-based: SIEM console monitoring, alert triage and SOC workflow for managed clients.",
+      "matchScore": 84,
+      "matchReasons": [
+        "CEH explicitly preferred and I hold it",
+        "Managed SOC triage matches my SIEM lab workflow",
+        "Open to relocation to Kuwait"
+      ],
+      "gaps": [
+        "1-year SOC minimum versus my lab-based experience",
+        "No visa or relocation assistance mentioned"
+      ],
+      "coverLetter": "Dear ZainTECH hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the SOC Analyst Tier 1 role in your managed SOC in Kuwait City. Your listing prefers CEH, which I hold alongside CCNA, HCIA-Security, CBTP, CTIGA and CNSP, with DEPI incident response training and Microsoft Student SOC foundations. My hands-on practice covers SIEM console monitoring, alert triage, log analysis and escalation across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, supported by Linux, Windows/Active Directory and TCP/IP networking fundamentals. That is the daily rhythm of a managed SOC, and I am comfortable with 24x7 rotational shifts and with documenting incidents clearly for clients and the next shift. I am open to relocating to Kuwait for this opportunity and to growing within ZainTECH's regional security practice. While my SOC experience so far comes from intensive labs and training rather than a paid seat, it is current, relevant and directly transferable. I would welcome the chance to discuss my fit. Thank you for your consideration.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "sita-security-analyst-soc-amman-alibabatrading",
+      "title": "Security Analyst / SOC",
+      "company": "SITA",
+      "location": "Amman",
+      "country": "Jordan",
+      "workplaceType": "hybrid",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Ali Baba Trading",
+      "applyUrl": "https://alibabatrading.jo/en/jobs/external/fc74e36e-8cbe-4fce-9b0d-fff513680811",
+      "postedDate": "2026-12-02",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "1-3 years Security Operations or related",
+      "requirements": [
+        "Bachelor's in IT, Cybersecurity or Computer Science",
+        "Security+, GSEC, CySA+, SC-200 or AZ-900/SC-900",
+        "SIEM preferably Elastic or Splunk; EDR/XDR; ServiceNow",
+        "Windows, Linux, Active Directory, networking"
+      ],
+      "description": "Hybrid SOC analyst in Amman (flex week, up to 2 days WFH): SIEM monitoring preferably Elastic or Splunk, EDR/XDR, playbook-based triage, Windows/Linux/AD and Azure-Entra environment.",
+      "matchScore": 84,
+      "matchReasons": [
+        "Splunk and Elastic are both in my SIEM stack",
+        "Linux, Windows/AD and networking overlap directly",
+        "Hybrid Amman role; open to relocation to Jordan"
+      ],
+      "gaps": [
+        "Named certification list does not include CEH or CCNA",
+        "EDR/XDR and ServiceNow hands-on depth limited; aggregator apply path"
+      ],
+      "coverLetter": "Dear SITA hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Security Analyst SOC role in Amman. Your preference for Elastic or Splunk experience fits my stack well: I have practised alert triage, log analysis and incident escalation across Splunk, Elastic SIEM, IBM QRadar, Wazuh and Microsoft Sentinel in hands-on SOC labs, with DEPI incident response training and Microsoft Student SOC foundations. My certifications include CEH, CCNA and HCIA-Security, and I bring Linux, Windows and Active Directory administration plus TCP/IP and DNS networking, which matches your environment. Playbook-driven triage, careful documentation and clear escalation are exactly the habits I have trained. I am open to relocating to Amman and to the hybrid working pattern, and I am eager to build EDR/XDR and ServiceNow depth within an aviation technology SOC. I would welcome an interview to discuss how my current SIEM experience can contribute to your team's monitoring and response work. Thank you for your time and consideration.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "it-security-ct-soc-analyst-level-1-amman-smartrecruiters",
+      "title": "SOC Analyst - Level 1 - Amman/Jordan",
+      "company": "IT-Security C&T",
+      "location": "Amman",
+      "country": "Jordan",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "SmartRecruiters",
+      "applyUrl": "https://jobs.smartrecruiters.com/ITSecurityCT1/743999949320797-soc-analyst-level-1-amman-jordan",
+      "postedDate": null,
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "1+ years IT/Security operations or SOC",
+      "requirements": [
+        "Bachelor's in IT or Engineering preferred",
+        "1+ years IT/Security operations or SOC",
+        "CCNA, Security+, Linux and Windows security a plus; CEH preferred",
+        "Switches, routers and firewalls knowledge"
+      ],
+      "description": "Full-time 24x7 SOC Level 1 in Amman: SIEM monitoring and incident handling, working with IT teams on vulnerabilities and security initiatives.",
+      "matchScore": 83,
+      "matchReasons": [
+        "CEH preferred and CCNA named; I hold both",
+        "Linux, Windows and SIEM monitoring all in my stack",
+        "Open to relocation to Jordan"
+      ],
+      "gaps": [
+        "1+ year minimum versus lab-based experience",
+        "No posted date or visa/relocation mention on the page"
+      ],
+      "coverLetter": "Dear IT-Security C&T hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the SOC Analyst Level 1 role in Amman. Your requirements read like my training plan: CEH is preferred and I hold it, CCNA is named and I hold that too, alongside HCIA-Security, CBTP, CTIGA and CNSP. My hands-on SOC practice covers SIEM monitoring, alert triage, log analysis and incident handling across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic, with DEPI incident response training behind it. I also bring Linux and Windows security fundamentals and networking knowledge across switches, routers, firewalls, TCP/IP and DNS, which helps when following up incidents with IT teams. I am prepared for 24x7 rotational work and open to relocating to Amman for this opportunity. Joining a specialist security consultancy would be an excellent environment to turn my lab experience into operational craft. I would welcome the opportunity to discuss my application in more detail. Thank you for your time and consideration.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "premier-services-soc-analyst-l1-linkedin",
+      "title": "SOC Analyst L1",
+      "company": "Premier Services",
+      "location": "Maadi, Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/posts/ahmed-hussien-41a7b6217_%D9%81%D8%B1%D8%B5%D8%A9-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-cybersecurity-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D9%83%D9%80-soc-analyst-activity-7533526913894551553-0HAd",
+      "postedDate": "2026-12-01",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "Minimum 1 year",
+      "requirements": [
+        "SOC Analyst L1 experience, minimum 1 year",
+        "Based in or able to work in Maadi, Cairo"
+      ],
+      "description": "SOC Analyst L1 for a multinational IT company in Maadi, Cairo, recruited via Premier Services. Apply by email to the recruiter as stated in the post.",
+      "matchScore": 82,
+      "matchReasons": [
+        "Exact target title and level in Cairo",
+        "Recent post dated 2026-12-01",
+        "SIEM stack: Splunk, QRadar, Wazuh, Sentinel, Elastic with alert triage labs",
+        "CEH, CCNA, HCIA-Security and DEPI incident response training"
+      ],
+      "gaps": [
+        "Post gives almost no technical requirements; end client unnamed",
+        "Minimum 1 year may mean paid SOC experience, which I do not yet have"
+      ],
+      "coverLetter": "Dear Premier Services recruitment team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, and I am applying for the SOC Analyst L1 opportunity in Maadi with your multinational IT client. SOC L1 is my primary target track, and my preparation has been built around it: hands-on labs in Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM covering log analysis, alert triage, incident documentation and escalation, supported by DEPI incident response training and Microsoft Student SOC foundations. My certifications include CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, giving me both security monitoring and the networking depth, TCP/IP, DNS, routing and switching, to interpret alerts properly. I also work comfortably across Linux and Windows/Active Directory environments. I am available for shift-based SOC work in Maadi and keen to bring careful, well-documented first-level analysis to your client's team. I would appreciate the opportunity to discuss my fit in more detail and can share my CV and certification details on request. Thank you for your time and consideration.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "it-security-ct-soc-analyst-level-1-ksa-smartrecruiters",
+      "title": "SOC Analyst - Level 1 - KSA",
+      "company": "IT-Security C&T",
+      "location": "Saudi Arabia",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "SmartRecruiters",
+      "applyUrl": "https://jobs.smartrecruiters.com/ITSecurityCT1/743999985328093-soc-analyst-level-1-ksa",
+      "postedDate": null,
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "1+ years IT/Security operations or SOC",
+      "requirements": [
+        "Bachelor's in IT or Engineering preferred",
+        "1+ years IT/Security operations or SOC",
+        "CCNA, Security+, CEH preferred",
+        "Switches, routers and firewalls knowledge"
+      ],
+      "description": "Full-time 24x7 SOC Level 1 in Saudi Arabia: SIEM monitoring, incident handling, vulnerability scanning support, security initiative follow-up with IT teams.",
+      "matchScore": 81,
+      "matchReasons": [
+        "CEH and CCNA both named and both held",
+        "SIEM triage stack matches the role",
+        "Open to relocation to Saudi Arabia"
+      ],
+      "gaps": [
+        "City not stated; a related Al-Khobar variant was Saudi-national only, so eligibility must be confirmed",
+        "1+ year minimum; no visa mention"
+      ],
+      "coverLetter": "Dear IT-Security C&T hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the SOC Analyst Level 1 role in Saudi Arabia. I hold CEH and CCNA, both named in your requirements, together with HCIA-Security, CBTP, CTIGA and CNSP, and DEPI incident response training. My practical SOC experience comes from intensive labs across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, covering alert triage, log analysis, incident documentation and escalation, plus vulnerability scanning concepts. Networking depth in TCP/IP, DNS, routing, switching and firewalls, and Linux and Windows administration, support the follow-up work with IT teams that your posting describes. I am comfortable with 24x7 rotational shifts and open to relocating to Saudi Arabia for this role. I would appreciate clarification on the work location and eligibility, and I would welcome an interview to discuss how my current, relevant training can contribute to your SOC team from the start. Thank you for considering my application.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "help-ag-security-engineer-defender-purview-l1-jobsdxb",
+      "title": "Security Engineer - Microsoft Defender and Purview (L1)",
+      "company": "Help AG",
+      "location": "Dubai",
+      "country": "UAE",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "JobsDXB",
+      "applyUrl": "https://jobsdxb.com/job/security-engineer-microsoft-defender-and-purview-help-ag--6c26f6",
+      "postedDate": "2026-12-04",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "1-2 years SOC, cybersecurity, endpoint, NOC or MSSP",
+      "requirements": [
+        "Bachelor's in Computer Science, InfoSec or IT",
+        "1-2 years SOC or related experience",
+        "Defender XDR, Purview DLP, Microsoft Sentinel triage",
+        "SC-900, SC-200/SC-400 or Security+ preferred"
+      ],
+      "description": "Onsite L1 in Dubai within a 24/7 SOC: Microsoft Defender XDR and Purview, Sentinel triage, Entra ID and MFA support, TCP/IP and DNS, Windows logs, SIEM and ticketing.",
+      "matchScore": 80,
+      "matchReasons": [
+        "Microsoft Sentinel is in my core SIEM stack",
+        "L1 triage and escalation in an MSSP matches my target track",
+        "Fresh December listing; open to relocation to Dubai"
+      ],
+      "gaps": [
+        "Defender and Purview hands-on depth and SC-200 not yet held",
+        "1-year minimum; no visa or relocation assistance stated"
+      ],
+      "coverLetter": "Dear Help AG hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Security Engineer L1 role focused on Microsoft Defender and Purview in Dubai. Microsoft Sentinel is part of my core SIEM stack, alongside Splunk, IBM QRadar, Wazuh and Elastic, where I have practised alert triage, log analysis and incident escalation in SOC labs, supported by Microsoft Student SOC foundations and DEPI incident response training. My certifications include CEH, CCNA and HCIA-Security, and I bring Windows and Active Directory administration, TCP/IP and DNS networking, and firewall and IDS/IPS fundamentals that support Defender and identity-related investigations. I am keen to deepen my Defender XDR and Purview skills within Help AG's managed security practice and to work the 24/7 SOC rotation onsite in Dubai; I am open to relocating for the role. Careful documentation, calm triage and clear escalation are habits I have built deliberately. I would welcome an interview to discuss how I can contribute and grow with your team. Thank you for your consideration.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "al-futtaim-information-security-analyst-gulftalent",
+      "title": "Information Security Analyst",
+      "company": "Al Futtaim Group",
+      "location": "Dubai",
+      "country": "UAE",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/uae/jobs/information-security-analyst-637979",
+      "postedDate": null,
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "Entry-level; 1-4 years relevant InfoSec on this listing",
+      "requirements": [
+        "Bachelor's in InfoSec or Computer Science",
+        "QRadar SIEM experience",
+        "SOC monitoring, IDS/IPS, vulnerability scanning, incident response"
+      ],
+      "description": "Entry-level information security analyst in Dubai, any nationality: QRadar SIEM work, SOC event monitoring and investigation, IDS/IPS and endpoint, vulnerability scanning, incident response support.",
+      "matchScore": 79,
+      "matchReasons": [
+        "IBM QRadar is in my core SIEM stack",
+        "Any nationality stated; open to relocation to Dubai",
+        "SOC monitoring and incident response fit my target track"
+      ],
+      "gaps": [
+        "QRadar administration depth versus analyst use",
+        "No posted date or visa/relocation mention; a duplicate listing stated far more experience"
+      ],
+      "coverLetter": "Dear Al Futtaim Group hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Information Security Analyst role in Dubai. IBM QRadar is part of my core SIEM stack, alongside Splunk, Wazuh, Microsoft Sentinel and Elastic, where I have practised SOC event monitoring, alert triage, log investigation and incident documentation in hands-on labs. My certifications include CEH, CCNA and HCIA-Security, with DEPI incident response training, and I bring IDS/IPS and firewall fundamentals, vulnerability scanning concepts, and Linux and Windows/Active Directory administration. That combination maps well onto your monitoring, investigation and response support duties. I am open to relocating to Dubai and to growing my QRadar administration skills within a large, diverse group environment. Careful analysis, clear reporting and calm follow-through during incidents are strengths I have deliberately built. I would welcome the opportunity to discuss how I can contribute to your security operations and develop with the team. Thank you for considering my application.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "ratp-dev-jr-cybersecurity-grc-engineer-takeoff",
+      "title": "Jr Cybersecurity GRC Engineer",
+      "company": "RATP Dev Mobility Cairo",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Takeoff Egypt",
+      "applyUrl": "https://www.takeoff-egypt.com/ar/jobs/jr-cybersecurity-grc-engineer-ratp-dev-mobility-cairo-cairo-1153af7a",
+      "postedDate": null,
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "Early-career, 0-2 years per page FAQ",
+      "requirements": [
+        "Bachelor's in InfoSec, Computer Science or IT",
+        "ISO 27001, NIST, GDPR foundations",
+        "Risk registers, audit evidence, policy maintenance",
+        "ISO 27001 Foundation or similar an advantage"
+      ],
+      "description": "Junior GRC role in Cairo: ISO 27001, NIST and IEC 62443 foundations, risk registers, audit evidence, policy maintenance and control monitoring.",
+      "matchScore": 78,
+      "matchReasons": [
+        "ISO 27001 and GRC fundamentals in my profile",
+        "Cybersecurity degree plus CEH and CCNA give technical grounding for controls",
+        "Cairo-based junior title"
+      ],
+      "gaps": [
+        "No GRC tooling or audit experience yet",
+        "Posted date not shown on the page"
+      ],
+      "coverLetter": "Dear RATP Dev Mobility Cairo hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Jr Cybersecurity GRC Engineer role. My profile combines technical security with governance fundamentals: ISO 27001, IT risk and compliance basics sit alongside CEH, CCNA and HCIA-Security, and hands-on SIEM monitoring across Splunk, QRadar, Wazuh, Sentinel and Elastic. That technical grounding helps when maintaining risk registers, gathering audit evidence and monitoring whether controls actually operate, rather than treating them as paperwork. I write clearly in English and Arabic, document carefully, and understand from DEPI incident response training how governance and operations connect during real incidents. Contributing to the security governance of Cairo's mobility infrastructure is meaningful work, and a junior GRC seat is where I can build audit and framework depth across ISO 27001 and NIST while staying close to technical teams. I would welcome an interview to discuss how I can support your compliance and risk activities. Thank you for considering my application.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "encryptedge-labs-junior-soc-analyst-internship-builtin",
+      "title": "Junior SOC Analyst Internship",
+      "company": "EncryptEdge Labs",
+      "location": "Remote, work from anywhere",
+      "country": "",
+      "workplaceType": "remote",
+      "seniority": "internship",
+      "roleTrack": "soc-l1",
+      "geoRegion": "international-remote",
+      "visaRelocation": false,
+      "source": "Built In",
+      "applyUrl": "https://builtin.com/job/junior-soc-analyst-internship/12180829",
+      "postedDate": "2026-11-11",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "Internship; degree preferred not mandatory",
+      "requirements": [
+        "Passion for cybersecurity and security operations",
+        "Basic networking TCP/IP, DNS, firewall basics; Windows and Linux",
+        "SOC workflows and log analysis a plus",
+        "Computer and reliable internet"
+      ],
+      "description": "Eight-week remote SOC internship, work from anywhere, with mentorship, capstone and certificate. SIEM work with Splunk, Graylog, QRadar, Wazuh/OSSEC and ELK.",
+      "matchScore": 76,
+      "matchReasons": [
+        "Explicitly work-from-anywhere, eligible from Egypt",
+        "Wazuh, Splunk and QRadar overlap exactly with my stack",
+        "Internship level fits a fresh graduate"
+      ],
+      "gaps": [
+        "Internship, not a full-time job; pay not stated",
+        "Posted 2026-11-11, just outside 30 days; confirm still accepting"
+      ],
+      "coverLetter": "Dear EncryptEdge Labs team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Junior SOC Analyst Internship. A remote, work-from-anywhere program built around Wazuh, Splunk and QRadar is an ideal fit: those platforms form my core SIEM stack, together with Microsoft Sentinel and Elastic, where I have practised log analysis, alert triage and incident escalation in SOC labs. My certifications include CEH, CCNA and HCIA-Security, with DEPI incident response training, and I bring TCP/IP, DNS, firewall basics, and Linux and Windows administration. I am looking for exactly this kind of mentored, hands-on SOC experience to convert strong training into operational judgement, and the capstone structure appeals to me. I have a reliable setup for remote work from Cairo and can commit fully to the eight-week program and its shift or session schedule. I would be grateful for the opportunity to learn from your mentors and to contribute careful, well-documented analysis. Thank you for considering my application; I would welcome next steps.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "arrow-electronics-technical-support-l1-vmware-linkedin",
+      "title": "Technical Support Specialist Level 1 - VMware by Broadcom",
+      "company": "Arrow Electronics",
+      "location": "New Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-grad",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4339889375",
+      "postedDate": null,
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "Entry level, 0-1 years IT customer support",
+      "requirements": [
+        "0-1 years IT customer support, entry level",
+        "TCP/IP, routing and switching",
+        "VMware vSphere, ESXi, vCenter concepts",
+        "Excellent English"
+      ],
+      "description": "Entry-level L1 VMware support in New Cairo via phone, email and remote sessions: virtualization, networking, storage and Linux troubleshooting.",
+      "matchScore": 74,
+      "matchReasons": [
+        "VMware, Linux and networking are in my systems stack",
+        "Entry band fits a fresh graduate; CCNA supports network troubleshooting",
+        "New Cairo location"
+      ],
+      "gaps": [
+        "VMware product depth is still developing",
+        "Support track rather than SOC; posted date not shown"
+      ],
+      "coverLetter": "Dear Arrow Electronics hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Technical Support Specialist Level 1 role for VMware by Broadcom in New Cairo. Virtualization is part of my systems foundation: I have worked with VMware alongside Linux and Windows/Active Directory administration, and my CCNA gives me solid TCP/IP, routing and switching knowledge for diagnosing connectivity issues during support sessions. My wider training, CEH, HCIA-Security and DEPI incident response, has built careful troubleshooting habits, clear documentation and calm communication under pressure, all essential for phone, email and remote-session support in English. I am eager to deepen my vSphere, ESXi and vCenter expertise within Arrow's specialist support environment and to learn structured case handling from experienced colleagues. An entry-level L1 seat in New Cairo is a practical place to build that depth while delivering reliable help to customers. I would welcome an interview to discuss my fit and availability. Thank you for your time and consideration.",
+      "salary": "",
+      "status": "new"
+    },
+    {
+      "id": "capgemini-associate-service-desk-analyst-snpro",
+      "title": "Associate Service Desk Analyst",
+      "company": "Capgemini",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "SNPro.jobs",
+      "applyUrl": "https://snpro.jobs/jobs/associate-service-desk-analyst-945e7",
+      "postedDate": "2026-11-30",
+      "discoveredAt": "2026-12-12T16:12:20.558Z",
+      "experience": "Entry level",
+      "requirements": [
+        "Entry level first-line support",
+        "Hardware, software, network and VPN troubleshooting",
+        "Active Directory account and access support",
+        "Microsoft 365 and ticketing"
+      ],
+      "description": "Onsite entry-level first-line support in Cairo: phone, email, chat and ticketing; hardware, software, network, VPN and printer troubleshooting; password resets and Active Directory account support; Microsoft 365; SLA-based resolution.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Active Directory, networking and ticketing overlap my stack",
+        "Entry level in Cairo with a global employer",
+        "CCNA supports network and VPN troubleshooting"
+      ],
+      "gaps": [
+        "Aggregator listing with truncated description",
+        "Service desk rather than SOC track"
+      ],
+      "coverLetter": "Dear Capgemini hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Associate Service Desk Analyst role. First-line support draws on exactly the foundations I have built: Windows and Active Directory administration including account and access tasks, Linux familiarity, and CCNA-level networking across TCP/IP, DNS, routing and switching for network and VPN troubleshooting. My security training, CEH, HCIA-Security and DEPI incident response, adds careful identity verification habits around password resets and access requests, plus clear ticket documentation and calm communication with users under SLA pressure. I am comfortable supporting users by phone, email and chat in English and Arabic, and I learn new tooling quickly, including Microsoft 365 administration tasks. Starting at Capgemini's Cairo service desk would give me structured IT operations experience inside a global organisation while I continue developing toward security operations. I would welcome an interview to discuss my availability for onsite work and shifts. Thank you for considering my application.",
+      "salary": "",
+      "status": "new"
+    }
+  ]
 }
