@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-13T14:59:40.657Z",
-  "sweep_id": "sweep-2026-12-13T14-57-09-394Z",
-  "total_count": 56,
+  "updated_at": "2026-12-13T19:31:01.032Z",
+  "sweep_id": "sweep-2026-12-13T19-27-05-519Z",
+  "total_count": 60,
   "jobs": [
+    {
+      "id": "cyber-force-soc-analyst-level-i-cairo-careers-raw",
+      "title": "SOC Analyst Level I",
+      "company": "Cyber Force",
+      "location": "Cairo, Egypt",
+      "source": "Cyber Force careers",
+      "url": "https://www.cyber-force.org/careers/",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-07",
+      "discoveredAt": "2026-12-13T19:30:57.384Z",
+      "snippet": "Careers page lists SOC Analyst Level I, entry level up to 1 year, Cairo Egypt: investigate security alerts from first signal to documented conclusion. No direct job-page apply URL extracted; apply via careers form. Distinct title from previously tracked Junior Cyber Defense Operations Analyst."
+    },
+    {
+      "id": "socopac-cybersecurity-incident-response-compliance-analyst-smartrecruiters-raw",
+      "title": "Cybersecurity Incident Response & Compliance Analyst",
+      "company": "SOCOPAC",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000141254297-cybersecurity-incident-response-compliance-analyst",
+      "roleTrack": "soc-l1",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T19:30:57.384Z",
+      "snippet": "SmartRecruiters via Jobs for Humanity, AED 0-10000 monthly, SIEM/SOC monitoring, incident response/forensics, Nessus, WAF/EDR. ATS page states no experience band, workplace type or posted date; Abu Dhabi location from aggregator mirror, so unverified."
+    },
+    {
+      "id": "asymmetric-research-associate-security-engineer-it-ashby-raw",
+      "title": "Associate Security Engineer - IT",
+      "company": "Asymmetric Research",
+      "location": "Remote",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/asymmetric.re/34a2fb22-456c-4466-b7e0-d947a17f5c0d",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-11-24",
+      "discoveredAt": "2026-12-13T19:30:57.384Z",
+      "snippet": "Fully remote associate security/IT role: macOS endpoints, CrowdStrike, Google Workspace, onboarding/offboarding, SOC 2/ISO 27001 evidence. Experience via IT support/internship/coursework accepted. Egypt eligibility not stated on posting, so unverified."
+    },
+    {
+      "id": "archirodon-junior-it-end-user-support-smartrecruiters-raw",
+      "title": "Junior IT End User Support",
+      "company": "Archirodon Group N.V",
+      "location": "",
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/ArchirodonGroup/744000119299888-it-end-user-support?trid=ded18545-fc5d-4ee7-86bc-cfef4f060874",
+      "roleTrack": "it-support",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T19:30:57.384Z",
+      "snippet": "First-level hardware/software/LAN helpdesk tickets, Windows infrastructure, Office 365, minimum 1 year end-user support. Location and workplace type not stated on ATS page, so unverified."
+    },
     {
       "id": "cib-career-opportunities-it-security-soc-hireft-raw",
       "title": "CIB Career Opportunities - Information Technology, Security & Data Analytics",

@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-13T14:59:40.657Z",
+  "lastUpdated": "2026-12-13T19:31:01.032Z",
   "runSummary": {
-    "totalJobs": 52,
-    "newAddedToday": 34,
+    "totalJobs": 55,
+    "newAddedToday": 37,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -143,9 +143,29 @@
       "stc / Mobily / du / Ooredoo",
       "HD Bank Egypt",
       "ez bank Egypt",
-      "geidea Egypt fintech"
+      "geidea Egypt fintech",
+      "Greenhouse ATS boards",
+      "Greenhouse job-boards intern",
+      "Lever SOC/security",
+      "Workable Arab SOC",
+      "Ashby SOC/security",
+      "SmartRecruiters Arab SOC L1",
+      "SmartRecruiters intern/junior Arab",
+      "Workable SOC/security remote",
+      "Breezy SOC/security",
+      "Recruitee Egypt/remote security",
+      "Personio SOC/security",
+      "Greenhouse Cairo/Dubai/Riyadh",
+      "Greenhouse blue team EMEA",
+      "Lever Egypt/Gulf IT",
+      "Workable IT support Cairo",
+      "Ashby GRC EMEA/global",
+      "SmartRecruiters IT help desk Arab",
+      "Workable cybersecurity Egypt",
+      "Ashby SOC December",
+      "Lever security December EMEA"
     ],
-    "notes": "Rotation: Bank, fintech & telecom career pages, after fast Egypt/Arab SOC L1 check. NEW discoveries: 7 verified + 4 raw. Top new: geidea Network Operation Center Intern, Cairo, Egypt, unspecified mode, fresh-grad; HD Bank Cyber Security Assurance Officer, Cairo, unspecified, 1yr; MigrationIT Information Security Vulnerability Analyst, Cairo, onsite, entry; geidea NOC Specialist, Cairo, unspecified, 2+ yrs; HD Bank Information Security Risk Officer (2026-12-06) and Governance Officer, Cairo; Fawry IT Specialist, Cairo, unspecified, 2+ yrs. Raw: CIB tech/SOC open opportunities Smart Village onsite, ez bank Security Operations Engineer and IT Security Engineer Cairo, SOC Analyst Doha Qatar (company unstated, joining 2 weeks-1 month). Duplicates skipped as previously tracked: Al Ahly Momkn, TIS, Premier Services, Outserving Plus, Fixed Solutions Wazuh (TanQeeb repost), Orange Business L1, STC Tier 1, sirar by stc, BARQ, MedNet, MigrationIT SOC, Tabby SOC L2 excluded, approx 12. Excluded senior/3+yr bank/telecom roles at CIB, QNB, Banque Misr, ADCB (closed), Al Rajhi, Tabby, Orange. No source blocked; several live listings older than 3 days flagged in gaps."
+    "notes": "Rotation: ATS portals (Greenhouse/Lever/Workable/Ashby/SmartRecruiters + Breezy/Recruitee/Personio), after fast Egypt/Arab SOC L1 check. NEW discoveries: 3 verified + 4 raw. Top new verified: Alignerr Security Operations Analyst (AI Training), Cairo Egypt, remote, hourly contract; Partner One Software/Cincom Technical Support Engineer L1, Cairo Egypt, mode unspecified, 0-2yrs fresh grads; ZainCash IT Help Desk, Baghdad Iraq, onsite, 1yr+. Raw: Cyber Force SOC Analyst Level I Cairo entry up to 1yr (careers page, no direct apply extracted); SOCOPAC Cybersecurity Incident Response & Compliance Analyst Abu Dhabi UAE SmartRecruiters (experience/date unstated on ATS page); Asymmetric Research Associate Security Engineer-IT remote Ashby (Egypt eligibility unconfirmed); Archirodon Junior IT End User Support SmartRecruiters (location unstated, 1yr+). Duplicates skipped as previously tracked approx 14: Al Ahly Momkn, TIS, MedNet Egypt, Premier Services, Outserving Plus, BARQ Systems, Orange Business L1, IBM Middle East, ZainTech, IT-Security C&T Amman/KSA, CTM360 Bahrain x2, Sutherland Cairo intern, RATP Dev GRC. Excluded: Ataccama junior compliance Hanoi hybrid, Defendify L1 SOC Portland in-office, TP 3+yrs, Tabby risk 2-4yrs finance, SOC L2/L3 and senior ATS roles, US/EU-only remote. No source blocked; several live ATS listings older than 3 days flagged in gaps/raw notes."
   },
   "jobs": [
     {
@@ -226,7 +246,7 @@
       ],
       "coverLetter": "Dear Fixed Solutions hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, and I am applying for the SOC Analyst Tier 1 role. The Wazuh requirement is what drew me first: Wazuh is part of my hands-on SIEM stack alongside Splunk, IBM QRadar, Microsoft Sentinel and Elastic SIEM, where I have practised log analysis, alert triage and incident escalation in SOC labs. That maps directly onto your first-level monitoring, dashboard review and incident ticketing workflow. My training includes CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, plus DEPI incident response training, which speaks to your mandatory certification areas and to following investigation procedures carefully under pressure. I also bring Linux and Windows/Active Directory fundamentals and solid networking knowledge across TCP/IP and DNS, which helps when judging whether activity is genuinely suspicious. I am comfortable with rotational and night shifts in a 24/7 operation and with documenting findings clearly for escalation. I would welcome the chance to discuss how my Wazuh and triage experience can contribute to your SOC from day one. Thank you for your consideration.",
       "salary": "",
-      "status": "new",
+      "status": "applied",
       "fingerprint": "fixed|soc analyst tier 1|egypt",
       "firstSeenAt": "2026-12-12T16:12:20.558Z",
       "lastSeenAt": null,
@@ -268,7 +288,7 @@
       ],
       "coverLetter": "Dear Al Ahly Momkn hiring team, I am Yousef Mohamed Abdelaziz Elewa, a Cairo-based cybersecurity graduate of Arab Open University (June 2026), applying for the SOC Analyst Tier 1 position. Your listing names CEH as preferred, and I hold CEH alongside CBTP, CTIGA, CNSP, HCIA-Security and CCNA, with DEPI incident response training and Microsoft Student SOC foundations. In hands-on SOC labs I have monitored and triaged alerts across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, analysing logs for patterns and anomalies and documenting incidents for escalation, which is the core of this role. My networking background in TCP/IP, DNS, routing and switching, plus Linux and Windows/Active Directory, helps me judge alerts in context rather than in isolation. I understand a fintech SOC demands accuracy, discretion and calm work under 24/7 coverage, and I am prepared for rotational shifts. While my experience so far is training and lab based rather than a paid SOC seat, it is directly relevant and current. I would be glad to discuss how I can contribute to protecting your customers and platforms. Thank you for considering my application.",
       "salary": "",
-      "status": "new",
+      "status": "applied",
       "fingerprint": "al ahly momkn|soc analyst|egypt",
       "firstSeenAt": "2026-12-12T16:12:20.558Z",
       "lastSeenAt": null,
@@ -1344,6 +1364,49 @@
       "timesSeen": 1
     },
     {
+      "id": "partner-one-cincom-technical-support-engineer-l1-workable",
+      "title": "Technical Support Engineer - L1",
+      "company": "Partner One Software Inc",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-grad",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Workable",
+      "applyUrl": "https://apply.workable.com/partner-one-capital/j/4C173F30FF?utm_source=remowork&utm_medium=referral",
+      "postedDate": "2026-11-10",
+      "discoveredAt": "2026-12-13T19:30:57.384Z",
+      "experience": "0-2 years; fresh graduates encouraged",
+      "requirements": [
+        "Bachelor in Computer Science, Computer Engineering, Information Systems or related",
+        "0-2 years relevant experience; fresh graduates encouraged",
+        "Linux/Unix, networking TCP/IP DNS DHCP, Windows/Active Directory foundations",
+        "Log analysis, troubleshooting, English communication, rotating 24x7 shifts"
+      ],
+      "description": "Level 1 team in Cincom's new 24/7 support function based in Cairo: first point of contact for enterprise software customers, case management in Zoho Desk, initial investigation, playbook troubleshooting, escalation with complete findings, security-vulnerability routing.",
+      "matchScore": 78,
+      "matchReasons": [
+        "Cairo based and explicitly 0-2 years with fresh graduates encouraged",
+        "Linux, Windows/AD, TCP/IP, DNS and CCNA match the technical foundations",
+        "Log analysis and ticketing discipline transfer from SOC labs and TheHive",
+        "Comfortable with rotating and night shifts"
+      ],
+      "gaps": [
+        "Published 2026-11-10, older than the 3-day window but still live on Workable",
+        "Cincom product knowledge taught on the job; no enterprise-software support employment yet",
+        "Workplace type not stated on the listing"
+      ],
+      "coverLetter": "Dear Partner One Software hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Technical Support Engineer L1 role supporting Cincom customers. The 0-2 year band and fresh-graduate welcome match my profile, and the technical foundations align closely with my training: Linux and Windows/Active Directory administration, TCP/IP, DNS and DHCP networking, log analysis, and structured troubleshooting under documented procedures. My certifications include CCNA, CEH, HCIA-Security, CBTP, CTIGA and CNSP, and my SOC lab work across Splunk, Wazuh, QRadar, Sentinel and Elastic has taught me to register, categorise and prioritise cases, collect timestamps and error evidence, and escalate with complete findings rather than assumptions. That same discipline applies to customer support cases in Zoho Desk, including recognising a possible security vulnerability and routing it immediately through the correct process. I communicate clearly in English, stay calm under pressure, and I am comfortable with rotating shifts in a 24x7 operation, including nights and weekends. I would be glad to build Cincom product expertise during onboarding and grow with the new Cairo support function. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "partner one software|technical support engineer l1|egypt",
+      "firstSeenAt": "2026-12-13T19:30:57.384Z",
+      "lastSeenAt": "2026-12-13T19:30:57.384Z",
+      "timesSeen": 1
+    },
+    {
       "id": "encryptedge-labs-junior-soc-analyst-internship-builtin",
       "title": "Junior SOC Analyst Internship",
       "company": "EncryptEdge Labs",
@@ -2115,6 +2178,50 @@
       "timesSeen": 1
     },
     {
+      "id": "zaincash-it-help-desk-baghdad-workable",
+      "title": "IT Help Desk",
+      "company": "ZainCash",
+      "location": "Baghdad",
+      "country": "Iraq",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Workable",
+      "applyUrl": "https://apply.workable.com/zaincash-1/jobs/view/EFE448E21F.md",
+      "postedDate": "2026-11-26",
+      "discoveredAt": "2026-12-13T19:30:57.384Z",
+      "experience": "Minimum 1 year IT Support, Help Desk or IT Operations",
+      "requirements": [
+        "Bachelor in IT, Computer Science, Computer Engineering or related",
+        "Minimum 1 year IT support/help desk/operations",
+        "Windows/macOS, Active Directory, Google Workspace, Entra ID, MFA and access rights",
+        "TCP/IP, DNS, DHCP, VPN, Wi-Fi troubleshooting; fluent Arabic, good English"
+      ],
+      "description": "Onsite Baghdad IT Help Desk for ZainCash Iraq fintech: first-line employee support within SLAs, OS/application/peripheral troubleshooting, asset and account administration, onboarding/offboarding, network/VPN/Wi-Fi support and documentation.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Arab-country onsite role; candidate willing to relocate from Egypt to Iraq",
+        "Windows/AD, networking TCP/IP/DNS/DHCP/VPN and CCNA overlap strongly",
+        "Fluent Arabic with good English; ticketing and escalation discipline from SOC labs",
+        "Fintech environment fits security-aware support and access management"
+      ],
+      "gaps": [
+        "Published 2026-11-26, older than the 3-day window but still live on Workable",
+        "Asks minimum 1 year employed help-desk experience; candidate experience is labs/training",
+        "No visa or relocation assistance stated; reasonable joining period needed to arrange travel from Egypt",
+        "macOS, Entra ID and Google Workspace depth is limited"
+      ],
+      "coverLetter": "Dear ZainCash hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the IT Help Desk role in Baghdad. I am fully willing to relocate from Egypt to Iraq for this opportunity and could join after a reasonable period to arrange travel and relocation. My technical base covers the core of the role: Windows and Active Directory administration, user accounts, permissions and MFA, TCP/IP, DNS, DHCP, VPN and Wi-Fi troubleshooting, and methodical ticket handling with clear documentation and escalation. My certifications include CCNA, CEH, HCIA-Security, CBTP, CTIGA and CNSP, and my hands-on labs across Linux, VMware and SIEM platforms such as Splunk, Wazuh and Microsoft Sentinel have strengthened my log analysis and problem-solving under SLA pressure. Working in a fintech environment appeals to me because access control, asset discipline and information-security awareness matter in every support interaction, from onboarding provisioning to offboarding revocation. I speak fluent Arabic and good English, and I enjoy helping employees resolve issues patiently and completely. I would welcome the chance to discuss how my support and security background can serve ZainCash in Baghdad. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "zaincash|it help desk|iraq",
+      "firstSeenAt": "2026-12-13T19:30:57.384Z",
+      "lastSeenAt": "2026-12-13T19:30:57.384Z",
+      "timesSeen": 1
+    },
+    {
       "id": "hd-bank-information-security-governance-officer-applyedge",
       "title": "Information Security Governance Officer",
       "company": "HD Bank",
@@ -2328,6 +2435,49 @@
       "fingerprint": "alignerr|offensive security analyst|egypt",
       "firstSeenAt": "2026-12-13T06:28:28.103Z",
       "lastSeenAt": "2026-12-13T06:28:28.103Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "alignerr-security-operations-analyst-linkedin",
+      "title": "Security Operations Analyst (AI Training)",
+      "company": "Alignerr",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "remote",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/jobs/view/security-operations-analyst-at-alignerr-4497881878",
+      "postedDate": "2026-12-11",
+      "discoveredAt": "2026-12-13T19:30:57.384Z",
+      "experience": "2+ years SOC/incident response/security operations; entry level, hourly contract 10-40h/week",
+      "requirements": [
+        "2+ years SOC, incident response or security operations",
+        "SIEM platforms, alert triage and investigation workflows",
+        "Distinguish true threats from false positives",
+        "Clear written reasoning on severity, root cause and response"
+      ],
+      "description": "Hourly contract, fully remote: analyse realistic SOC alerts/incidents, classify severity, identify root causes, review AI-generated detection logic and investigation workflows, and give structured expert feedback.",
+      "matchScore": 66,
+      "matchReasons": [
+        "Remote role listed for Cairo, Egypt with entry-level seniority label",
+        "SIEM alert triage and incident reasoning match Splunk/QRadar/Wazuh/Sentinel/Elastic labs",
+        "MITRE ATT&CK, TheHive and MISP background fits scenario analysis",
+        "Fresh within the 3-day window per LinkedIn relative date"
+      ],
+      "gaps": [
+        "Asks 2+ years SOC experience; candidate is a June 2026 graduate with labs/training, not 2 years employed SOC time",
+        "Hourly AI-training contract, not a permanent SOC post",
+        "Posted date converted from LinkedIn '2 days ago' relative label"
+      ],
+      "coverLetter": "Dear Alignerr hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the remote Security Operations Analyst (AI Training) contract. My background is built around exactly the reasoning this role evaluates: alert triage, severity classification, root-cause analysis and documented escalation. In hands-on SOC labs I have worked across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, using KQL and log analysis to separate genuine threats from false positives, and I have practised incident ticketing in TheHive and threat-intelligence context through MISP and MITRE ATT&CK mapping. My certifications include CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, alongside DEPI incident response training, Microsoft Student SOC foundations and all fifteen SANS SEC450 Cyber Dojo chapter exercises, including two end-to-end attack scenarios and a five-alert day-in-the-life SOC project. I write clearly, work independently on task-based assignments, and I am comfortable explaining why an alert matters, what evidence supports that judgement, and what response should follow. I would welcome the chance to bring a fresh blue-team perspective to your AI evaluation work. Thank you for your consideration.",
+      "salary": "$30-$60/hr",
+      "status": "new",
+      "fingerprint": "alignerr|security operations analyst|egypt",
+      "firstSeenAt": "2026-12-13T19:30:57.384Z",
+      "lastSeenAt": "2026-12-13T19:30:57.384Z",
       "timesSeen": 1
     },
     {
