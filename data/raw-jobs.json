@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-13T20:03:05.673Z",
-  "sweep_id": "sweep-2026-12-13T19-59-49-518Z",
-  "total_count": 64,
+  "updated_at": "2026-12-13T21:59:51.359Z",
+  "sweep_id": "sweep-2026-12-13T21-56-05-118Z",
+  "total_count": 67,
   "jobs": [
+    {
+      "id": "asal-technologies-soc-analyst-jordan-linkedin-raw",
+      "title": "SOC Analyst",
+      "company": "ASAL Technologies",
+      "location": "Any ASAL office (Jordan/UAE/Palestine)",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/company/asaltech",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-11-23",
+      "discoveredAt": "2026-12-13T21:59:15.144Z",
+      "snippet": "Monitor/triage alerts, investigate endpoint/firewall/auth logs, threat hunts. Welcomes 1-3 years SOC/NOC/IT security or strong graduates with lab experience. Work from any ASAL office; direct apply link only via LinkedIn shortlink, not verified."
+    },
+    {
+      "id": "deloitte-analyste-soc-niveau-1-casablanca-linkedin-raw",
+      "title": "Analyste SOC Niveau 1 H/F",
+      "company": "Deloitte",
+      "location": "Mechouar, Casablanca, Morocco",
+      "source": "LinkedIn",
+      "url": "https://joobaz.com/news/723-jobs-published-on-joobaz-on-december-1-2026?lang=en",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-01",
+      "discoveredAt": "2026-12-13T21:59:15.144Z",
+      "snippet": "LinkedIn similar-jobs shows Deloitte Analyste SOC Niveau 1 in Casablanca posted ~3 days ago; Joobaz Dec 1 summary lists it. Requirements/language (French likely) and direct apply URL not verified."
+    },
+    {
+      "id": "chalhoub-associate-it-help-desk-cairo-naukrigulf-raw",
+      "title": "Associate - IT Help Desk",
+      "company": "Chalhoub Group",
+      "location": "Cairo, Egypt",
+      "source": "Naukrigulf via Indeed search",
+      "url": "https://www.naukrigulf.com/associate-it-help-desk-jobs-in-cairo-egypt-in-chalhoub-group-1-to-6-years-n-cd-10003174-jid-171126500811",
+      "roleTrack": "it-support",
+      "postedDate": "2026-11-17",
+      "discoveredAt": "2026-12-13T21:59:15.144Z",
+      "snippet": "1+ years IT support/helpdesk, head office/retail/Cairo Airport Duty Free, rotational 24/7 on-call. Page rendered empty on open, so unverified."
+    },
     {
       "id": "aift-junior-mid-ai-security-analyst-vulcan-greenhouse-raw",
       "title": "(Junior / Mid) AI Security Analyst, Vulcan",

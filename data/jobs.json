@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-13T20:03:05.673Z",
+  "lastUpdated": "2026-12-13T21:59:51.359Z",
   "runSummary": {
-    "totalJobs": 56,
-    "newAddedToday": 38,
+    "totalJobs": 59,
+    "newAddedToday": 41,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -190,9 +190,26 @@
       "Breezy",
       "Recruitee",
       "Personio",
-      "GitHub repo dedupe"
+      "GitHub repo dedupe",
+      "LinkedIn (fast core Egypt)",
+      "LinkedIn Saudi",
+      "Indeed Saudi",
+      "Indeed UAE",
+      "Indeed Qatar/Kuwait",
+      "Indeed Jordan/Morocco",
+      "Glassdoor Egypt",
+      "Glassdoor Saudi",
+      "Glassdoor UAE",
+      "LinkedIn Blue Team",
+      "LinkedIn SIEM Gulf",
+      "Indeed Oman/Bahrain",
+      "LinkedIn Jordan",
+      "Glassdoor remote",
+      "Indeed remote",
+      "LinkedIn Maghreb",
+      "Indeed IT Help Desk Egypt"
     ],
-    "notes": "Rotation: ATS portals (Greenhouse/Lever/Workable/Ashby/SmartRecruiters/Breezy/Recruitee/Personio) after fast Egypt/Arab SOC L1 core check. NEW discoveries: 1 verified - Monarch Money IT Support Engineer, Remote (almost anywhere), remote; plus 4 raw ATS hits needing location/Egypt-eligibility confirmation (AIFT Junior/Mid AI Security Analyst GCC/Arabic, Forward Financing Information Security Analyst I, Trinetix Junior NOC Engineer, Everience Junior IT Administrator). Duplicates previously tracked skipped: Al Ahly Momkn, TIS, MedNet, MigrationIT, IBM Middle East, Al-Futtaim, IT-Security C&T Amman/KSA, VAM Qatar, SOCOPAC, Alignerr, Partner One, ZainCash, Sutherland, Archirodon, STC Tier1 and others (~18). Excluded senior/L2/L3/3+yr, Saudi/UAE-national-only, US/UK/EU-only and foreign onsite/hybrid. No source blocked; Recruitee/Greenhouse Egypt queries empty."
+    "notes": "Rotation: LinkedIn / Indeed / Glassdoor deep pass after fast Egypt/Arab SOC L1 core check. NEW discoveries: 3 verified - W Group (WhiteBIT) SOC Analyst L1, Global, remote; Pristine InfoSolutions Graduate SOC Analyst, Riyadh, Saudi Arabia, workplace unspecified; Henkel Cyber Defense Analyst (Rotational Shift), Egypt, hybrid. Plus 3 raw hits: ASAL Technologies SOC Analyst (Jordan offices), Deloitte Analyste SOC Niveau 1 (Casablanca, Morocco), Chalhoub Group Associate IT Help Desk (Cairo). Duplicates previously tracked skipped (~20): Al Ahly Momkn, Fixed Solutions, TIS, MedNet, MigrationIT, IBM Middle East, STC Tier 1, ZainTech, IT-Security C&T Amman/KSA/Bahrain L2, SITA Amman, Al-Futtaim, Cyber Force, Alignerr, UnderDefense, BARQ, Premier, WebBeds, Capgemini, CXperts, Telecommunicate. Excluded L2/L3/Senior/Lead/Manager/3+yr, Emirati/Saudi-national-only, GIU-student-only Money Fellows, US/UK/EU-only and foreign onsite/hybrid. No source blocked; several Indeed/Glassdoor queries returned only salary pages or senior roles."
   },
   "jobs": [
     {
@@ -706,6 +723,50 @@
       "fingerprint": "vodafone egypt|discover graduate program technology cyber security 2027|egypt",
       "firstSeenAt": "2026-12-13T00:59:10.976Z",
       "lastSeenAt": "2026-12-13T00:59:10.976Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "w-group-soc-analyst-l1-global-greenhouse",
+      "title": "SOC Analyst L1",
+      "company": "W Group (WhiteBIT)",
+      "location": "Global",
+      "country": "Remote (global)",
+      "workplaceType": "remote",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "international-remote",
+      "visaRelocation": false,
+      "source": "Glassdoor/Indeed search -> Greenhouse",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/wgroup/jobs/5012727101",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T21:59:15.144Z",
+      "experience": "6-12 months SOC or security-related",
+      "requirements": [
+        "6-12 months SOC/security experience",
+        "MITRE ATT&CK, NIST, CIS familiarity",
+        "EDR/XDR and SIEM e.g. SentinelOne, Splunk, QRadar",
+        "English B1+",
+        "Shift work incl. nights/weekends, 01:00-10:00 CET"
+      ],
+      "description": "Global SOC Analyst L1, night shift 01:00-10:00 CET: monitor/analyse EDR and SIEM alerts, initial triage, false-positive sorting, escalation, ticketing, playbooks, rule tuning. Board lists location as Global with no country restriction stated.",
+      "matchScore": 84,
+      "matchReasons": [
+        "Explicit L1 triage/escalation/playbook role matching SOC labs",
+        "Splunk and QRadar named; both in candidate stack with Wazuh/Sentinel/Elastic",
+        "MITRE ATT&CK and TheHive ticketing experience align",
+        "Global listing, Egypt time close to CET night shift"
+      ],
+      "gaps": [
+        "6-12 months formal SOC experience; candidate experience is labs/training",
+        "Egypt eligibility not explicitly named, only Global",
+        "Permanent night shift 01:00-10:00 CET"
+      ],
+      "coverLetter": "Dear W Group hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, Egypt, applying for the SOC Analyst L1 role. Your listing matches my training closely: I have hands-on SOC lab experience monitoring and triaging alerts, separating false positives from real incidents, documenting findings and escalating with context, using Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM. I work with MITRE ATT&CK mapping, TheHive ticketing and MISP threat intelligence, and my DEPI incident response training plus SANS SEC450 Cyber Dojo exercises, including two end-to-end attack scenarios and a five-alert day-in-the-life SOC project, taught me disciplined playbook-based handling. My certifications include CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, with Linux, Windows/Active Directory and networking fundamentals underneath. I am comfortable with shift-based work including nights and weekends, and the 01:00-10:00 CET pattern fits my Cairo base well. I would welcome the chance to bring careful triage, clear documentation and fast learning to WhiteBIT's global SOC. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "w whitebit|soc analyst l1|remote global",
+      "firstSeenAt": "2026-12-13T21:59:15.144Z",
+      "lastSeenAt": "2026-12-13T21:59:15.144Z",
       "timesSeen": 1
     },
     {
@@ -2249,6 +2310,48 @@
       "timesSeen": 1
     },
     {
+      "id": "pristine-infosolutions-graduate-soc-analyst-riyadh-careers",
+      "title": "Graduate SOC Analyst",
+      "company": "Pristine InfoSolutions",
+      "location": "Riyadh",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-grad",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Indeed Saudi search -> company careers",
+      "applyUrl": "https://www.pristinesaudi.com/careers.php",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T21:59:15.144Z",
+      "experience": "Fresh graduate, entry level",
+      "requirements": [
+        "Fresh cybersecurity graduate",
+        "CEH or Security+",
+        "Tier 1 alert triage and escalation"
+      ],
+      "description": "Entry-level Tier 1 alert triage and escalation under senior guidance in Riyadh SOC; open to fresh cybersecurity graduates with CEH or Security+, full training/certification pathway. Saudi nationals strongly encouraged/prioritised but not stated as exclusive.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Fresh-graduate Tier 1 role, CEH explicitly accepted and held",
+        "SOC lab triage across Splunk/QRadar/Wazuh/Sentinel/Elastic",
+        "Training pathway fits 0-2 year profile",
+        "Willing to relocate to Riyadh"
+      ],
+      "gaps": [
+        "Saudi nationals strongly encouraged/prioritised (Saudisation); not stated exclusive",
+        "No visa/relocation assistance stated",
+        "Workplace type and posted date not shown; apply via careers email"
+      ],
+      "coverLetter": "Dear Pristine InfoSolutions hiring team, I am Yousef Mohamed Abdelaziz Elewa, a fresh cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Graduate SOC Analyst role in Riyadh. I hold CEH, one of the certifications you name, alongside CBTP, CTIGA, CNSP, HCIA-Security and CCNA. In SOC labs and DEPI incident response training I have practised Tier 1 alert triage, log analysis and escalation across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, using MITRE ATT&CK, TheHive ticketing and MISP. I also completed all fifteen SANS SEC450 Cyber Dojo chapter exercises, including end-to-end attack scenarios. I understand Saudi nationals are prioritised under your Saudisation programme, and I apply respectfully as an Arabic-speaking candidate who is fully willing to relocate from Egypt to Riyadh and can join after a reasonable notice and travel period to arrange relocation. Your structured training and certification pathway is exactly the environment where I would grow fastest while contributing careful monitoring, clear documentation and reliable shift coverage from day one. Thank you for considering my application.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "pristine infosolutions|graduate soc analyst|saudi arabia",
+      "firstSeenAt": "2026-12-13T21:59:15.144Z",
+      "lastSeenAt": "2026-12-13T21:59:15.144Z",
+      "timesSeen": 1
+    },
+    {
       "id": "hd-bank-information-security-governance-officer-applyedge",
       "title": "Information Security Governance Officer",
       "company": "HD Bank",
@@ -2551,6 +2654,50 @@
       "fingerprint": "monarch money|it support engineer|remote almost anywhere",
       "firstSeenAt": "2026-12-13T20:02:57.140Z",
       "lastSeenAt": "2026-12-13T20:02:57.140Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "henkel-cyber-defense-analyst-rotational-egypt-careers",
+      "title": "Cyber Defense Analyst (Rotational Shift)",
+      "company": "Henkel",
+      "location": "Egypt",
+      "country": "Egypt",
+      "workplaceType": "hybrid",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn Egypt search -> Henkel careers",
+      "applyUrl": "https://www.henkel.com/careers/find-your-job-apply/2283022-2283022",
+      "postedDate": "2026-12-02",
+      "discoveredAt": "2026-12-13T21:59:15.144Z",
+      "experience": "2-4 years SOC/cyber defense/incident response",
+      "requirements": [
+        "Bachelor's in CS/Cybersecurity/IS/Network Engineering",
+        "2-4 years SOC, cyber defense or IR",
+        "Alert triage, true/false positive decisions",
+        "Linux, Windows, AD, M365, networking, cloud",
+        "MITRE ATT&CK, IOCs, threat hunting"
+      ],
+      "description": "Tierless SOC in Henkel GBS+ IT, Egypt, hybrid, rotational shifts 10:00-18:00 or 18:00-02:00: monitor/prioritise security events, investigate and remediate per playbooks, containment/eradication coordination, threat hunting.",
+      "matchScore": 58,
+      "matchReasons": [
+        "Egypt hybrid cyber defense/SOC role, no relocation needed",
+        "MITRE ATT&CK, Linux/Windows/AD and networking match profile",
+        "Playbook investigation and documentation from SOC labs/DEPI IR",
+        "Rotational evening shift fits candidate hours"
+      ],
+      "gaps": [
+        "Asks 2-4 years; candidate is fresh graduate with labs/training, below band",
+        "Tierless model implies broader responsibility than pure L1",
+        "Threat hunting depth limited"
+      ],
+      "coverLetter": "Dear Henkel hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Cyber Defense Analyst (Rotational Shift) role in Egypt. I recognise you ask for two to four years of SOC experience; my experience so far is intensive training and hands-on labs rather than a formal SOC post, and I apply transparently on that basis. In those labs I monitored and triaged alerts across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, distinguished true from false positives, documented investigations in TheHive, enriched indicators with MISP and mapped activity to MITRE ATT&CK. DEPI incident response training, SANS SEC450 Cyber Dojo scenarios, and certifications including CEH, HCIA-Security and CCNA underpin my Linux, Windows/Active Directory and networking fundamentals. I am comfortable with rotational shifts including the 18:00-02:00 pattern and hybrid work in Egypt. I would value the chance to prove my triage quality and grow into Henkel's tierless SOC model. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "henkel|cyber defense analyst|egypt",
+      "firstSeenAt": "2026-12-13T21:59:15.144Z",
+      "lastSeenAt": "2026-12-13T21:59:15.144Z",
       "timesSeen": 1
     },
     {
