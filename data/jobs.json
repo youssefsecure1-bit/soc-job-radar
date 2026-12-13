@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-13T19:31:01.032Z",
+  "lastUpdated": "2026-12-13T20:03:05.673Z",
   "runSummary": {
-    "totalJobs": 55,
-    "newAddedToday": 37,
+    "totalJobs": 56,
+    "newAddedToday": 38,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -163,9 +163,36 @@
       "SmartRecruiters IT help desk Arab",
       "Workable cybersecurity Egypt",
       "Ashby SOC December",
-      "Lever security December EMEA"
+      "Lever security December EMEA",
+      "Bayt/Wuzzuf core Egypt SOC",
+      "Wuzzuf core",
+      "LinkedIn/Gulf core",
+      "GulfTalent core",
+      "Naukrigulf core",
+      "Greenhouse",
+      "Greenhouse Egypt",
+      "Greenhouse EMEA",
+      "Lever SOC",
+      "Lever intern/associate",
+      "Lever infosec EMEA",
+      "Workable SOC Arab",
+      "Workable security Egypt",
+      "Workable Gulf SOC",
+      "Workable IT support Egypt",
+      "Workable NOC Egypt",
+      "Ashby SOC",
+      "Ashby IT support",
+      "Ashby GRC EMEA",
+      "SmartRecruiters SOC Arab",
+      "SmartRecruiters Egypt cyber",
+      "SmartRecruiters SOC Gulf cities",
+      "SmartRecruiters IT Egypt",
+      "Breezy",
+      "Recruitee",
+      "Personio",
+      "GitHub repo dedupe"
     ],
-    "notes": "Rotation: ATS portals (Greenhouse/Lever/Workable/Ashby/SmartRecruiters + Breezy/Recruitee/Personio), after fast Egypt/Arab SOC L1 check. NEW discoveries: 3 verified + 4 raw. Top new verified: Alignerr Security Operations Analyst (AI Training), Cairo Egypt, remote, hourly contract; Partner One Software/Cincom Technical Support Engineer L1, Cairo Egypt, mode unspecified, 0-2yrs fresh grads; ZainCash IT Help Desk, Baghdad Iraq, onsite, 1yr+. Raw: Cyber Force SOC Analyst Level I Cairo entry up to 1yr (careers page, no direct apply extracted); SOCOPAC Cybersecurity Incident Response & Compliance Analyst Abu Dhabi UAE SmartRecruiters (experience/date unstated on ATS page); Asymmetric Research Associate Security Engineer-IT remote Ashby (Egypt eligibility unconfirmed); Archirodon Junior IT End User Support SmartRecruiters (location unstated, 1yr+). Duplicates skipped as previously tracked approx 14: Al Ahly Momkn, TIS, MedNet Egypt, Premier Services, Outserving Plus, BARQ Systems, Orange Business L1, IBM Middle East, ZainTech, IT-Security C&T Amman/KSA, CTM360 Bahrain x2, Sutherland Cairo intern, RATP Dev GRC. Excluded: Ataccama junior compliance Hanoi hybrid, Defendify L1 SOC Portland in-office, TP 3+yrs, Tabby risk 2-4yrs finance, SOC L2/L3 and senior ATS roles, US/EU-only remote. No source blocked; several live ATS listings older than 3 days flagged in gaps/raw notes."
+    "notes": "Rotation: ATS portals (Greenhouse/Lever/Workable/Ashby/SmartRecruiters/Breezy/Recruitee/Personio) after fast Egypt/Arab SOC L1 core check. NEW discoveries: 1 verified - Monarch Money IT Support Engineer, Remote (almost anywhere), remote; plus 4 raw ATS hits needing location/Egypt-eligibility confirmation (AIFT Junior/Mid AI Security Analyst GCC/Arabic, Forward Financing Information Security Analyst I, Trinetix Junior NOC Engineer, Everience Junior IT Administrator). Duplicates previously tracked skipped: Al Ahly Momkn, TIS, MedNet, MigrationIT, IBM Middle East, Al-Futtaim, IT-Security C&T Amman/KSA, VAM Qatar, SOCOPAC, Alignerr, Partner One, ZainCash, Sutherland, Archirodon, STC Tier1 and others (~18). Excluded senior/L2/L3/3+yr, Saudi/UAE-national-only, US/UK/EU-only and foreign onsite/hybrid. No source blocked; Recruitee/Greenhouse Egypt queries empty."
   },
   "jobs": [
     {
@@ -2478,6 +2505,52 @@
       "fingerprint": "alignerr|security operations analyst|egypt",
       "firstSeenAt": "2026-12-13T19:30:57.384Z",
       "lastSeenAt": "2026-12-13T19:30:57.384Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "monarch-money-it-support-engineer-ashby",
+      "title": "IT Support Engineer",
+      "company": "Monarch Money",
+      "location": "Remote",
+      "country": "Remote (almost anywhere)",
+      "workplaceType": "remote",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "international-remote",
+      "visaRelocation": false,
+      "source": "Ashby",
+      "applyUrl": "https://jobs.ashbyhq.com/monarchmoney/85e2fa51-0142-4373-9a4c-673ad1db7070",
+      "postedDate": "2026-11-10",
+      "discoveredAt": "2026-12-13T20:02:57.140Z",
+      "experience": "2+ years IT support/help desk/IT operations",
+      "requirements": [
+        "2+ years IT support/help desk/IT operations",
+        "macOS support in cloud-first remote environment",
+        "Google Workspace, Slack, Okta or Iru/Kandji or similar IdP/MDM",
+        "IAM/SSO fundamentals",
+        "IT automation/workflow exposure",
+        "Strong written/verbal communication"
+      ],
+      "description": "Fully remote IT Support Engineer, primary point of contact for employee IT issues, SaaS administration (Okta, Google Workspace, Slack, Notion, Zoom), Mac fleet support, documentation and automations. Listing states fully remote company welcoming applicants from almost anywhere; synchronous overlap mostly 9am-2pm PT.",
+      "matchScore": 62,
+      "matchReasons": [
+        "Remote almost anywhere, so Egypt-based eligibility is plausible as stated",
+        "IT support track with Windows/Linux, Active Directory and networking fundamentals",
+        "Ticketing/documentation discipline from SOC labs, TheHive and incident workflows",
+        "CCNA and cybersecurity background adds security-aware support"
+      ],
+      "gaps": [
+        "Asks 2+ years; candidate is fresh graduate 0-2 years with labs/training",
+        "macOS fleet and Okta/Iru specifics not in core stack",
+        "Synchronous 9am-2pm PT overlap is late evening/night Cairo time",
+        "Posted 2026-11-10, outside 3-day window but still listed as open"
+      ],
+      "coverLetter": "Dear Monarch Money team, I am Yousef Mohamed Abdelaziz Elewa, a fresh cybersecurity graduate from Arab Open University based in Cairo, Egypt, applying for the IT Support Engineer role. Your fully remote model and focus on clear, high-quality employee support strongly appeal to me, and I can work remotely from Egypt with overlap for your core collaboration hours. My background combines IT support fundamentals with security operations training: Linux and Windows administration, Active Directory, TCP/IP, DNS, routing and switching, and CCNA-level networking. Through DEPI incident response training, Microsoft Student SOC foundations, SANS SEC450 Cyber Dojo exercises and hands-on SOC labs, I have practised ticket triage, documenting investigations, escalating with clear evidence, and explaining technical issues to non-technical users. I also hold CEH, CBTP, CTIGA, CNSP and HCIA-Security training, and I am familiar with identity and access concepts, account provisioning workflows and SaaS administration principles, even though Okta and Mac fleet tooling would be new platforms for me to learn quickly. I enjoy building clear help documentation, spotting repeat issues, and using automation and AI tools responsibly to make support faster. I would welcome the chance to bring a security-aware, customer-focused approach to Monarch's IT team and grow with your remote-first culture. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "monarch money|it support engineer|remote almost anywhere",
+      "firstSeenAt": "2026-12-13T20:02:57.140Z",
+      "lastSeenAt": "2026-12-13T20:02:57.140Z",
       "timesSeen": 1
     },
     {

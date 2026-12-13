@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-13T19:31:01.032Z",
-  "sweep_id": "sweep-2026-12-13T19-27-05-519Z",
-  "total_count": 60,
+  "updated_at": "2026-12-13T20:03:05.673Z",
+  "sweep_id": "sweep-2026-12-13T19-59-49-518Z",
+  "total_count": 64,
   "jobs": [
+    {
+      "id": "aift-junior-mid-ai-security-analyst-vulcan-greenhouse-raw",
+      "title": "(Junior / Mid) AI Security Analyst, Vulcan",
+      "company": "AIFT",
+      "location": "GCC roles mentioned; exact location/workplace not shown on page",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/aift/jobs/6241818004",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T20:02:57.140Z",
+      "snippet": "0-2 years cybersecurity/AI; GCC roles: Arabic for multilingual testing and ability to deliver in country. Location/workplace and Egypt/Arab eligibility need confirmation before verified inclusion."
+    },
+    {
+      "id": "forward-financing-information-security-analyst-ashby-raw",
+      "title": "Information Security Analyst",
+      "company": "Forward Financing",
+      "location": "Not stated; team in US, Dominican Republic and Canada",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/forward%20financing/0b3bfe0a-5edf-44d0-b6e4-db57d117b1db",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-11-19",
+      "discoveredAt": "2026-12-13T20:02:57.140Z",
+      "snippet": "Information Security Analyst I, 0-2 years, alert triage CrowdStrike, MITRE ATT&CK nice-to-have. Egypt remote eligibility unconfirmed."
+    },
+    {
+      "id": "trinetix-junior-noc-engineer-workable-raw",
+      "title": "Junior NOC Engineer",
+      "company": "Trinetix",
+      "location": "Not stated on page; delivery centers Europe/US/Argentina",
+      "source": "Workable",
+      "url": "https://apply.workable.com/trinetix/j/CA5FB0A01C",
+      "roleTrack": "networking-noc",
+      "postedDate": "2026-11-30",
+      "discoveredAt": "2026-12-13T20:02:57.140Z",
+      "snippet": "1-2 years NOC/network support, TCP/IP routing/switching, CCNA nice-to-have. Workplace/location and Egypt eligibility unconfirmed."
+    },
+    {
+      "id": "everience-junior-it-administrator-smartrecruiters-raw",
+      "title": "Junior IT Administrator with English",
+      "company": "Everience",
+      "location": "Not stated on page",
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/everience/744000163832374",
+      "roleTrack": "it-support",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T20:02:57.140Z",
+      "snippet": "0-6 months experience, IT service desk Windows/Office 365. Location/workplace unconfirmed; foreign onsite would be excluded."
+    },
     {
       "id": "cyber-force-soc-analyst-level-i-cairo-careers-raw",
       "title": "SOC Analyst Level I",
