@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-12T19:01:56.583Z",
+  "lastUpdated": "2026-12-13T00:59:20.028Z",
   "runSummary": {
-    "totalJobs": 18,
-    "newAddedToday": 18,
+    "totalJobs": 25,
+    "newAddedToday": 7,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -32,9 +32,25 @@
       "Indeed",
       "General web remote SOC",
       "Remotive / Remote OK / We Work Remotely",
-      "ATS portals (Greenhouse/Lever/Workable/SmartRecruiters)"
+      "ATS portals (Greenhouse/Lever/Workable/SmartRecruiters)",
+      "Bayt Egypt SOC",
+      "GulfTalent / Naukrigulf",
+      "Deloitte Middle East",
+      "Deloitte Innovation Hub Cairo",
+      "EY",
+      "KPMG",
+      "PwC ETIC Egypt",
+      "Accenture",
+      "Capgemini Egypt",
+      "DXC Technology Egypt",
+      "Atos / Eviden",
+      "NTT DATA",
+      "IBM Consulting / Avanade",
+      "Orange Business",
+      "Vodafone Egypt graduate",
+      "Graduate / intern programs Egypt"
     ],
-    "notes": "3-day window sweep 2026-12-12: 1 verified (Deloitte Tech Assurance Associate, Saudi, grc-infosec, date not shown) and 4 raw hits. Egypt/Arab SOC L1 fresh listings were almost all duplicates of the first sweep, senior/L2/L3, nationals-only, or GIU-student-only; remote SOC L1 remained US/UK/EU/India-restricted except UnderDefense with unconfirmed Egypt eligibility. No listing explicitly offered visa/relocation."
+    "notes": "Rotation: Consulting, IT services & graduate programs, after fast Egypt/Arab SOC L1 check. NEW discoveries: 7 verified + 2 raw. Top new: NTT DATA SOC Engineer L1, Riyadh, Saudi Arabia, onsite; Vodafone Discover Graduate Program Technology Cyber Security 2027, Egypt, onsite; PwC ETIC Cloud Security Associate, Cairo, Egypt, unspecified mode; Capgemini Associate Connectivity & Network Engineer, Cairo, Egypt, unspecified; PwC ETIC Business Continuity Graduate and Cybersecurity Internship, Cairo; ABS.AI Cyber Security Intern, New Cairo, onsite. Duplicates skipped as previously tracked: Al Ahly Momkn, TIS, Premier Services, IBM Middle East, ZainTech, Orange Business L1, Capgemini Service Desk, PwC Cyber GRC Graduate, STC Tier 1, Cyber Force, Odyssey, Fixed Solutions Wazuh repost on TanQeeb (same wording) - approx 12 duplicates. Most consulting hits excluded as senior/3+ years (Deloitte, EY, KPMG, DXC, Capgemini IMR). No source blocked; several listings older than 3 days but still live with future deadlines, flagged in gaps."
   },
   "jobs": [
     {
@@ -72,7 +88,11 @@
       ],
       "coverLetter": "Dear IBM Middle East hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the SOC Tier 1 Analyst role in IBM Security's KSA SOC Delivery Center in Riyadh. This role matches my profile closely: I am a fresh graduate with hands-on SOC lab experience in alert triage, log analysis and incident escalation across IBM QRadar, Splunk, Wazuh, Microsoft Sentinel and Elastic SIEM. QRadar in particular is part of my core stack, which I hope is relevant to an IBM delivery center. My certifications, CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP, plus DEPI incident response training, cover the network security and infrastructure focus you ask for, and I work across Linux and Windows/Active Directory with strong TCP/IP and DNS fundamentals. I am willing to relocate to Riyadh and to work 24x7 rotational shifts, and I value the structured training and lessons-learned culture described in the posting. I would be honoured to start my SOC career with IBM and to discuss my fit further. Thank you for your consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "ibm middle east|soc tier 1 analyst|saudi arabia",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     },
     {
       "id": "fixed-solutions-soc-analyst-tier-1-careers-sh",
@@ -111,7 +131,11 @@
       ],
       "coverLetter": "Dear Fixed Solutions hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, and I am applying for the SOC Analyst Tier 1 role. The Wazuh requirement is what drew me first: Wazuh is part of my hands-on SIEM stack alongside Splunk, IBM QRadar, Microsoft Sentinel and Elastic SIEM, where I have practised log analysis, alert triage and incident escalation in SOC labs. That maps directly onto your first-level monitoring, dashboard review and incident ticketing workflow. My training includes CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, plus DEPI incident response training, which speaks to your mandatory certification areas and to following investigation procedures carefully under pressure. I also bring Linux and Windows/Active Directory fundamentals and solid networking knowledge across TCP/IP and DNS, which helps when judging whether activity is genuinely suspicious. I am comfortable with rotational and night shifts in a 24/7 operation and with documenting findings clearly for escalation. I would welcome the chance to discuss how my Wazuh and triage experience can contribute to your SOC from day one. Thank you for your consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "fixed|soc analyst tier 1|egypt",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     },
     {
       "id": "al-ahly-momkn-soc-analyst-bayt",
@@ -149,7 +173,11 @@
       ],
       "coverLetter": "Dear Al Ahly Momkn hiring team, I am Yousef Mohamed Abdelaziz Elewa, a Cairo-based cybersecurity graduate of Arab Open University (June 2026), applying for the SOC Analyst Tier 1 position. Your listing names CEH as preferred, and I hold CEH alongside CBTP, CTIGA, CNSP, HCIA-Security and CCNA, with DEPI incident response training and Microsoft Student SOC foundations. In hands-on SOC labs I have monitored and triaged alerts across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, analysing logs for patterns and anomalies and documenting incidents for escalation, which is the core of this role. My networking background in TCP/IP, DNS, routing and switching, plus Linux and Windows/Active Directory, helps me judge alerts in context rather than in isolation. I understand a fintech SOC demands accuracy, discretion and calm work under 24/7 coverage, and I am prepared for rotational shifts. While my experience so far is training and lab based rather than a paid SOC seat, it is directly relevant and current. I would be glad to discuss how I can contribute to protecting your customers and platforms. Thank you for considering my application.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "al ahly momkn|soc analyst|egypt",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     },
     {
       "id": "outserving-plus-junior-cyber-security-analyst-linkedin",
@@ -186,7 +214,55 @@
       ],
       "coverLetter": "Dear Outserving Plus hiring team, I am Yousef Mohamed Abdelaziz Elewa, a Cairo-based cybersecurity graduate of Arab Open University (June 2026), applying for the Junior Cyber Security Analyst role in New Cairo. The 0-2 year scope fits my profile well, and I hold CEH, which your listing names as a plus, alongside CCNA, HCIA-Security, CBTP, CTIGA and CNSP. My hands-on work spans SIEM monitoring and alert triage in Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic, plus firewall and IDS/IPS concepts across FortiGate, pfSense and Palo Alto, which aligns with your SIEM, EDR and firewall monitoring duties. I also bring Linux and Windows/Active Directory administration, TCP/IP and DNS networking, and DEPI incident response training for those initial investigations. Supporting vulnerability scanning, patching follow-up and access permission reviews is exactly the kind of broad junior security work I want to grow in. The hybrid arrangement in the 5th Settlement works well for me. I would welcome an interview to discuss how I can contribute to your security operations. Thank you for your consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "outserving plus|junior cyber security analyst|egypt",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
+    },
+    {
+      "id": "ntt-data-soc-engineer-l1-riyadh-tanqeeb",
+      "title": "SOC Engineer L1",
+      "company": "NTT DATA",
+      "location": "Riyadh",
+      "country": "Saudi Arabia",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "TanQeeb",
+      "applyUrl": "https://saudi.tanqeeb.com/jobs-in-middle-east/all/jobs/021300041.html",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T00:59:10.976Z",
+      "experience": "Entry-level security/network support and monitoring",
+      "requirements": [
+        "Bachelor degree in IT/Computing or equivalent",
+        "CCNA or level 1 network security certification is good to have",
+        "Entry-level troubleshooting in security, network, data centre, systems or storage monitoring",
+        "ITIL process knowledge",
+        "On-site working in Riyadh"
+      ],
+      "description": "Entry-level Security Managed Services Engineer L1 maintaining client firewall infrastructure, monitoring infrastructure, investigating first-line incidents, ITSM ticket and chat support, patching and configuration change scheduling, shift handover and escalation to meet SLAs.",
+      "matchScore": 88,
+      "matchReasons": [
+        "Explicit entry-level L1 role, my primary soc-l1 track",
+        "CCNA held, plus HCIA-Security, CEH and firewall experience with FortiGate, pfSense and Palo Alto",
+        "SIEM monitoring and triage across Splunk, QRadar, Wazuh, Sentinel and Elastic",
+        "Willing to relocate from Egypt to Saudi Arabia"
+      ],
+      "gaps": [
+        "No visa or relocation assistance stated; joining needs a reasonable travel period from Egypt",
+        "Posting date not shown on the page; confirm still open",
+        "ITIL depth is limited"
+      ],
+      "coverLetter": "Dear NTT DATA hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, Egypt, applying for the SOC Engineer L1 role in Riyadh. This entry-level position matches my target track closely. I hold CCNA, which your listing names as valuable, alongside CEH, HCIA-Security, CBTP, CTIGA and CNSP, with DEPI incident response training and Microsoft Student SOC foundations. In hands-on SOC labs I have monitored alerts, analysed logs and triaged incidents across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, documenting findings in ticketing workflows and escalating with clear context. My networking background covers TCP/IP, DNS, routing and switching, and I have worked with FortiGate, pfSense and Palo Alto firewall concepts, IDS/IPS and Wireshark, which fits your client firewall infrastructure focus. I also bring Linux and Windows/Active Directory fundamentals for first-line investigation. I am fully willing to relocate from Egypt to Saudi Arabia and can join after a reasonable notice and travel period to arrange the move. I would welcome the chance to discuss how my L1 monitoring and troubleshooting skills can support your managed services clients. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "ntt data|soc engineer l1|saudi arabia",
+      "firstSeenAt": "2026-12-13T00:59:10.976Z",
+      "lastSeenAt": "2026-12-13T00:59:10.976Z",
+      "timesSeen": 1
     },
     {
       "id": "cigna-healthcare-cybersecurity-analyst-tanqeeb",
@@ -226,7 +302,11 @@
       ],
       "coverLetter": "Dear Cigna Healthcare hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Cybersecurity Analyst role in Riyadh. The blend of security operations, threat intelligence and governance in your Information Protection team is exactly where I want to build my career. I bring hands-on SIEM alert triage and log analysis across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic, DEPI incident response training, and certifications including CEH, CCNA and HCIA-Security. I also have ISO 27001 and IT risk fundamentals, which support the control-evidence and compliance work for KSA mandates, and I am bilingual in Arabic and English, useful for awareness content and stakeholder reporting. I am willing to relocate to Riyadh and eager to learn the SAMA and NCA frameworks and phishing-simulation tooling on the job. Working closely with your MSSP and enterprise teams in a regulated healthcare environment would be a strong start, and I would bring careful triage, clear writing and genuine enthusiasm. Thank you for considering my application; I would welcome an interview.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "cigna healthcare|cybersecurity analyst|saudi arabia",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     },
     {
       "id": "orange-business-l1-network-security-engineer-techny",
@@ -263,7 +343,11 @@
       ],
       "coverLetter": "Dear Orange Business hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the L1 Network and Security Engineer role in Heliopolis. I hold CCNA, which your listing names as a plus, together with CEH and HCIA-Security, and my networking foundation covers TCP/IP, DNS, DHCP, routing and switching. On the security side I have worked with FortiGate, pfSense and Palo Alto firewall concepts, IDS/IPS, Wireshark and Windows/Active Directory, alongside SIEM alert triage across Splunk, QRadar, Wazuh, Sentinel and Elastic. That blend suits a first point of contact who must log incidents accurately, troubleshoot methodically and escalate within SLA. I communicate clearly in English and Arabic and stay calm under ticket pressure, habits strengthened by DEPI incident response training. A hybrid L1 seat with Orange Business in Cairo would let me grow network security depth inside a major operator environment. I would welcome an interview to discuss my fit. Thank you for your time and consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "orange business|l1 network security engineer|egypt",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     },
     {
       "id": "zaintech-soc-analyst-tier-1-openedcareer",
@@ -300,7 +384,11 @@
       ],
       "coverLetter": "Dear ZainTECH hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the SOC Analyst Tier 1 role in your managed SOC in Kuwait City. Your listing prefers CEH, which I hold alongside CCNA, HCIA-Security, CBTP, CTIGA and CNSP, with DEPI incident response training and Microsoft Student SOC foundations. My hands-on practice covers SIEM console monitoring, alert triage, log analysis and escalation across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, supported by Linux, Windows/Active Directory and TCP/IP networking fundamentals. That is the daily rhythm of a managed SOC, and I am comfortable with 24x7 rotational shifts and with documenting incidents clearly for clients and the next shift. I am open to relocating to Kuwait for this opportunity and to growing within ZainTECH's regional security practice. While my SOC experience so far comes from intensive labs and training rather than a paid seat, it is current, relevant and directly transferable. I would welcome the chance to discuss my fit. Thank you for your consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "zaintech|soc analyst tier 1|kuwait",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     },
     {
       "id": "sita-security-analyst-soc-amman-alibabatrading",
@@ -337,7 +425,56 @@
       ],
       "coverLetter": "Dear SITA hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Security Analyst SOC role in Amman. Your preference for Elastic or Splunk experience fits my stack well: I have practised alert triage, log analysis and incident escalation across Splunk, Elastic SIEM, IBM QRadar, Wazuh and Microsoft Sentinel in hands-on SOC labs, with DEPI incident response training and Microsoft Student SOC foundations. My certifications include CEH, CCNA and HCIA-Security, and I bring Linux, Windows and Active Directory administration plus TCP/IP and DNS networking, which matches your environment. Playbook-driven triage, careful documentation and clear escalation are exactly the habits I have trained. I am open to relocating to Amman and to the hybrid working pattern, and I am eager to build EDR/XDR and ServiceNow depth within an aviation technology SOC. I would welcome an interview to discuss how my current SIEM experience can contribute to your team's monitoring and response work. Thank you for your time and consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "sita|security analyst soc|jordan",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
+    },
+    {
+      "id": "vodafone-discover-graduate-cyber-security-2027-egypt-role",
+      "title": "Discover Graduate Program | Technology | Cyber Security | 2027",
+      "company": "Vodafone Egypt",
+      "location": "Egypt",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "fresh-grad",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Role",
+      "applyUrl": "https://role.com/jobs/discover-graduate-program-technology-cyber-security-2027-53534498",
+      "postedDate": "2026-10-22",
+      "discoveredAt": "2026-12-13T00:59:10.976Z",
+      "experience": "Fresh graduates of 2025, 2026 or January 2027",
+      "requirements": [
+        "Bachelor degree in Computer Science, IT, Computer Engineering, Cybersecurity or related field",
+        "Networking fundamentals: TCP/IP, DNS, ports and protocols",
+        "Basic programming or scripting such as Python or PowerShell",
+        "Windows and Linux operating systems",
+        "Cybersecurity concepts: authentication, authorization, access control, least privilege",
+        "IAM/UAM knowledge preferred but not mandatory"
+      ],
+      "description": "12-month Discover graduate program in Vodafone Egypt with rotations in Technology Cyber Security, business exposure, continuous learning and corporate networking, with a focus on identity security.",
+      "matchScore": 84,
+      "matchReasons": [
+        "2026 cybersecurity graduate, exactly the eligible cohort",
+        "TCP/IP, DNS, Windows/Linux and Active Directory are core strengths",
+        "CEH, CCNA and HCIA-Security plus SOC labs in five SIEM platforms",
+        "Egypt-based, no relocation barrier"
+      ],
+      "gaps": [
+        "Listing asks males to have completed military service in 2024 or 2025; eligibility on that point needs confirming",
+        "Posted 2026-10-22, outside the 3-day window; confirm still open",
+        "IAM-specific depth is developing rather than specialist"
+      ],
+      "coverLetter": "Dear Vodafone Egypt hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Discover Graduate Program in Technology Cyber Security for 2027. As a 2026 graduate I fall within your eligible cohort, and cybersecurity is the field I have deliberately trained for. I hold CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP, with DEPI incident response training, Microsoft Student SOC foundations and SANS SEC450 Cyber Dojo exercises including two end-to-end attack scenarios. My hands-on work covers alert triage and log analysis in Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, plus MITRE ATT&CK mapping, TheHive ticketing and MISP threat intelligence. The program foundations you list match my profile well: TCP/IP and DNS networking, Windows and Linux systems, Active Directory, and access control and least-privilege concepts from my security training. I am eager to build deeper identity and access management skills through your rotations while contributing strong analytical and troubleshooting habits from day one. I would be proud to start my career with Vodafone Egypt and welcome the opportunity to discuss my fit. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "vodafone egypt|discover graduate program technology cyber security 2027|egypt",
+      "firstSeenAt": "2026-12-13T00:59:10.976Z",
+      "lastSeenAt": "2026-12-13T00:59:10.976Z",
+      "timesSeen": 1
     },
     {
       "id": "it-security-ct-soc-analyst-level-1-amman-smartrecruiters",
@@ -374,7 +511,11 @@
       ],
       "coverLetter": "Dear IT-Security C&T hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the SOC Analyst Level 1 role in Amman. Your requirements read like my training plan: CEH is preferred and I hold it, CCNA is named and I hold that too, alongside HCIA-Security, CBTP, CTIGA and CNSP. My hands-on SOC practice covers SIEM monitoring, alert triage, log analysis and incident handling across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic, with DEPI incident response training behind it. I also bring Linux and Windows security fundamentals and networking knowledge across switches, routers, firewalls, TCP/IP and DNS, which helps when following up incidents with IT teams. I am prepared for 24x7 rotational work and open to relocating to Amman for this opportunity. Joining a specialist security consultancy would be an excellent environment to turn my lab experience into operational craft. I would welcome the opportunity to discuss my application in more detail. Thank you for your time and consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "it security c t|soc analyst level 1 amman jordan|jordan",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     },
     {
       "id": "premier-services-soc-analyst-l1-linkedin",
@@ -410,7 +551,55 @@
       ],
       "coverLetter": "Dear Premier Services recruitment team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, and I am applying for the SOC Analyst L1 opportunity in Maadi with your multinational IT client. SOC L1 is my primary target track, and my preparation has been built around it: hands-on labs in Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM covering log analysis, alert triage, incident documentation and escalation, supported by DEPI incident response training and Microsoft Student SOC foundations. My certifications include CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, giving me both security monitoring and the networking depth, TCP/IP, DNS, routing and switching, to interpret alerts properly. I also work comfortably across Linux and Windows/Active Directory environments. I am available for shift-based SOC work in Maadi and keen to bring careful, well-documented first-level analysis to your client's team. I would appreciate the opportunity to discuss my fit in more detail and can share my CV and certification details on request. Thank you for your time and consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "premier services|soc analyst l1|egypt",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
+    },
+    {
+      "id": "pwc-etic-cloud-security-associate-cairo-drjobpro",
+      "title": "ETIC, Cyber Security Cloud Security Associate",
+      "company": "PwC",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": true,
+      "source": "DrJobPro",
+      "applyUrl": "https://www.drjobpro.com/egypt/jobs/etic-cyber-security-cloud-security-associate-cairo-pricewaterhousecoopers-MWHUE9WL279DO7E",
+      "postedDate": "2026-11-15",
+      "discoveredAt": "2026-12-13T00:59:10.976Z",
+      "experience": "Typically 0-4 years; previous cloud or cybersecurity experience helpful but not required",
+      "requirements": [
+        "Cloud and infrastructure fundamentals across Azure/AWS, TCP/IP, firewalls, Windows/Linux",
+        "Microsoft Defender and Microsoft Sentinel familiarity",
+        "KQL fundamentals and scripting with PowerShell or Python",
+        "Vulnerability management and CVSS prioritisation",
+        "Certifications such as AZ-900, SC-900, Security+ or Network+ desirable"
+      ],
+      "description": "Graduate/Associate in PwC ETIC Cloud and Infrastructure Security, Cairo: support cloud security assessments, Defender XDR policies, Sentinel analytics rules, Purview DLP, vulnerability scans, identity reviews and evidence packs.",
+      "matchScore": 82,
+      "matchReasons": [
+        "Microsoft Sentinel and KQL query building are in my core stack",
+        "0-4 year band with experience not required fits a fresh graduate",
+        "Firewall, Windows/Linux, TCP/IP and vulnerability fundamentals align with CCNA, CEH and HCIA-Security",
+        "Cairo-based ETIC role with a February 2027 application deadline"
+      ],
+      "gaps": [
+        "No AZ-900, SC-900 or CCSK certification yet",
+        "Cloud posture tooling such as Wiz or Prisma Cloud is new to me",
+        "Posted 2026-11-15, outside the 3-day window"
+      ],
+      "coverLetter": "Dear PwC ETIC hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the ETIC Cyber Security Cloud Security Associate role. Your listing welcomes candidates whose cloud experience is still developing, and my foundation is directly relevant. Microsoft Sentinel is part of my hands-on SIEM stack alongside Splunk, IBM QRadar, Wazuh and Elastic, where I have built KQL queries, triaged alerts and analysed logs in SOC labs and SANS SEC450 Cyber Dojo scenarios. I hold CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP, with DEPI incident response training, giving me solid grounding in TCP/IP networking, firewalls, Windows and Linux systems, Active Directory and vulnerability prioritisation. I understand identity, least privilege and access review concepts and I document findings carefully, which suits your evidence packs and control trackers. I am motivated to deepen my Azure, Defender XDR and Purview skills quickly while contributing reliable analysis from the start. Joining PwC ETIC in Cairo would be an excellent first step in consulting, and I would welcome an interview. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "pwc|etic cyber security cloud security associate|egypt",
+      "firstSeenAt": "2026-12-13T00:59:10.976Z",
+      "lastSeenAt": "2026-12-13T00:59:10.976Z",
+      "timesSeen": 1
     },
     {
       "id": "it-security-ct-soc-analyst-level-1-ksa-smartrecruiters",
@@ -447,7 +636,11 @@
       ],
       "coverLetter": "Dear IT-Security C&T hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the SOC Analyst Level 1 role in Saudi Arabia. I hold CEH and CCNA, both named in your requirements, together with HCIA-Security, CBTP, CTIGA and CNSP, and DEPI incident response training. My practical SOC experience comes from intensive labs across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, covering alert triage, log analysis, incident documentation and escalation, plus vulnerability scanning concepts. Networking depth in TCP/IP, DNS, routing, switching and firewalls, and Linux and Windows administration, support the follow-up work with IT teams that your posting describes. I am comfortable with 24x7 rotational shifts and open to relocating to Saudi Arabia for this role. I would appreciate clarification on the work location and eligibility, and I would welcome an interview to discuss how my current, relevant training can contribute to your SOC team from the start. Thank you for considering my application.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "it security c t|soc analyst level 1 ksa|saudi arabia",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     },
     {
       "id": "help-ag-security-engineer-defender-purview-l1-jobsdxb",
@@ -484,7 +677,54 @@
       ],
       "coverLetter": "Dear Help AG hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Security Engineer L1 role focused on Microsoft Defender and Purview in Dubai. Microsoft Sentinel is part of my core SIEM stack, alongside Splunk, IBM QRadar, Wazuh and Elastic, where I have practised alert triage, log analysis and incident escalation in SOC labs, supported by Microsoft Student SOC foundations and DEPI incident response training. My certifications include CEH, CCNA and HCIA-Security, and I bring Windows and Active Directory administration, TCP/IP and DNS networking, and firewall and IDS/IPS fundamentals that support Defender and identity-related investigations. I am keen to deepen my Defender XDR and Purview skills within Help AG's managed security practice and to work the 24/7 SOC rotation onsite in Dubai; I am open to relocating for the role. Careful documentation, calm triage and clear escalation are habits I have built deliberately. I would welcome an interview to discuss how I can contribute and grow with your team. Thank you for your consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "help ag|security engineer microsoft defender purview|uae",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
+    },
+    {
+      "id": "capgemini-associate-connectivity-network-engineer-cairo-jooble",
+      "title": "Associate Connectivity & Network Engineer",
+      "company": "Capgemini",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "networking-noc",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Jooble",
+      "applyUrl": "https://eg.jooble.org/jdp/8395498762553089876",
+      "postedDate": "2026-12-05",
+      "discoveredAt": "2026-12-13T00:59:10.976Z",
+      "experience": "0-3 years in technical support, network support or IT operations",
+      "requirements": [
+        "Bachelor degree in Computer Science, Computer Engineering, IT or related field",
+        "TCP/IP, DNS, DHCP, VLANs, routing and switching",
+        "Windows and Linux operating systems, VMware familiarity",
+        "Network security, firewalls and VPN basics",
+        "CCNA, Network+ or VMware certification a plus"
+      ],
+      "description": "Associate role in Cairo supporting network, system and connectivity issues: monitor infrastructure, troubleshoot LAN/WAN/Wi-Fi/VPN, support Windows/Linux and VMware, configure switches, routers and firewalls, respond within service levels.",
+      "matchScore": 80,
+      "matchReasons": [
+        "CCNA held, named as a plus, with routing, switching, TCP/IP and DNS strength",
+        "0-3 year band fits a June 2026 graduate",
+        "VMware, Linux, Windows/Active Directory and firewall experience match the stack",
+        "Recent posting dated 2026-12-05 in Cairo"
+      ],
+      "gaps": [
+        "Networking/NOC track rather than primary SOC L1 track",
+        "Workplace type not stated on the listing"
+      ],
+      "coverLetter": "Dear Capgemini hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Associate Connectivity and Network Engineer role. The 0-3 year scope fits my profile, and I hold CCNA, which your listing names as a plus, alongside CEH, HCIA-Security, CBTP, CTIGA and CNSP. My networking foundation covers TCP/IP, DNS, DHCP, VLANs, routing and switching, and I have hands-on familiarity with FortiGate, pfSense and Palo Alto firewall concepts, VPN and IDS/IPS, which supports your LAN, WAN and connectivity troubleshooting duties. I also work across Linux and Windows/Active Directory, have VMware virtualization experience from my labs, and I am used to monitoring systems, documenting incidents and escalating with clear context from SOC training in Splunk, QRadar, Wazuh, Sentinel and Elastic. That combination of network support discipline and security awareness would help me resolve connectivity issues while spotting risks early. I communicate clearly, learn new tooling quickly and value service-level reliability. I would welcome the chance to discuss how I can contribute to Capgemini in Cairo. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "capgemini|associate connectivity network engineer|egypt",
+      "firstSeenAt": "2026-12-13T00:59:10.976Z",
+      "lastSeenAt": "2026-12-13T00:59:10.976Z",
+      "timesSeen": 1
     },
     {
       "id": "al-futtaim-information-security-analyst-gulftalent",
@@ -520,7 +760,11 @@
       ],
       "coverLetter": "Dear Al Futtaim Group hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Information Security Analyst role in Dubai. IBM QRadar is part of my core SIEM stack, alongside Splunk, Wazuh, Microsoft Sentinel and Elastic, where I have practised SOC event monitoring, alert triage, log investigation and incident documentation in hands-on labs. My certifications include CEH, CCNA and HCIA-Security, with DEPI incident response training, and I bring IDS/IPS and firewall fundamentals, vulnerability scanning concepts, and Linux and Windows/Active Directory administration. That combination maps well onto your monitoring, investigation and response support duties. I am open to relocating to Dubai and to growing my QRadar administration skills within a large, diverse group environment. Careful analysis, clear reporting and calm follow-through during incidents are strengths I have deliberately built. I would welcome the opportunity to discuss how I can contribute to your security operations and develop with the team. Thank you for considering my application.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "al futtaim|information security analyst|uae",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     },
     {
       "id": "ratp-dev-jr-cybersecurity-grc-engineer-takeoff",
@@ -557,7 +801,54 @@
       ],
       "coverLetter": "Dear RATP Dev Mobility Cairo hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Jr Cybersecurity GRC Engineer role. My profile combines technical security with governance fundamentals: ISO 27001, IT risk and compliance basics sit alongside CEH, CCNA and HCIA-Security, and hands-on SIEM monitoring across Splunk, QRadar, Wazuh, Sentinel and Elastic. That technical grounding helps when maintaining risk registers, gathering audit evidence and monitoring whether controls actually operate, rather than treating them as paperwork. I write clearly in English and Arabic, document carefully, and understand from DEPI incident response training how governance and operations connect during real incidents. Contributing to the security governance of Cairo's mobility infrastructure is meaningful work, and a junior GRC seat is where I can build audit and framework depth across ISO 27001 and NIST while staying close to technical teams. I would welcome an interview to discuss how I can support your compliance and risk activities. Thank you for considering my application.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "ratp dev mobility cairo|jr cybersecurity grc engineer|egypt",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
+    },
+    {
+      "id": "pwc-etic-business-continuity-graduate-cairo-drjobpro",
+      "title": "ETIC, Cyber Security Business Continuity - Graduate Program",
+      "company": "PwC",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "internship",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "DrJobPro",
+      "applyUrl": "https://www.drjobpro.com/egypt/jobs/etic-cyber-security-business-continuity-graduate-program-cairo-pricewaterhousecoopers-MWY6RXFP27FM0LF",
+      "postedDate": "2026-11-26",
+      "discoveredAt": "2026-12-13T00:59:10.976Z",
+      "experience": "Intern/Trainee; recently graduated in Information Security or related field",
+      "requirements": [
+        "Recently graduated in Business Administration, Business Informatics, Information Security or related field",
+        "Understanding of enterprise threats, vulnerabilities and resilience countermeasures",
+        "Analytical and problem-solving skills, teamwork",
+        "Interest in ISO 22301, NIST and resilience standards"
+      ],
+      "description": "PwC ETIC Cairo graduate program in cyber resilience: assist resilience risk assessments, business continuity and crisis management plans, incident response preparedness, compliance learning and client reporting.",
+      "matchScore": 78,
+      "matchReasons": [
+        "Recent Information Security graduate, matching the stated profile",
+        "ISO 27001 and GRC fundamentals plus DEPI incident response training",
+        "Threat and vulnerability understanding from CEH and SOC labs",
+        "Cairo-based with February 2027 deadline"
+      ],
+      "gaps": [
+        "Business continuity standards such as ISO 22301 are new to me",
+        "GRC track rather than primary SOC L1 track",
+        "Posted 2026-11-26, outside the 3-day window"
+      ],
+      "coverLetter": "Dear PwC ETIC hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the ETIC Cyber Security Business Continuity Graduate Program. I recently graduated in cybersecurity, which matches your stated profile, and I bring both technical security grounding and an interest in resilience. I hold CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP, with DEPI incident response training, Microsoft Student SOC foundations and ISO 27001 and GRC fundamentals. In SOC labs I have triaged alerts and analysed logs across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, mapping activity to MITRE ATT&CK and documenting incidents for escalation, which gives me a practical view of enterprise threats and vulnerabilities. That perspective would help when assisting resilience risk assessments, continuity plan testing and incident response preparedness for clients. I am analytical, organised and comfortable producing clear reports for technical and non-technical audiences. I am eager to learn ISO 22301 and NIST resilience standards under experienced mentors at PwC ETIC in Cairo. I would welcome an interview to discuss my fit. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "pwc|etic cyber security business continuity graduate program|egypt",
+      "firstSeenAt": "2026-12-13T00:59:10.976Z",
+      "lastSeenAt": "2026-12-13T00:59:10.976Z",
+      "timesSeen": 1
     },
     {
       "id": "encryptedge-labs-junior-soc-analyst-internship-builtin",
@@ -594,7 +885,53 @@
       ],
       "coverLetter": "Dear EncryptEdge Labs team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Junior SOC Analyst Internship. A remote, work-from-anywhere program built around Wazuh, Splunk and QRadar is an ideal fit: those platforms form my core SIEM stack, together with Microsoft Sentinel and Elastic, where I have practised log analysis, alert triage and incident escalation in SOC labs. My certifications include CEH, CCNA and HCIA-Security, with DEPI incident response training, and I bring TCP/IP, DNS, firewall basics, and Linux and Windows administration. I am looking for exactly this kind of mentored, hands-on SOC experience to convert strong training into operational judgement, and the capstone structure appeals to me. I have a reliable setup for remote work from Cairo and can commit fully to the eight-week program and its shift or session schedule. I would be grateful for the opportunity to learn from your mentors and to contribute careful, well-documented analysis. Thank you for considering my application; I would welcome next steps.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "encryptedge labs|junior soc analyst internship|work from anywhere",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
+    },
+    {
+      "id": "pwc-etic-cybersecurity-internship-cairo-zeroxp",
+      "title": "ETIC, Cybersecurity Internship / Working Student",
+      "company": "PwC",
+      "location": "Cairo - ETIC",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "internship",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "ZeroXP",
+      "applyUrl": "https://zeroxp.careers/jobs/etic-cybersecurity-internship-working-student-pwc-global-5ac35a91-f7c3-4f51-808a-b1fdc38ef823",
+      "postedDate": "2026-11-04",
+      "discoveredAt": "2026-12-13T00:59:10.976Z",
+      "experience": "Intern/Trainee; prior cybersecurity experience not required",
+      "requirements": [
+        "Analytical academic background in technology, engineering, business, economics or law",
+        "Strong research, analytical and communication skills",
+        "Strong English; German or Dutch particularly valuable",
+        "Teamwork, ownership and willingness to learn"
+      ],
+      "description": "PwC ETIC Cairo internship supporting Cyber, Risk and Regulatory project teams: research, control and documentation reviews, client-ready presentations and reports, exposure to cyber risk, governance and resilience.",
+      "matchScore": 76,
+      "matchReasons": [
+        "Cybersecurity degree plus ISO 27001/GRC fundamentals exceed the no-experience baseline",
+        "Strong documentation habits from SOC ticketing and incident reports",
+        "Cairo ETIC location with posting open to November 2027"
+      ],
+      "gaps": [
+        "Aimed at students; I graduated June 2026, so eligibility needs confirming",
+        "German or Dutch would be an advantage and I do not offer either",
+        "Posted 2026-11-04, outside the 3-day window"
+      ],
+      "coverLetter": "Dear PwC ETIC hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the ETIC Cybersecurity Internship. Although the listing welcomes candidates without prior cybersecurity experience, I bring a directly relevant foundation: CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP, DEPI incident response training, and ISO 27001 and GRC fundamentals. In hands-on SOC labs I have analysed logs and triaged alerts across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, mapped findings to MITRE ATT&CK and written clear incident documentation for escalation, which suits your research, control review and client reporting work. I am comfortable turning technical detail into structured, readable outputs for non-technical audiences and I enjoy learning how organisations manage cyber risk, governance and resilience. My English communication is strong, and I work carefully with documents, data and presentations. Joining PwC ETIC in Cairo would let me build consulting skills while contributing genuine security knowledge from day one. I would welcome the opportunity to discuss my application further. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "pwc|etic cybersecurity internship working student|egypt",
+      "firstSeenAt": "2026-12-13T00:59:10.976Z",
+      "lastSeenAt": "2026-12-13T00:59:10.976Z",
+      "timesSeen": 1
     },
     {
       "id": "arrow-electronics-technical-support-l1-vmware-linkedin",
@@ -631,7 +968,11 @@
       ],
       "coverLetter": "Dear Arrow Electronics hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Technical Support Specialist Level 1 role for VMware by Broadcom in New Cairo. Virtualization is part of my systems foundation: I have worked with VMware alongside Linux and Windows/Active Directory administration, and my CCNA gives me solid TCP/IP, routing and switching knowledge for diagnosing connectivity issues during support sessions. My wider training, CEH, HCIA-Security and DEPI incident response, has built careful troubleshooting habits, clear documentation and calm communication under pressure, all essential for phone, email and remote-session support in English. I am eager to deepen my vSphere, ESXi and vCenter expertise within Arrow's specialist support environment and to learn structured case handling from experienced colleagues. An entry-level L1 seat in New Cairo is a practical place to build that depth while delivering reliable help to customers. I would welcome an interview to discuss my fit and availability. Thank you for your time and consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "arrow electronics|technical support specialist level 1 vmware by broadcom|egypt",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     },
     {
       "id": "capgemini-associate-service-desk-analyst-snpro",
@@ -668,7 +1009,52 @@
       ],
       "coverLetter": "Dear Capgemini hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Associate Service Desk Analyst role. First-line support draws on exactly the foundations I have built: Windows and Active Directory administration including account and access tasks, Linux familiarity, and CCNA-level networking across TCP/IP, DNS, routing and switching for network and VPN troubleshooting. My security training, CEH, HCIA-Security and DEPI incident response, adds careful identity verification habits around password resets and access requests, plus clear ticket documentation and calm communication with users under SLA pressure. I am comfortable supporting users by phone, email and chat in English and Arabic, and I learn new tooling quickly, including Microsoft 365 administration tasks. Starting at Capgemini's Cairo service desk would give me structured IT operations experience inside a global organisation while I continue developing toward security operations. I would welcome an interview to discuss my availability for onsite work and shifts. Thank you for considering my application.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "capgemini|associate service desk analyst|egypt",
+      "firstSeenAt": "2026-12-12T16:12:20.558Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
+    },
+    {
+      "id": "absai-cyber-security-intern-new-cairo",
+      "title": "Cyber Security Intern",
+      "company": "ABS.AI",
+      "location": "First Settlement, New Cairo",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "internship",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "ABS.AI careers",
+      "applyUrl": "https://absai.dev/en/careers/jobs/cyber-security-intern",
+      "postedDate": "2026-11-18",
+      "discoveredAt": "2026-12-13T00:59:10.976Z",
+      "experience": "Students and fresh graduates welcome; 3-month internship",
+      "requirements": [
+        "Basic networks, operating systems and IT fundamentals",
+        "Cybersecurity and information security principles",
+        "Linux and Windows, TCP/IP, DNS, HTTP and firewalls",
+        "Analytical thinking and willingness to learn"
+      ],
+      "description": "3-month unpaid internship at ABS.AI office in First Settlement, New Cairo: monitor basic threats, support vulnerability assessment, security checks, configuration review and security documentation.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Fresh graduates explicitly welcome",
+        "Network security, vulnerability and Linux/Windows skills exceed the basic baseline",
+        "New Cairo location is reachable from Cairo"
+      ],
+      "gaps": [
+        "Unpaid 3-month internship, below graduate-role level",
+        "Posted 2026-11-18, outside the 3-day window; confirm still open"
+      ],
+      "coverLetter": "Dear ABS.AI hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Cyber Security Intern role in New Cairo. Your listing welcomes fresh graduates, and I bring a strong practical foundation for an intern: CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP, with DEPI incident response training and Microsoft Student SOC foundations. I have hands-on experience monitoring alerts and analysing logs across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, plus network security work covering TCP/IP, DNS, firewalls, IDS/IPS and Wireshark. I work across Linux and Windows/Active Directory and understand vulnerability assessment and CVSS-based prioritisation, so I could support your security checks, configuration reviews and documentation under supervision from the start. I document findings clearly, follow ethical security practice and learn new tools quickly. Even as an internship, this would be a valuable step to apply my training in a real technical team, and I would take the work seriously. I would welcome the chance to discuss my fit for ABS.AI. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "abs ai|cyber security intern|egypt",
+      "firstSeenAt": "2026-12-13T00:59:10.976Z",
+      "lastSeenAt": "2026-12-13T00:59:10.976Z",
+      "timesSeen": 1
     },
     {
       "id": "deloitte-associate-tech-assurance-gulftalent",
@@ -708,7 +1094,11 @@
       ],
       "coverLetter": "Dear Deloitte Middle East hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Associate role in Tech Assurance in Saudi Arabia. My background is technical security with a governance layer: alongside hands-on SOC lab work in Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, I have studied ISO 27001, IT risk and compliance fundamentals, which is what draws me to control testing and assurance work. I hold CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, and I work across Linux, Windows and Active Directory, networking and firewalls, so I can understand the IT environments behind GITC and ITAC controls rather than testing them in the abstract. I am honest that my experience so far is training and lab based rather than audit engagements, and I do not yet hold CISA, but I am prepared to pursue it and to learn Deloitte methodology quickly. I am willing to relocate to Saudi Arabia and travel within the Middle East for engagements, and I write and speak Arabic and English. I would welcome the chance to discuss how my technical grounding can contribute to your Tech Assurance team. Thank you for your consideration.",
       "salary": "",
-      "status": "new"
+      "status": "new",
+      "fingerprint": "deloitte touche m e|associate tech assurance|saudi arabia",
+      "firstSeenAt": "2026-12-12T19:01:50.015Z",
+      "lastSeenAt": null,
+      "timesSeen": 1
     }
   ]
 }

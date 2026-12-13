@@ -1,7 +1,212 @@
 {
-  "lastUpdated": "2026-12-12T19:01:56.583Z",
+  "lastUpdated": "2026-12-13T00:59:20.028Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-13T00-55-27-496Z",
+      "startedAt": "2026-12-13T00:55:27.516Z",
+      "finishedAt": "2026-12-13T00:59:10.976Z",
+      "windowDays": 3,
+      "newVerified": 7,
+      "newRaw": 2,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "consulting-graduate",
+      "notes": "Rotation: Consulting, IT services & graduate programs, after fast Egypt/Arab SOC L1 check. NEW discoveries: 7 verified + 2 raw. Top new: NTT DATA SOC Engineer L1, Riyadh, Saudi Arabia, onsite; Vodafone Discover Graduate Program Technology Cyber Security 2027, Egypt, onsite; PwC ETIC Cloud Security Associate, Cairo, Egypt, unspecified mode; Capgemini Associate Connectivity & Network Engineer, Cairo, Egypt, unspecified; PwC ETIC Business Continuity Graduate and Cybersecurity Internship, Cairo; ABS.AI Cyber Security Intern, New Cairo, onsite. Duplicates skipped as previously tracked: Al Ahly Momkn, TIS, Premier Services, IBM Middle East, ZainTech, Orange Business L1, Capgemini Service Desk, PwC Cyber GRC Graduate, STC Tier 1, Cyber Force, Odyssey, Fixed Solutions Wazuh repost on TanQeeb (same wording) - approx 12 duplicates. Most consulting hits excluded as senior/3+ years (Deloitte, EY, KPMG, DXC, Capgemini IMR). No source blocked; several listings older than 3 days but still live with future deadlines, flagged in gaps.",
+      "githubStatus": "Pending GitHub commit after save; will record via recordGithubSync.",
+      "sources": [
+        {
+          "source": "Bayt Egypt SOC",
+          "method": "search",
+          "urlOrQuery": "SOC Analyst L1 Tier 1 Egypt Cairo job December 2026 Wuzzuf Bayt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Fast core check: Al Ahly Momkn and TIS only, both previously tracked duplicates."
+        },
+        {
+          "source": "Wuzzuf",
+          "method": "search",
+          "urlOrQuery": "site:wuzzuf.net SOC analyst cybersecurity Egypt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "L2 SOC engineer and L2/L3 support only; excluded by level."
+        },
+        {
+          "source": "LinkedIn",
+          "method": "search",
+          "urlOrQuery": "LinkedIn SOC analyst L1 Egypt hiring December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Premier Services and Odyssey duplicates; rest previously tracked."
+        },
+        {
+          "source": "GulfTalent / Naukrigulf",
+          "method": "search",
+          "urlOrQuery": "\"SOC Analyst\" \"Tier 1\" Saudi UAE Qatar Kuwait December 2026 job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "IBM, ZainTech and STC duplicates; others 3+ years or L2/L3."
+        },
+        {
+          "source": "Deloitte Middle East",
+          "method": "search",
+          "urlOrQuery": "Deloitte Middle East cybersecurity SOC analyst graduate Egypt Saudi UAE job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 6,
+          "eligibleFound": 0,
+          "notes": "All senior or 3+ years, including SOC L2; excluded. Associate Tech Assurance already tracked."
+        },
+        {
+          "source": "Deloitte Innovation Hub Cairo",
+          "method": "search",
+          "urlOrQuery": "Deloitte Egypt associate cybersecurity graduate innovation hub job Cairo",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "IAM engineer 0-3 years posted April 2026, too stale; rest senior/lead/3+ years."
+        },
+        {
+          "source": "EY",
+          "method": "search",
+          "urlOrQuery": "EY Egypt Saudi UAE cybersecurity consultant analyst junior SOC job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Technology Risk Cairo and GRC UAE both 3+ years; excluded."
+        },
+        {
+          "source": "KPMG",
+          "method": "search",
+          "urlOrQuery": "KPMG Egypt Saudi cybersecurity analyst associate graduate job SOC",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Only senior Digital Trust cyber defense, 5+ years; excluded."
+        },
+        {
+          "source": "PwC ETIC Egypt",
+          "method": "search",
+          "urlOrQuery": "EY KPMG PwC Egypt cybersecurity analyst graduate program job 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 3,
+          "notes": "New: Cloud Security Associate, Business Continuity Graduate, Cybersecurity Internship. Cyber GRC Graduate already tracked duplicate."
+        },
+        {
+          "source": "Accenture",
+          "method": "search",
+          "urlOrQuery": "\"SOC Analyst\" Kuwait Accenture L1 job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 1,
+          "notes": "SOC Analyst L1 Kuwait City kept raw: body says L1/L2 and a mirror says closed."
+        },
+        {
+          "source": "Capgemini Egypt",
+          "method": "search",
+          "urlOrQuery": "Capgemini Cairo Egypt cybersecurity SOC analyst associate job December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 13,
+          "eligibleFound": 1,
+          "notes": "New Associate Connectivity & Network Engineer. SOC IMR and cloud identity roles 3+ years; service desk already tracked."
+        },
+        {
+          "source": "DXC Technology Egypt",
+          "method": "search",
+          "urlOrQuery": "DXC Technology Egypt graduate associate IT support security job Cairo",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 6,
+          "eligibleFound": 0,
+          "notes": "Container security 6-9 years and other roles 4-5+ years; excluded."
+        },
+        {
+          "source": "Atos / Eviden",
+          "method": "search",
+          "urlOrQuery": "Atos Eviden Egypt Morocco security operations analyst junior job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 1,
+          "notes": "No eligible Atos role in Egypt/Arab countries; surfaced Rabat SOC Level 1 kept raw, French required."
+        },
+        {
+          "source": "NTT DATA",
+          "method": "search",
+          "urlOrQuery": "NTT DATA Atos Eviden Egypt Saudi UAE security analyst SOC junior job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 1,
+          "notes": "New SOC Engineer L1 Riyadh entry-level verified on TanQeeb. L2 SIEM role excluded."
+        },
+        {
+          "source": "IBM Consulting / Avanade",
+          "method": "search",
+          "urlOrQuery": "Avanade IBM Consulting Egypt cybersecurity analyst graduate SOC job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "IBM Tier 1 already tracked; other IBM roles India/Philippines hybrid or senior; no Avanade Egypt role."
+        },
+        {
+          "source": "Orange Business",
+          "method": "search",
+          "urlOrQuery": "Orange Business Vodafone Egypt junior network security SOC engineer job December",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "L1 Network and Security Engineer already tracked duplicate; L2 role excluded."
+        },
+        {
+          "source": "Vodafone Egypt graduate",
+          "method": "search",
+          "urlOrQuery": "Vodafone Egypt cybersecurity SOC analyst graduate trainee job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 1,
+          "notes": "New Discover Graduate Program Technology Cyber Security 2027 verified; military-service condition flagged."
+        },
+        {
+          "source": "Graduate / intern programs Egypt",
+          "method": "search",
+          "urlOrQuery": "\"cybersecurity trainee\" OR \"SOC intern\" Egypt Cairo graduate program 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "New ABS.AI Cyber Security Intern New Cairo. MoneyFellows intern is GIU-students only; Thndr intern from April."
+        },
+        {
+          "source": "GitHub repo data",
+          "method": "browser",
+          "urlOrQuery": "https://raw.githubusercontent.com/youssefsecure1-bit/soc-job-radar/main/data/jobs.json",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 18,
+          "eligibleFound": 0,
+          "notes": "Checked existing jobs.json for dedupe; TanQeeb Wazuh T1 matches Fixed Solutions wording, treated as duplicate and not resent."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-12T18-58-51-487Z",
       "startedAt": "2026-12-12T18:58:51.487Z",
@@ -9,6 +214,9 @@
       "windowDays": 3,
       "newVerified": 1,
       "newRaw": 4,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "",
       "notes": "3-day window sweep 2026-12-12: 1 verified (Deloitte Tech Assurance Associate, Saudi, grc-infosec, date not shown) and 4 raw hits. Egypt/Arab SOC L1 fresh listings were almost all duplicates of the first sweep, senior/L2/L3, nationals-only, or GIU-student-only; remote SOC L1 remained US/UK/EU/India-restricted except UnderDefense with unconfirmed Egypt eligibility. No listing explicitly offered visa/relocation.",
       "githubStatus": "GitHub commit pending: saveSweepResults called first per workflow; exportData + push to main and recordGithubSync follow immediately.",
       "sources": [
@@ -211,6 +419,9 @@
       "windowDays": 30,
       "newVerified": 17,
       "newRaw": 15,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "",
       "notes": "First sweep (30-day window, wider for a few still-live listings flagged in gaps). Egypt SOC L1 strongest: Al Ahly Momkn, Premier Maadi, Fixed Solutions Wazuh. Gulf: IBM Riyadh fresh-grad Tier 1 and Cigna Riyadh stand out; no listing explicitly offered visa/relocation, so all visaRelocation=false. Remote-worldwide SOC L1 open to Egypt was essentially empty (US/UK/EU/India-restricted); only a work-from-anywhere internship verified. Wuzzuf/Forasna/Indeed Egypt yielded no eligible junior SOC roles.",
       "githubStatus": "GitHub connector not connected; data saved in Space, export pending",
       "sources": [

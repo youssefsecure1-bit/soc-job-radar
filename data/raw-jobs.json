@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-12T19:01:56.583Z",
-  "sweep_id": "sweep-2026-12-12T18-58-51-487Z",
-  "total_count": 19,
+  "updated_at": "2026-12-13T00:59:20.028Z",
+  "sweep_id": "sweep-2026-12-13T00-55-27-496Z",
+  "total_count": 21,
   "jobs": [
+    {
+      "id": "accenture-soc-analyst-l1-kuwait-thejob-raw",
+      "title": "SOC Analyst - L1",
+      "company": "Accenture",
+      "location": "Kuwait City, Kuwait",
+      "source": "TheJob.tech",
+      "url": "https://thejob.tech/jobs/soc-analyst-l1-kuwait-123782790346588046",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-11-28",
+      "discoveredAt": "2026-12-13T00:59:10.976Z",
+      "snippet": "Early-career SOC role, 24x7 monitoring, SIEM/SOAR/EDR triage, 1-3 years, CEH/SC-200 advantage. Body text describes the role as L1/L2 and another mirror says closed, so status and level need confirming before applying."
+    },
+    {
+      "id": "tanqeeb-soc-analyst-level-1-rabat-raw",
+      "title": "SOC Analyst Level 1",
+      "company": "",
+      "location": "Rabat, Morocco",
+      "source": "TanQeeb Morocco",
+      "url": "https://morocco.tanqeeb.com/jobs-in-morocco/all/jobs/021460982.html",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-11-26",
+      "discoveredAt": "2026-12-13T00:59:10.976Z",
+      "snippet": "SIEM monitoring with QRadar, LogRhythm and Splunk, MITRE ATT&CK, 1-3 years, CEH desired. Company not shown on page and fluent French plus English is required, so kept as raw."
+    },
     {
       "id": "talentmate-associate-security-analyst-dubai-raw",
       "title": "Associate / Junior Security Analyst",
