@@ -1,32 +1,8 @@
 {
-  "updated_at": "2026-12-14T12:21:27.839Z",
-  "sweep_id": "sweep-2026-12-14T10-28-31-362Z",
-  "total_count": 87,
+  "updated_at": "2026-12-14T10:05:20.724Z",
+  "sweep_id": "sweep-2026-12-14T08-25-51-314Z",
+  "total_count": 85,
   "jobs": [
-    {
-      "id": "dge-trading-junior-soc-analyst-wellfound-raw",
-      "title": "Junior SOC analyst",
-      "company": "DGE Trading",
-      "location": "Remote within EU time zones (employer in Plovdiv, Bulgaria)",
-      "source": "Wellfound",
-      "url": "https://wellfound.com/jobs/5197413-junior-soc-analyst",
-      "roleTrack": "soc-l1",
-      "postedDate": "2026-12-03",
-      "discoveredAt": "2026-12-14T10:32:12.955Z",
-      "snippet": "Junior, 0-2 years: monitor alerts, triage incidents, maintain asset/account inventories, follow up phishing reports; degree/bootcamp/self-study, networks/OS/attack patterns, logs. Egypt eligibility UNCONFIRMED: listing says remote within EU time zones with a Bulgarian employment contract, which may require EU work authorization — confirm Egypt-based eligibility before applying. Posted 2026-12-03 (outside 3-day window), apply by 31 Jan 2027."
-    },
-    {
-      "id": "remotewriterglobal-junior-it-support-specialist-raw",
-      "title": "Junior IT Support Specialist",
-      "company": "Remote Writer Global",
-      "location": "Remote worldwide (United States preferred)",
-      "source": "Remote Writer Global",
-      "url": "https://www.remotewriterglobal.com/junior-it-support-specialist-remote-entry-level/",
-      "roleTrack": "it-support",
-      "postedDate": "2026-12-13",
-      "discoveredAt": "2026-12-14T10:32:12.955Z",
-      "snippet": "Entry-level, no prior experience required, full training; support requests, laptops/phones/accounts, password and security steps. Location stated as remote worldwide (US preferred). UNVERIFIED: pay only 'competitive entry-level, details on application' and employer legitimacy not confirmed — verify before sharing documents. A near-identical IT Helpdesk Support Specialist posting from the same site dated 2026-12-14 was also seen."
-    },
     {
       "id": "deloitte-intern-cyber-ai-abu-dhabi-gulftalent-raw",
       "title": "Intern | Cyber - AI",
