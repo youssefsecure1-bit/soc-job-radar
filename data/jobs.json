@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-13T21:59:51.359Z",
+  "lastUpdated": "2026-12-13T23:59:30.095Z",
   "runSummary": {
-    "totalJobs": 59,
-    "newAddedToday": 41,
+    "totalJobs": 64,
+    "newAddedToday": 46,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -207,9 +207,30 @@
       "Glassdoor remote",
       "Indeed remote",
       "LinkedIn Maghreb",
-      "Indeed IT Help Desk Egypt"
+      "Indeed IT Help Desk Egypt",
+      "Bayt/Wuzzuf fast core",
+      "LinkedIn Egypt fast core",
+      "GulfTalent/Naukrigulf fast core",
+      "Arab Gulf/Levant fast core",
+      "Bayt Egypt SOC list",
+      "Naukrigulf SOC L1 list",
+      "Deloitte ME/GulfTalent",
+      "EY MENA",
+      "EY Egypt/Saudi",
+      "KPMG MENA",
+      "KPMG Saudi",
+      "PwC ETIC",
+      "PwC Egypt ETIC",
+      "Big Four SOC Gulf",
+      "Big Four intern Egypt",
+      "Accenture/Capgemini/DXC",
+      "Atos/Eviden/NTT/IBM",
+      "Avanade/Orange/Vodafone",
+      "DXC Egypt",
+      "IBM Consulting graduate",
+      "Graduate programs Egypt"
     ],
-    "notes": "Rotation: LinkedIn / Indeed / Glassdoor deep pass after fast Egypt/Arab SOC L1 core check. NEW discoveries: 3 verified - W Group (WhiteBIT) SOC Analyst L1, Global, remote; Pristine InfoSolutions Graduate SOC Analyst, Riyadh, Saudi Arabia, workplace unspecified; Henkel Cyber Defense Analyst (Rotational Shift), Egypt, hybrid. Plus 3 raw hits: ASAL Technologies SOC Analyst (Jordan offices), Deloitte Analyste SOC Niveau 1 (Casablanca, Morocco), Chalhoub Group Associate IT Help Desk (Cairo). Duplicates previously tracked skipped (~20): Al Ahly Momkn, Fixed Solutions, TIS, MedNet, MigrationIT, IBM Middle East, STC Tier 1, ZainTech, IT-Security C&T Amman/KSA/Bahrain L2, SITA Amman, Al-Futtaim, Cyber Force, Alignerr, UnderDefense, BARQ, Premier, WebBeds, Capgemini, CXperts, Telecommunicate. Excluded L2/L3/Senior/Lead/Manager/3+yr, Emirati/Saudi-national-only, GIU-student-only Money Fellows, US/UK/EU-only and foreign onsite/hybrid. No source blocked; several Indeed/Glassdoor queries returned only salary pages or senior roles."
+    "notes": "Rotation: Consulting, IT services & graduate programs, after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 5 verified + 6 raw. Verified: IBM Middle East Consulting Internship - Cyber Security, Riyadh, Saudi Arabia, workplace unspecified; PwC ETIC Cybersecurity Threat Detection and Response Associate, Cairo, Egypt, unspecified; PwC ETIC Cybersecurity Business Continuity & Resilience Associate, Cairo, onsite per aggregator, posted 2026-12-11; Deloitte & Touche (M.E.) Audit & Assurance IT Specialist Associate, Riyadh, unspecified; PwC ETIC Cyber Risk Associate, Cairo, unspecified. Raw: KPMG Graduate Internship Saudi, Vodafone Discover Customer Excellence and Technology IT Egypt, Deloitte IAM/Data Protection/Cybersecurity Engineer Cairo (stale or unverified details). Duplicates previously tracked skipped (~35): Al Ahly Momkn, Fixed Solutions, TIS, MigrationIT, MedNet, IBM SOC T1, ZainTech, IT Security C&T, Accenture SOC, Orange L1, Vodafone Discover Cyber, PwC ETIC Cloud/BC Graduate/GRC/Internship, Capgemini service desk, NTT SOC, Henkel, Cyber Force, Alignerr, Premier, BARQ. Excluded Senior/L2/L3/Lead/Manager/3+yr, nationality/university-restricted (GIU, Emirati, Saudi-only), final-year-student-only Accenture associate, Orange Security Incident Manager (Manager title), PwC OT Security graduate (body duplicates known BC graduate). No source blocked; Naukrigulf list rendered empty, Vodafone pages returned site config."
   },
   "jobs": [
     {
@@ -1195,6 +1216,51 @@
       "timesSeen": 1
     },
     {
+      "id": "ibm-middle-east-consulting-internship-cyber-security-gulftalent",
+      "title": "Consulting Internship - Cyber Security",
+      "company": "IBM Middle East",
+      "location": "Riyadh",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "internship",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/saudi-arabia/jobs/consulting-internship-cyber-security-384781",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "experience": "Internship; no minimum years stated",
+      "requirements": [
+        "Computer-related degree and strong passion for cybersecurity",
+        "Basic cybersecurity principles and practices",
+        "Network protocols, firewalls and security technologies",
+        "Windows, Linux and macOS knowledge",
+        "Excellent English and Arabic",
+        "Cybersecurity training/certification a plus"
+      ],
+      "description": "IBM Security Consulting Client Innovation Center internship in Riyadh with consulting path (cyber strategy, IT audits, risk, vulnerability assessments, policies) and technical path (incident response, monitoring and analysing network traffic). Any nationality.",
+      "matchScore": 80,
+      "matchReasons": [
+        "Internship suitable for June 2026 cybersecurity graduate",
+        "Technical path incident response and network traffic analysis matches SOC labs, Wireshark and DEPI training",
+        "QRadar, Splunk, Wazuh, Sentinel and Elastic SIEM stack; CEH/CCNA/HCIA-Security",
+        "Any nationality; willing to relocate from Egypt to Riyadh"
+      ],
+      "gaps": [
+        "No visa/relocation assistance stated; reasonable joining period needed to arrange travel from Egypt",
+        "Posting date not shown on page, freshness unconfirmed",
+        "Consulting-path audit/policy work is less SOC-focused"
+      ],
+      "coverLetter": "Dear IBM Middle East hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Consulting Internship - Cyber Security in Riyadh. The technical path of this internship, supporting incident response and monitoring and analysing network traffic for potential threats, matches the direction I have trained for through hands-on SOC labs, DEPI incident response training, and the SANS SEC450 Cyber Dojo exercises, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project. My core stack includes IBM QRadar, Splunk, Wazuh, Microsoft Sentinel and Elastic SIEM, with alert triage, log analysis, TheHive ticketing, MISP and MITRE ATT&CK mapping. I also bring CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP certifications, strong TCP/IP and DNS fundamentals, firewall and IDS/IPS knowledge, and Linux and Windows/Active Directory experience. I am equally interested in the consulting path, including vulnerability assessments and security policy review, where my ISO 27001 and GRC fundamentals would help. I am willing to relocate from Egypt to Riyadh and can join after a reasonable notice and travel period. Thank you for your consideration, and I would welcome the chance to discuss my fit.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "ibm middle east|consulting internship cyber security|saudi arabia",
+      "firstSeenAt": "2026-12-13T23:59:15.015Z",
+      "lastSeenAt": "2026-12-13T23:59:15.015Z",
+      "timesSeen": 1
+    },
+    {
       "id": "al-futtaim-information-security-analyst-gulftalent",
       "title": "Information Security Analyst",
       "company": "Al Futtaim Group",
@@ -1492,6 +1558,50 @@
       "fingerprint": "partner one software|technical support engineer l1|egypt",
       "firstSeenAt": "2026-12-13T19:30:57.384Z",
       "lastSeenAt": "2026-12-13T19:30:57.384Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "pwc-etic-threat-detection-response-associate-gulftalent",
+      "title": "ETIC, Cybersecurity Threat Detection and Response Associate",
+      "company": "PwC",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/egypt/jobs/etic-cybersecurity-threat-detection-and-response-associate-345410",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "experience": "Associate; no minimum years stated",
+      "requirements": [
+        "Basic understanding of threat detection systems",
+        "Ability to understand SIEM/SOC guidelines, processes and SIEM use cases",
+        "University degree",
+        "Cybersecurity certifications a plus",
+        "German a significant plus",
+        "Consulting/multinational experience listed as essential"
+      ],
+      "description": "PwC ETIC Cairo associate role focused on threat detection and response, SIEM/SOC processes and use cases.",
+      "matchScore": 78,
+      "matchReasons": [
+        "SIEM/SOC use-case focus is the closest soc-l1 match in this consulting rotation",
+        "Splunk, QRadar, Wazuh, Sentinel, Elastic, KQL, MITRE ATT&CK and alert triage experience from SOC labs",
+        "Cairo-based fresh cybersecurity graduate with CEH and DEPI incident response training"
+      ],
+      "gaps": [
+        "German listed as significant plus; not in profile",
+        "Consulting/multinational experience listed as essential; experience is training and labs",
+        "Posting date not shown; freshness unconfirmed"
+      ],
+      "coverLetter": "Dear PwC ETIC hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the ETIC Cybersecurity Threat Detection and Response Associate role. This position appeals to me because it centres on exactly the work I have prepared for: understanding SIEM and SOC processes, building and interpreting use cases, triaging alerts, and supporting a structured response. Through hands-on SOC labs, DEPI incident response training, Microsoft Student SOC foundations, and all fifteen SANS SEC450 Cyber Dojo chapter exercises, I have practised log analysis and alert investigation across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, using KQL query building, TheHive ticketing, MISP threat intelligence and MITRE ATT&CK mapping. My certifications include CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, supported by Linux, Windows and Active Directory, TCP/IP, DNS, firewalls, IDS/IPS and Wireshark. I understand consulting delivery demands clear documentation and client communication, and my five-alert SOC analyst project trained me to record findings, escalation decisions and lessons learned carefully. I would be proud to start my career with PwC ETIC in Cairo and to grow within its cyber practice. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "pwc|etic cybersecurity threat detection response associate|egypt",
+      "firstSeenAt": "2026-12-13T23:59:15.015Z",
+      "lastSeenAt": "2026-12-13T23:59:15.015Z",
       "timesSeen": 1
     },
     {
@@ -2352,6 +2462,47 @@
       "timesSeen": 1
     },
     {
+      "id": "pwc-etic-business-continuity-resilience-associate-stemjobs",
+      "title": "ETIC, Cybersecurity Business Continuity & Resilience - Associate",
+      "company": "PwC",
+      "location": "Cairo - ETIC",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "fresh-grad",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "StemJobs / PwC careers mirror",
+      "applyUrl": "https://www.stemjobs.io/jobs/d7cc95a6-5712-4e21-b6f2-2863de08e4fc",
+      "postedDate": "2026-12-11",
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "experience": "Typically 0-4 years; prior resilience or cybersecurity experience helpful but not required",
+      "requirements": [
+        "Graduate or Associate level",
+        "Support resilience assessments, business continuity and crisis management",
+        "Analytical, communication and documentation skills",
+        "Knowledge of business continuity, crisis management, operational resilience or IT recovery beneficial"
+      ],
+      "description": "PwC ETIC Cyber Resilience team in Cairo: resilience assessments, continuity and recovery plans, crisis preparedness, exercises and client-ready outputs. Posted 2026-12-11, posting end date 2027-12-10, no visa sponsorship.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Fresh posting within window and explicitly graduate/associate 0-4 years with experience not required",
+        "ISO 27001/GRC fundamentals, incident response training and SOC escalation/playbook experience transfer to resilience work",
+        "Cairo-based"
+      ],
+      "gaps": [
+        "Business continuity/crisis management depth is limited; background is SOC-focused",
+        "Apply link is an aggregator mirror; confirm on PwC careers before applying"
+      ],
+      "coverLetter": "Dear PwC ETIC hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the ETIC Cybersecurity Business Continuity and Resilience Associate role. While my training has centred on security operations, I believe it gives me a practical foundation for resilience work: understanding how incidents disrupt critical processes, how response and escalation should be structured, and how lessons learned improve future readiness. Through DEPI incident response training, SOC labs, and the SANS SEC450 Cyber Dojo programme, including two end-to-end attack scenarios, I have practised alert triage, incident documentation, playbooks and escalation across Splunk, QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM. My certifications include CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP, and my studies covered ISO 27001, IT risk and compliance fundamentals, which support structured assessments and client-ready reporting. I enjoy analysing processes, interviewing stakeholders, and turning technical findings into clear conclusions and practical recommendations. I am eager to build deeper expertise in business continuity, crisis management and IT disaster recovery with PwC's Cyber Resilience team in Cairo, and I would welcome the opportunity to discuss how my background could contribute. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "pwc|etic cybersecurity business continuity resilience associate|egypt",
+      "firstSeenAt": "2026-12-13T23:59:15.015Z",
+      "lastSeenAt": "2026-12-13T23:59:15.015Z",
+      "timesSeen": 1
+    },
+    {
       "id": "hd-bank-information-security-governance-officer-applyedge",
       "title": "Information Security Governance Officer",
       "company": "HD Bank",
@@ -2392,6 +2543,49 @@
       "fingerprint": "hd bank|information security governance officer|egypt",
       "firstSeenAt": "2026-12-13T14:59:36.161Z",
       "lastSeenAt": "2026-12-13T14:59:36.161Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "deloitte-it-specialist-associate-riyadh-gulftalent",
+      "title": "Audit & Assurance - IT Specialist – Associate",
+      "company": "Deloitte & Touche (M.E.)",
+      "location": "Riyadh",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/saudi-arabia/jobs/audit-assurance-it-specialist-associate-335704",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "experience": "0 to 2 years in Technology Industry",
+      "requirements": [
+        "BS in Computer Science, Business Computer or Management Information Systems",
+        "IT risk assessment, automated/application and general IT controls testing",
+        "Supporting cyber security and information security assessments and business continuity reviews",
+        "CISA or relevant certification a plus",
+        "Fluency in English"
+      ],
+      "description": "Deloitte Middle East IT Audit Associate in Riyadh: assurance and testing for diversified clients, IT controls, risk mitigation, cyber/information security assessment support. Any nationality.",
+      "matchScore": 70,
+      "matchReasons": [
+        "Explicit 0-2 year associate band and any nationality",
+        "ISO 27001/GRC fundamentals, Windows/AD, Linux and network security background support IT controls work",
+        "Willing to relocate from Egypt to Riyadh"
+      ],
+      "gaps": [
+        "No CISA; auditing techniques and financial-services controls experience limited",
+        "No visa/relocation stated; reasonable joining period needed",
+        "Posting date not shown; freshness unconfirmed"
+      ],
+      "coverLetter": "Dear Deloitte Middle East hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Audit and Assurance IT Specialist Associate role in Riyadh. The 0 to 2 year associate band and the mix of IT risk assessment, general IT controls testing, and support for cyber security and information security assessments match my early-career profile well. My studies and training covered ISO 27001, IT risk and compliance fundamentals alongside hands-on security operations: log analysis, alert triage and incident escalation in Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, with TheHive ticketing and MITRE ATT&CK mapping. I hold CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP certifications and have completed DEPI incident response training and the SANS SEC450 Cyber Dojo exercises. I also work across Linux and Windows/Active Directory, with strong TCP/IP, DNS, firewall and IDS/IPS fundamentals that help me understand the systems and controls being tested. I am detail-oriented, comfortable documenting findings clearly, and eager to learn Deloitte's audit approach. I am willing to relocate from Egypt to Riyadh and can join after a reasonable notice and travel period. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "deloitte touche m e|audit assurance it specialist associate|saudi arabia",
+      "firstSeenAt": "2026-12-13T23:59:15.015Z",
+      "lastSeenAt": "2026-12-13T23:59:15.015Z",
       "timesSeen": 1
     },
     {
@@ -2478,6 +2672,48 @@
       "fingerprint": "fawry|it specialist|egypt",
       "firstSeenAt": "2026-12-13T14:59:36.161Z",
       "lastSeenAt": "2026-12-13T14:59:36.161Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "pwc-etic-cyber-risk-associate-gulftalent",
+      "title": "ETIC, Cyber Risk Associate – Cyber Security",
+      "company": "PwC",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/egypt/jobs/etic-cyber-risk-associate-cyber-security-367058",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "experience": "At least 1 year relevant experience",
+      "requirements": [
+        "GRC knowledge; ISO 27001, NIST CSF, PCI DSS",
+        "Cyber audits/assessments, TPRM, policies and standards",
+        "Degree in CS, cybersecurity, IT or MIS",
+        "CISSP/CISM/ISO 27001 a plus"
+      ],
+      "description": "PwC ETIC Cairo Cyber Risk Associate supporting cyber audits, assessments, third-party risk and policy work.",
+      "matchScore": 68,
+      "matchReasons": [
+        "GRC/ISO 27001 fundamentals and cybersecurity degree align with grc-infosec track",
+        "SOC incident and control awareness from SIEM labs and DEPI training",
+        "Cairo-based"
+      ],
+      "gaps": [
+        "1-year minimum vs fresh-graduate profile; experience is training/labs",
+        "No CISSP/CISM/ISO 27001 certification; PCI DSS and TPRM depth limited",
+        "Posting date not shown"
+      ],
+      "coverLetter": "Dear PwC ETIC hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the ETIC Cyber Risk Associate role. My interest in cyber risk grew alongside my security operations training: working through alerts and incidents in SOC labs showed me how much effective governance, clear policies and well-tested controls matter before an incident ever happens. My studies covered ISO 27001, IT risk and compliance fundamentals, and I have applied structured thinking to assessments and documentation through DEPI incident response training and the SANS SEC450 Cyber Dojo exercises, including end-to-end attack scenarios and a five-alert SOC analyst project. Technically, I work with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, TheHive and MISP, and I hold CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP certifications, with Linux, Windows/Active Directory, networking and firewall fundamentals. I understand the role asks for at least a year of relevant experience; my experience so far is training and intensive lab work rather than employment, and I am keen to convert that foundation into consulting delivery under experienced guidance. I would be proud to join PwC ETIC in Cairo. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "pwc|etic cyber risk associate cyber security|egypt",
+      "firstSeenAt": "2026-12-13T23:59:15.015Z",
+      "lastSeenAt": "2026-12-13T23:59:15.015Z",
       "timesSeen": 1
     },
     {

@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-13T21:59:51.359Z",
-  "sweep_id": "sweep-2026-12-13T21-56-05-118Z",
-  "total_count": 67,
+  "updated_at": "2026-12-13T23:59:30.095Z",
+  "sweep_id": "sweep-2026-12-13T23-56-17-453Z",
+  "total_count": 73,
   "jobs": [
+    {
+      "id": "kpmg-graduate-internship-saudi-qarera-raw",
+      "title": "KPMG Graduate Internship Program - Riyadh, Jeddah & Khobar",
+      "company": "KPMG Middle East",
+      "location": "Riyadh, Jeddah & Khobar, Saudi Arabia",
+      "source": "Qarera",
+      "url": "https://www.qarera.com/job/2686617",
+      "roleTrack": "grc-infosec",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "snippet": "6-month graduate internship, degree completed, no prior full-time experience, GPA 3/4 or 4/5, fluent English/Arabic; Advisory majors include Cybersecurity/Information Security. Aggregator page, nationality/visa eligibility and date not stated - verify on KPMG careers."
+    },
+    {
+      "id": "vodafone-discover-customer-excellence-2027-egypt-raw",
+      "title": "Discover Graduate Program | Customer Excellence | 2027",
+      "company": "Vodafone Egypt",
+      "location": "Egypt",
+      "source": "Vodafone careers",
+      "url": "https://vodafone.eightfold.ai/careers/job/563018698204556?domain=vodafone.com",
+      "roleTrack": "it-support",
+      "postedDate": "2026-10-21",
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "snippet": "12-month Discover programme, fresh graduates 2025/2026/Jan 2027; enterprise connectivity, cloud and security support. Page returned site config, details from snippet; military-service condition needs confirmation. Distinct from known Vodafone Discover Cyber Security role."
+    },
+    {
+      "id": "vodafone-discover-technology-it-2027-egypt-raw",
+      "title": "Discover Graduate Program | Technology | IT | 2027",
+      "company": "Vodafone Egypt",
+      "location": "Egypt",
+      "source": "Vodafone careers",
+      "url": "https://jobs.vodafone.com/careers/job/563018698204506-discover-graduate-program-technology-it-2027-egypt?domain=vodafone.com",
+      "roleTrack": "it-support",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "snippet": "12-month Discover IT rotations for fresh graduates 2025/2026/Jan 2027; Microsoft Entra ID, Active Directory, Exchange, Microsoft 365, Azure, Intune. Opened page unreadable beyond config; verify details and military-service condition."
+    },
+    {
+      "id": "deloitte-iam-engineer-cairo-raw",
+      "title": "Deloitte Innovation Hub | Cyber Security | Identity and Access Management Engineer",
+      "company": "Deloitte Middle East",
+      "location": "Cairo, Egypt",
+      "source": "Deloitte Middle East careers",
+      "url": "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Identity-and-Access-Management-Engineer-Cairo-Egypt/253425",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-04-20",
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "snippet": "0-3 years cybersecurity preferably identity, hybrid Cairo; IAM/PAM tools SailPoint/Saviynt/CyberArk/Okta/AD/Azure AD. Still listed but posted April 2026, stale - confirm still open."
+    },
+    {
+      "id": "deloitte-data-protection-engineer-cairo-raw",
+      "title": "Deloitte Innovation Hub | Cyber Security | Data Protection Engineer",
+      "company": "Deloitte Middle East",
+      "location": "Cairo, Egypt",
+      "source": "VettedTalents mirror",
+      "url": "https://vettedtalents.com/job-detail/deloitte-innovation-hub-i-cyber-security-i-data-protection-engineer-cairo-egypt-ref-4354163624-deloitte-entry-level",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "snippet": "Aggregator labelled entry level; 1-3 years cybersecurity with data protection, DLP/CASB, classification, DAM, SIEM integration. No date; verify on Deloitte careers."
+    },
+    {
+      "id": "deloitte-cybersecurity-engineer-cairo-gulftalent-raw",
+      "title": "Cybersecurity Engineer",
+      "company": "Deloitte & Touche (M.E.)",
+      "location": "Cairo, Egypt",
+      "source": "GulfTalent",
+      "url": "https://www.gulftalent.com/egypt/jobs/cybersecurity-engineer-655042",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-13T23:59:15.015Z",
+      "snippet": "Full time, hybrid per listing, any nationality; opened page showed only company boilerplate, no requirements or experience level - eligibility unconfirmed."
+    },
     {
       "id": "asal-technologies-soc-analyst-jordan-linkedin-raw",
       "title": "SOC Analyst",
