@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T20:02:33.961Z",
+  "lastUpdated": "2026-12-14T21:59:12.726Z",
   "runSummary": {
     "totalJobs": 92,
     "newAddedToday": 28,
@@ -312,9 +312,19 @@
       "Ashby Arab cities",
       "SmartRecruiters IT Arab",
       "Bayt Egypt SOC core",
-      "Remote junior SOC web"
+      "Remote junior SOC web",
+      "LinkedIn Egypt SOC L1",
+      "LinkedIn Saudi SOC",
+      "LinkedIn UAE SecOps",
+      "LinkedIn Jordan/Maghreb",
+      "LinkedIn Kuwait SOC",
+      "LinkedIn remote worldwide",
+      "LinkedIn IT Help Desk Egypt",
+      "Indeed remote junior SOC",
+      "Glassdoor UAE/Dubai",
+      "Glassdoor Cyber Defense Gulf"
     ],
-    "notes": "Rotation: ATS portals (Greenhouse/Lever/Workable/Ashby/SmartRecruiters + Breezy/Recruitee/Personio), after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 0 raw. Verified: La Poire — Technical Support Specialist, Basatin, Cairo, Egypt, on-site/branch support implied, posted 2026-12-14, it-support, score 72. No new SOC L1 in 3-day window. Duplicates previously tracked skipped (~12): Al Ahly Momkn applied, TIS SOC L1, MedNet, MigrationIT SOC, IBM SOC Tier1, IT Security C&T Amman/KSA, VAM Qatar, Mozn, Sutherland intern, Archirodon, Asymmetric, RITEC. Excluded: senior/L2/L3/manager/3+yr, Saudi-national-only, GIU-students-only Money Fellows, foreign hybrid/onsite (Aleph Madrid), US/EU work-auth, India-based Owens remote, stale ATS roles outside window (Options Dubai Oct, CXG Tunisia Oct, Brain Co, Easygenerator). No source blocked."
+    "notes": "Rotation: LinkedIn / Indeed / Glassdoor deep pass (big-boards), after fast Egypt/Arab SOC L1 core check on Wuzzuf/Bayt/LinkedIn/GulfTalent/Naukrigulf. NEW discoveries first: 0 verified + 0 raw in last-3-days window. No new SOC L1/junior cyber/IT support/NOC/GRC vacancy meeting location+experience rules. Duplicates previously tracked skipped (~18): Al Ahly Momkn applied, Fixed Solutions applied, Premier Services, Outserving Plus, BARQ Tier1, TIS L1, MedNet, MigrationIT SOC, IBM SOC Tier1 Riyadh, IT Security C&T, ZainTECH Kuwait Tier1, Accenture Kuwait L1/L2, Help AG Defender L1, Alignerr SecOps, Cyber Force Junior Cyber Defense/GRC (GRC expired Apr 2026), Henkel, TaskUs, CXperts/Telecommunicate help desk, Oman Indeed SOC L1. Excluded: SOC Lead/L2/L3/Manager/Director/Senior/Team Lead, 3+yr (Boubyan L2 3-5y, Meem 6y Saudi-national, Obrela Director, Alaan 3-6y, Emirates Senior 5y, Qatar L1 3y/QID-immediate, Corvit Doha 3-4y must-be-in-Qatar, DTS Tier1 3+y, DataOne Casablanca 2-3y mid-senior, Bank of Jordan IAM 3-5y, Faurecia Tunis IR 3y), foreign onsite/hybrid/US-EU work-auth (Thales Madrid, Huntress Ireland, ISCC Cologne, UST India, PwC KL), stale/expired outside window (Marcyrl Obour ~22d, NUMENTIS Cairo, CINET Kuwait Officer 0-2y 2026-11-26, Ratomag help desk). Indeed Egypt/Jordan/Morocco searches returned no relevant results; no source blocked/rate-limited."
   },
   "jobs": [
     {

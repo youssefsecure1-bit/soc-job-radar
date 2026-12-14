@@ -1,7 +1,272 @@
 {
-  "lastUpdated": "2026-12-14T20:02:33.961Z",
+  "lastUpdated": "2026-12-14T21:59:12.726Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-14T21-56-17-528Z",
+      "startedAt": "2026-12-14T21:56:17.551Z",
+      "finishedAt": "2026-12-14T21:59:05.679Z",
+      "windowDays": 3,
+      "newVerified": 0,
+      "newRaw": 0,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "big-boards",
+      "notes": "Rotation: LinkedIn / Indeed / Glassdoor deep pass (big-boards), after fast Egypt/Arab SOC L1 core check on Wuzzuf/Bayt/LinkedIn/GulfTalent/Naukrigulf. NEW discoveries first: 0 verified + 0 raw in last-3-days window. No new SOC L1/junior cyber/IT support/NOC/GRC vacancy meeting location+experience rules. Duplicates previously tracked skipped (~18): Al Ahly Momkn applied, Fixed Solutions applied, Premier Services, Outserving Plus, BARQ Tier1, TIS L1, MedNet, MigrationIT SOC, IBM SOC Tier1 Riyadh, IT Security C&T, ZainTECH Kuwait Tier1, Accenture Kuwait L1/L2, Help AG Defender L1, Alignerr SecOps, Cyber Force Junior Cyber Defense/GRC (GRC expired Apr 2026), Henkel, TaskUs, CXperts/Telecommunicate help desk, Oman Indeed SOC L1. Excluded: SOC Lead/L2/L3/Manager/Director/Senior/Team Lead, 3+yr (Boubyan L2 3-5y, Meem 6y Saudi-national, Obrela Director, Alaan 3-6y, Emirates Senior 5y, Qatar L1 3y/QID-immediate, Corvit Doha 3-4y must-be-in-Qatar, DTS Tier1 3+y, DataOne Casablanca 2-3y mid-senior, Bank of Jordan IAM 3-5y, Faurecia Tunis IR 3y), foreign onsite/hybrid/US-EU work-auth (Thales Madrid, Huntress Ireland, ISCC Cologne, UST India, PwC KL), stale/expired outside window (Marcyrl Obour ~22d, NUMENTIS Cairo, CINET Kuwait Officer 0-2y 2026-11-26, Ratomag help desk). Indeed Egypt/Jordan/Morocco searches returned no relevant results; no source blocked/rate-limited.",
+      "githubStatus": "GitHub sync pending: will exportData and commit data/jobs.json, data/raw-jobs.json, data/crawl-log.json to youssefsecure1-bit/soc-job-radar main after this save, then recordGithubSync.",
+      "sources": [
+        {
+          "source": "Wuzzuf (fast core)",
+          "method": "search",
+          "urlOrQuery": "site:wuzzuf.net SOC analyst OR \"security analyst\" Cairo December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Senior cloud/IT and L2/L3 support only; no fresh SOC L1."
+        },
+        {
+          "source": "Bayt (fast core)",
+          "method": "search",
+          "urlOrQuery": "site:bayt.com SOC analyst L1 Egypt Saudi UAE Qatar December 2026 junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Duplicates: Al Ahly Momkn applied, TIS L1, MedNet; Money Fellows GIU-only."
+        },
+        {
+          "source": "GulfTalent (fast core)",
+          "method": "search",
+          "urlOrQuery": "site:gulftalent.com SOC analyst tier 1 December 2026 Saudi UAE Qatar",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "IBM Tier1 duplicate; rest senior/L2/L3/3+yr; Mozn duplicate."
+        },
+        {
+          "source": "Naukrigulf (fast core)",
+          "method": "search",
+          "urlOrQuery": "site:naukrigulf.com \"SOC Analyst\" L1 December 2026 Dubai Riyadh Doha",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 14,
+          "eligibleFound": 0,
+          "notes": "Corvit Doha 3-4y must-be-in-Qatar immediate; IT Security C&T duplicate; senior/L2/L3."
+        },
+        {
+          "source": "LinkedIn Egypt SOC L1",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs SOC Analyst L1 Egypt December 2026 junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Premier/Outserving/BARQ duplicates; Marcyrl Obour ~22d stale; Puvana undated in aggregator snippet."
+        },
+        {
+          "source": "LinkedIn Saudi SOC",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs \"SOC Analyst\" Saudi Arabia Riyadh December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Meem 6y Saudi-national, L3/Manager/Director/Senior excluded."
+        },
+        {
+          "source": "LinkedIn UAE SecOps",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs/view \"Security Operations Analyst\" Dubai UAE December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "Team Lead 7y, Alaan 3-6y, Emirates Senior 5y; Help AG L1 duplicate."
+        },
+        {
+          "source": "LinkedIn Blue Team",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs/view \"Blue Team Analyst\" Egypt OR Saudi OR UAE OR Jordan",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Alignerr/NTG duplicates; US defense role excluded."
+        },
+        {
+          "source": "LinkedIn SIEM Gulf",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs/view \"SIEM Analyst\" Cairo OR Riyadh OR Dubai OR Amman December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Deloitte Tech Lead 7y; L2/L3/Manager/Senior Gulf posts excluded."
+        },
+        {
+          "source": "LinkedIn Jordan/Maghreb",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs/view SOC analyst Amman Jordan OR Casablanca Morocco OR Tunis December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "SITA Amman duplicate, Deloitte Casablanca Niveau1 duplicate; IAM 3-5y, DataOne 2-3y, Faurecia 3y excluded."
+        },
+        {
+          "source": "LinkedIn Kuwait SOC",
+          "method": "search",
+          "urlOrQuery": "\"SOC Analyst\" Kuwait hiring December 2026 LinkedIn Indeed Glassdoor",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 13,
+          "eligibleFound": 0,
+          "notes": "ZainTECH Tier1 and Accenture L1/L2 duplicates; FutureTEC Manager 12y; CINET Officer 0-2y dated 2026-11-26 outside window."
+        },
+        {
+          "source": "LinkedIn remote worldwide",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs/view \"SOC Analyst\" remote worldwide junior December 2026 EMEA",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Thales Madrid onsite, Huntress Ireland, ISCC Cologne hybrid/German, US-only excluded; Cyber Force GRC lead expired."
+        },
+        {
+          "source": "LinkedIn IT Help Desk Egypt",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs/view \"IT Help Desk\" Cairo Egypt December 2026 junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "CXperts/Telecommunicate/TaskUs duplicates; rest stale Nov posts."
+        },
+        {
+          "source": "Indeed Egypt",
+          "method": "search",
+          "urlOrQuery": "site:eg.indeed.com SOC analyst security operations Cairo job",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "No relevant SOC listings; generic Cairo results. IT support query also no results."
+        },
+        {
+          "source": "Indeed Saudi",
+          "method": "search",
+          "urlOrQuery": "site:sa.indeed.com SOC analyst junior Riyadh job December 2026",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "No eligible SOC L1; generic Riyadh listings."
+        },
+        {
+          "source": "Indeed UAE",
+          "method": "search",
+          "urlOrQuery": "site:ae.indeed.com SOC analyst security analyst Dubai job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "L2, Architect, Specialist, senior/consultant 5-7y excluded; stale Feb posts."
+        },
+        {
+          "source": "Indeed Qatar/Kuwait",
+          "method": "search",
+          "urlOrQuery": "site:qa.indeed.com OR site:kw.indeed.com SOC analyst security operations job Qatar Kuwait",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Qatar L1 1-3y requires QID/NOC+immediate and another 3y required; consultant 7y; Kuwait Accenture duplicate."
+        },
+        {
+          "source": "Indeed Jordan/Morocco",
+          "method": "search",
+          "urlOrQuery": "site:jo.indeed.com OR site:ma.indeed.com cybersecurity SOC analyst Jordan Morocco job",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 0,
+          "eligibleFound": 0,
+          "notes": "No results found."
+        },
+        {
+          "source": "Indeed Oman/Bahrain",
+          "method": "search",
+          "urlOrQuery": "site:om.indeed.com OR site:bh.indeed.com SOC analyst cyber security Oman Bahrain job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Oman SOC L1&L2 title excluded/duplicate raw; Deloitte Oman intern duplicate; Bahrain senior/8-10y."
+        },
+        {
+          "source": "Indeed remote junior SOC",
+          "method": "search",
+          "urlOrQuery": "site:indeed.com \"junior SOC analyst\" remote worldwide December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "UnderDefense duplicate; US clearance/citizenship, India-based, US-hours roles excluded."
+        },
+        {
+          "source": "Glassdoor Egypt",
+          "method": "search",
+          "urlOrQuery": "site:glassdoor.com SOC analyst Egypt Cairo job December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Cyber Force Junior Cyber Defense duplicate; NUMENTIS service desk stale; Orange Senior L3 excluded."
+        },
+        {
+          "source": "Glassdoor Saudi",
+          "method": "search",
+          "urlOrQuery": "site:glassdoor.com \"SOC Analyst\" Riyadh Saudi Arabia job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Riyadh L1 min 2y stale crawl, RATP 5y senior, Deloitte Manager, UnderDefense duplicate, US clearance roles."
+        },
+        {
+          "source": "Glassdoor UAE/Dubai",
+          "method": "search",
+          "urlOrQuery": "site:glassdoor.com SOC analyst Dubai UAE December 2026 junior tier 1",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "DTS Tier1 3+y, Chalhoub Senior 3+y, CISO-track 7y; foreign KL/India/US roles excluded."
+        },
+        {
+          "source": "Glassdoor Cyber Defense Gulf",
+          "method": "search",
+          "urlOrQuery": "site:glassdoor.com \"Cyber Defense Analyst\" OR \"Security Monitoring Analyst\" Dubai OR Doha OR Amman",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 3,
+          "eligibleFound": 0,
+          "notes": "Senior analyst 3+y only."
+        },
+        {
+          "source": "GitHub repo data dedupe",
+          "method": "browser",
+          "urlOrQuery": "https://raw.githubusercontent.com/youssefsecure1-bit/soc-job-radar/main/data/jobs.json",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 92,
+          "eligibleFound": 0,
+          "notes": "Repo jobs.json lastUpdated 2026-12-14T20:02:33Z, 92 jobs; checked against known ids/URLs/fingerprints."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-14T19-59-37-549Z",
       "startedAt": "2026-12-14T19:59:37.562Z",
