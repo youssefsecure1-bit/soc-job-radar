@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-14T10:05:20.724Z",
+  "lastUpdated": "2026-12-14T12:21:27.839Z",
   "runSummary": {
-    "totalJobs": 88,
-    "newAddedToday": 24,
+    "totalJobs": 89,
+    "newAddedToday": 25,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -280,9 +280,12 @@
       "Naukrigulf (fast core + deep)",
       "TanQeeb Egypt/Gulf",
       "Sabbar / Jadarat (Saudi)",
-      "Wuzzuf IT support"
+      "Wuzzuf IT support",
+      "RemoteAfrica / Remote Career Africa",
+      "General web remote IT support/GRC",
+      "General web Arab junior cyber"
     ],
-    "notes": "Rotation: Egypt & Arab job portals, after fast Egypt/Arab SOC L1 core check (Wuzzuf/Bayt/LinkedIn/GulfTalent/Naukrigulf). NEW discoveries first: 3 verified + 3 raw. Verified: Sucafina (via Jobs for Humanity/Bayt) Junior Cybersecurity Engineer, Beirut, Lebanon, onsite, posted 2026-09-24 (still listed, stale); Raya Holding Security Engineer (Professional Services), Cairo, Egypt, unspecified mode, 0-2 yrs; VBH Global Technical Support & Training Engineer - Networking, Cairo, Egypt, unspecified, posted 2026-12-02. Raw: Deloitte Intern Cyber-AI Abu Dhabi (AI/dev-heavy, low fit), Infrastructure Monitoring Analyst Eye on Glass L1 Riyadh (employer not named), PwC ETIC IT Support Internship Cairo (posting ends 2026-12-14, urgent). Duplicates previously tracked skipped (~40): Al Ahly Momkn, Fixed Solutions, TIS, MedNet, IBM SOC T1 + consulting intern, ZainTech, IT Security C&T KSA/Amman, Accenture SOC, Orange L1, Premier, BARQ, MigrationIT, RATP GRC/SOC, PwC ETIC known roles, DXC fresh grad, TalentIn Dubai junior cyber, Dubizzle Dubai IT support, SITA Amman, Henkel, Alignerr, Concentrix, TaskUs, Telecommunicate, CXperts, Trio Telecom. Excluded: Senior/L2/L3/Lead/Manager/3+yr, Saudi/Emirati/GIU-only, MSI Dhahran Saudi-national, Giza Systems Riyadh Saudi-national, CyberGate Emirati trainee. No source blocked; Forasna/Shaghalni/Careerjet/Mihnati returned no usable listings."
+    "notes": "Rotation: Global remote boards (Egypt-eligible only), after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 2 raw. Verified: Mozn — Counter Fraud Monitoring Analyst I, Riyadh, Saudi Arabia, work mode unspecified on listing, posted 2026-12-12, fresh graduates encouraged (GulfTalent). Raw: DGE Trading — Junior SOC analyst, remote within EU time zones, posted 2026-12-03, Egypt eligibility unconfirmed (Bulgarian employment contract); Remote Writer Global — Junior IT Support Specialist, remote worldwide (US preferred), posted 2026-12-13, employer legitimacy/pay to verify. Duplicates previously tracked skipped (~30): Al Ahly Momkn SOC (applied), TIS SOC L1, MedNet Junior Cyber Security Officer, Premier Services SOC L1, Outserving Plus, BARQ Tier 1, IBM SOC Tier 1 Riyadh, ZainTech Tier 1, IT Security C&T SOC L1, Alignerr Security Operations, Braintrust/Turing/Micro1, Chainguard GRC EMEA, Gruve L1, ScarlettAI SOC, WebBeds Service Desk Cairo, CXperts/Telecommunicate help desk, RATP GRC/SOC, Cyber Force, MigrationIT roles. Excluded: US/UK/EU-residency-only and clearance roles across RemoteOK/Remotive/WWR/Jobspresso/FlexJobs/SkipTheDrive (incl. Neovera, Epiq, Antigen, Dunhill, CrowdStrike UK, CertiK Europe/APAC), Senior/L2/L3/Lead/Manager/3+yr, Money Fellows intern (GIU students only), Owens & Minor Junior SOC (India), Dispel (UK-based), SES (NATO/EU clearance). No source blocked; Remote.co/Arc.dev returned only articles/candidate pages, no eligible listings."
   },
   "jobs": [
     {
@@ -2949,6 +2952,55 @@
       "fingerprint": "deloitte touche m e|cyber operations intern|oman",
       "firstSeenAt": "2026-12-14T03:59:09.649Z",
       "lastSeenAt": "2026-12-14T03:59:09.649Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "mozn-counter-fraud-monitoring-analyst-i-gulftalent",
+      "title": "Counter Fraud Monitoring Analyst I",
+      "company": "Mozn",
+      "location": "Riyadh",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-grad",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/saudi-arabia/jobs/counter-fraud-monitoring-analyst-i-665540",
+      "postedDate": "2026-12-12",
+      "discoveredAt": "2026-12-14T10:32:12.955Z",
+      "experience": "Fresh graduates encouraged to apply; previous bank/fintech/digital-wallet internship preferred",
+      "requirements": [
+        "Bachelor's degree or diploma in cybersecurity, GRC, fraud management, data, MIS, finance/banking or related discipline",
+        "Monitor financial and non-financial fraud alerts; alert triage, classification and risk-based prioritization",
+        "Investigate using CFM platform and AI-enabled capabilities; analyze profiles, transactions, behavior and device data",
+        "Determine alert disposition per playbooks; escalate suspicious, complex and high-risk alerts",
+        "Proficiency in Arabic and English, written and spoken",
+        "Ability to work rotational shifts including nights, weekends and public holidays",
+        "Any nationality (per listing)"
+      ],
+      "description": "Mozn (enterprise AI, financial crime prevention) Counter Fraud Monitoring managed service in Riyadh: monitor fraud alerts across integrated detection systems, conduct initial investigations, identify suspicious activity and escalate potential fraud incidents per client requirements, SLAs, playbooks and shift handovers. Full-time; workplace type not stated on listing.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Fresh-graduate friendly Level I monitoring role; cybersecurity and GRC are explicitly listed degree disciplines",
+        "Alert triage, classification, escalation, playbooks, SLAs and shift handovers map directly to SOC L1 training (DEPI incident response, SANS SEC450, TheHive ticketing)",
+        "Log/alert analysis background across Splunk, QRadar, Wazuh, Sentinel and Elastic transfers to fraud-alert investigation",
+        "Arab-country role, any nationality; candidate willing to relocate from Egypt to Riyadh",
+        "Posted 2026-12-12, within the 3-day window"
+      ],
+      "gaps": [
+        "No banking, fintech or fraud-monitoring experience; internship in those sectors is preferred",
+        "No visa sponsorship or relocation assistance stated; candidate would need a reasonable joining period to arrange travel/relocation from Egypt",
+        "Workplace type (on-site/hybrid/remote) not stated on the listing — confirm before applying",
+        "Rotational shifts including nights, weekends and public holidays",
+        "Listing requires Arabic and English proficiency — confirm wording on application"
+      ],
+      "coverLetter": "Dear Mozn hiring team, I am Yousef Mohamed Abdelaziz Elewa, a cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Counter Fraud Monitoring Analyst I role in Riyadh. I was drawn to Mozn because the role sits exactly where my training has been focused: continuous monitoring, disciplined alert triage, investigation against playbooks, and clear escalation when something looks genuinely suspicious. Through DEPI incident response training, Microsoft Student SOC foundations, and the SANS SEC450 Cyber Dojo exercises — including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project — I have practised classifying alerts, prioritising by risk, documenting reasoning, and handing over cleanly between shifts. My hands-on stack includes Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, with TheHive for ticketing, MISP for threat intelligence, and MITRE ATT&CK for structuring analysis; my certifications include CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP. I understand fraud monitoring adds transaction, device and behavioural context that I would need to learn, and I would approach that learning seriously and quickly. I am fully willing to relocate from Egypt to Riyadh and could join after a reasonable notice and travel period. Thank you for your consideration; I would welcome the chance to discuss my fit.",
+      "salary": "Not specified",
+      "status": "new",
+      "fingerprint": "mozn|counter fraud monitoring analyst i|saudi arabia",
+      "firstSeenAt": "2026-12-14T10:32:12.955Z",
+      "lastSeenAt": "2026-12-14T10:32:12.955Z",
       "timesSeen": 1
     },
     {
