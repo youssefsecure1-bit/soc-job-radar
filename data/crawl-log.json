@@ -1,7 +1,302 @@
 {
-  "lastUpdated": "2026-12-14T13:02:11.274Z",
+  "lastUpdated": "2026-12-14T14:58:57.263Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-14T14-57-09-629Z",
+      "startedAt": "2026-12-14T14:57:09.652Z",
+      "finishedAt": "2026-12-14T14:58:53.470Z",
+      "windowDays": 3,
+      "newVerified": 1,
+      "newRaw": 0,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "banks-fintech-telecom",
+      "notes": "Rotation: Bank, fintech & telecom career pages (banks-fintech-telecom), after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 0 raw. Verified: HD Bank (Housing and Development Bank) — Information Security Compliance Officer, Cairo, Egypt, work mode unspecified on listing, posted 2026-12-13, 1 year relevant experience, ISO 27001/PCI-DSS/CBE/NIST CSF, score 74 (grc-infosec). No new SOC L1 in window. Duplicates previously tracked skipped (~30): Al Ahly Momkn SOC Analyst Tier 1 (applied), Fixed Solutions SOC Tier 1 (applied), TIS SOC L1, MedNet Junior Cyber, IBM SOC Tier 1 Riyadh, ZainTech Tier 1, IT Security C&T SOC L1, Orange L1 Network & Security, Vodafone Discover Cyber/IT 2027, stc Tier 1 / sirar SOC L1, CIB IT/Security open call, Fawry IT Specialist, ez bank IT Service Desk/Security Ops/IT Security, HD Bank assurance/risk/governance officers, Premier NOC, Ghobash/Chalhoub help desk. Excluded: Senior/L2/L3/Manager/Lead/3+yr (CIB 3-8yr, QNB 6-15yr & advanced SOC, ADCB closed Oct, Tabby SOC L2 3-4yr & Senior Risk, Bokra 3-5yr, Al Ahly Momkn Network Security 3-7yr, TP SOC III 3+yr, Boubyan SOC L2, Suez Canal/Mashreq SOC/InfoSec managers, Vodafone Sr Specialist/SIEM L2, Orange 5+yr), national-only (Al Rajhi COOP Saudi, Mobily Elite Saudi, du UAE-national, CyberGate Emirati, QNB Qatarization), GIU-students-only Money Fellows Security Intern, French-required NCR helpdesk. No source blocked; several bank/telecom portals returned only senior or stale roles.",
+      "githubStatus": "Pending GitHub commit after save; exportData then push-files to main, then recordGithubSync.",
+      "sources": [
+        {
+          "source": "Wuzzuf (fast core)",
+          "method": "search",
+          "urlOrQuery": "Wuzzuf SOC Analyst L1 junior Cairo Egypt December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 13,
+          "eligibleFound": 0,
+          "notes": "Only previously tracked Fixed Solutions/Al Ahly Momkn/TIS/MedNet/MigrationIT; Money Fellows intern is GIU-students-only."
+        },
+        {
+          "source": "Bayt (fast core)",
+          "method": "search",
+          "urlOrQuery": "Bayt SOC Analyst Tier 1 Egypt Saudi UAE December 2026 junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Duplicates Al Ahly Momkn, TIS, Fixed, ABA; stc Tier 1 previously tracked raw."
+        },
+        {
+          "source": "LinkedIn (fast core)",
+          "method": "search",
+          "urlOrQuery": "LinkedIn junior SOC analyst Egypt Cairo December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Premier, BARQ, Henkel, MigrationIT duplicates; Marcyrl post 22 days old outside window."
+        },
+        {
+          "source": "GulfTalent/Naukrigulf (fast core)",
+          "method": "search",
+          "urlOrQuery": "GulfTalent Naukrigulf SOC analyst L1 junior Saudi UAE Qatar December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "IT-Security C&T/ZainTech duplicates; Corvit/DLP 3+yr; Qatar ID/NOC roles excluded."
+        },
+        {
+          "source": "CIB Egypt careers",
+          "method": "search",
+          "urlOrQuery": "CIB Egypt careers information security SOC analyst junior IT support December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Security Intelligence 5-7yr, InfoSec Analyst 3-5/5-8yr, IT Auditor SOC 3-5yr excluded; open tech call previously tracked raw."
+        },
+        {
+          "source": "QNB Egypt careers",
+          "method": "search",
+          "urlOrQuery": "QNB Egypt careers information security analyst SOC junior IT support job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Advanced/secondary-triage SOC and governance-with-subordinates roles excluded; QNBeyond IT Support 3+yr."
+        },
+        {
+          "source": "Banque Misr / National Bank of Egypt",
+          "method": "search",
+          "urlOrQuery": "Banque Misr National Bank of Egypt careers cyber security SOC IT support junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "Expo IT Specialist 0-4yr/IT Auditor postings from Nov, outside 3-day window; Head of Security Architecture excluded."
+        },
+        {
+          "source": "Emirates NBD / FAB / ADCB",
+          "method": "search",
+          "urlOrQuery": "Emirates NBD FAB ADCB careers SOC analyst information security junior Dubai Abu Dhabi",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "ADCB SOC Analyst Oct posting, applications closed; specialist roles 7-10yr excluded."
+        },
+        {
+          "source": "Al Rajhi / SNB / Riyad Bank",
+          "method": "search",
+          "urlOrQuery": "Al Rajhi Bank SNB Riyad Bank careers SOC analyst cyber security junior Saudi",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "COOP/graduate programs Saudi-national/student only; Manager Cybersecurity 5-8yr excluded."
+        },
+        {
+          "source": "Kuwait Finance House / QNB Group",
+          "method": "search",
+          "urlOrQuery": "Kuwait Finance House QNB Group careers SOC information security analyst junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "QNB offensive/SVP 8-15yr and Qatarization roles excluded; no junior KFH listing found."
+        },
+        {
+          "source": "Fawry / Paymob / MNT-Halan / valU",
+          "method": "search",
+          "urlOrQuery": "Fawry Paymob MNT-Halan careers SOC information security junior IT support Egypt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Fawry IT Specialist previously tracked (2yr); no fresh junior SOC/security role."
+        },
+        {
+          "source": "valU / Tamara / Tabby",
+          "method": "search",
+          "urlOrQuery": "valU Tamara Tabby careers cyber security SOC analyst GRC junior Egypt Saudi UAE",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Tabby SOC L2 3-4yr, GRC Specialist 1-3yr closed Oct/Nov, Tamara GRC Lead closed; all excluded/stale."
+        },
+        {
+          "source": "Telecom Egypt / Vodafone / Orange / e& Egypt",
+          "method": "search",
+          "urlOrQuery": "Telecom Egypt Vodafone Egypt Orange Egypt e& Egypt careers SOC security analyst junior NOC",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Orange L1 previously tracked; Orange Analyst/Auditor 5+yr, Incident Manager mid-senior excluded."
+        },
+        {
+          "source": "stc / Mobily / du / Ooredoo",
+          "method": "search",
+          "urlOrQuery": "stc Mobily du Ooredoo careers SOC analyst Tier 1 junior cyber security",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "stc Tier 1 and sirar L1 previously tracked raw; du roles UAE-national only."
+        },
+        {
+          "source": "Bank SOC Egypt web",
+          "method": "search",
+          "urlOrQuery": "\"SOC Analyst\" bank Egypt Cairo hiring December 2026 fresh graduate",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Bayt list opened: duplicates plus Senior/Manager/Level 3 roles; Money Fellows GIU-only."
+        },
+        {
+          "source": "Bayt Egypt SOC list",
+          "method": "browser",
+          "urlOrQuery": "https://www.bayt.com/en/egypt/jobs/soc-jobs/",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 25,
+          "eligibleFound": 0,
+          "notes": "Opened listing page; Al Ahly Momkn firewall role checked separately and requires 3-7yr."
+        },
+        {
+          "source": "HD Bank Egypt",
+          "method": "search",
+          "urlOrQuery": "\"Information Security Compliance Officer\" \"HD Bank\" Cairo LinkedIn",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 15,
+          "eligibleFound": 1,
+          "notes": "NEW verified: Information Security Compliance Officer, Cairo, posted 2026-12-13, 1yr, ISO 27001/PCI-DSS/CBE. Page opened and verified."
+        },
+        {
+          "source": "Vodafone Egypt careers",
+          "method": "search",
+          "urlOrQuery": "Vodafone Egypt careers cyber security SOC analyst graduate December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Discover Cyber/IT 2027 previously tracked; Sr Specialist 4-5yr and SIEM L2 excluded."
+        },
+        {
+          "source": "e& Egypt careers",
+          "method": "search",
+          "urlOrQuery": "e& Egypt Etisalat careers information security GRC SOC junior engineer",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Senior Team Leader/Architect/Senior Analyst and 3-6yr SOC roles excluded; no junior listing."
+        },
+        {
+          "source": "Paymob careers",
+          "method": "search",
+          "urlOrQuery": "Paymob careers information security IT support junior Cairo Egypt job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Integration Support 0-1yr posted Sep 2026 outside window; Tech Lead 8+yr excluded."
+        },
+        {
+          "source": "MNT-Halan / valU careers",
+          "method": "search",
+          "urlOrQuery": "MNT-Halan valU careers cyber security information security analyst Egypt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Cyber Security/Network Security Manager roles 6-10yr excluded; no junior opening."
+        },
+        {
+          "source": "Emirates NBD Egypt",
+          "method": "search",
+          "urlOrQuery": "Emirates NBD Egypt careers IT security SOC analyst help desk Cairo",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "IT Operations Manager 5+yr excluded; ez bank/Egyptian Banks Co duplicates or senior."
+        },
+        {
+          "source": "Mobily careers",
+          "method": "search",
+          "urlOrQuery": "Mobily careers cyber security SOC analyst junior Saudi Arabia job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Elite Program Saudi-national only; Incident Response Professional experienced role, stale."
+        },
+        {
+          "source": "Ooredoo careers",
+          "method": "search",
+          "urlOrQuery": "Ooredoo careers information security analyst SOC junior Qatar Oman Kuwait",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "SOC Manager and 5-10yr roles excluded; Oman SOC L1 Indeed previously tracked raw."
+        },
+        {
+          "source": "du UAE careers",
+          "method": "search",
+          "urlOrQuery": "du UAE careers cyber security analyst SOC junior Emirati graduate",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Fresh-graduate security roles UAE-national only; Network Security 4+yr UAEN only."
+        },
+        {
+          "source": "Tamara careers",
+          "method": "search",
+          "urlOrQuery": "Tamara careers information security GRC analyst junior Riyadh Egypt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "GRC Lead closed, Builders co-op Saudi graduates, Fraud roles 2-3yr; no eligible junior security role."
+        },
+        {
+          "source": "Arabic bank SOC search",
+          "method": "search",
+          "urlOrQuery": "وظائف محلل أمن سيبراني SOC بنك مصر القاهرة ديسمبر 2026 حديث تخرج",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Turing previously tracked; Banque Misr Nov expo outside window; SOC L2 excluded."
+        },
+        {
+          "source": "GitHub repo data dedupe",
+          "method": "browser",
+          "urlOrQuery": "https://raw.githubusercontent.com/youssefsecure1-bit/soc-job-radar/main/data/jobs.json",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 90,
+          "eligibleFound": 0,
+          "notes": "Repo jobs.json lastUpdated 2026-12-14T13:02Z, 90 jobs; checked against known ids/URLs/fingerprints in task."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-14T12-58-53-271Z",
       "startedAt": "2026-12-14T12:58:53.300Z",

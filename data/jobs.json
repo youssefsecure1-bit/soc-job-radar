@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-14T13:02:11.274Z",
+  "lastUpdated": "2026-12-14T14:58:57.263Z",
   "runSummary": {
-    "totalJobs": 90,
-    "newAddedToday": 26,
+    "totalJobs": 91,
+    "newAddedToday": 27,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -288,9 +288,21 @@
       "stc solutions / sirar",
       "Zain careers",
       "CrowdStrike / SentinelOne",
-      "Wazuh careers"
+      "Wazuh careers",
+      "valU / Tamara / Tabby",
+      "Bank SOC Egypt web",
+      "Vodafone Egypt careers",
+      "e& Egypt careers",
+      "Paymob careers",
+      "MNT-Halan / valU careers",
+      "Emirates NBD Egypt",
+      "Mobily careers",
+      "Ooredoo careers",
+      "du UAE careers",
+      "Tamara careers",
+      "Arabic bank SOC search"
     ],
-    "notes": "Rotation: MSSP & cybersecurity company career pages (mssp-security-vendors), after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 2 raw. Verified: Help AG — DFIR Intern, Dubai, UAE, onsite, posted 2026-12-09 (5 days ago, slightly outside 3-day window but live and fresh-graduate), score 80. Raw: Misr Technology Services (MTS) — Jr. Info Sec Analyst, Heliopolis, Cairo, Egypt, work mode unspecified, posted 2026-12-13 (aggregator page truncated, no direct apply link visible); ZINAD — CTF Challenge Author Program, location/date not stated, undergrads/fresh grads. Duplicates previously tracked skipped (~35): Al Ahly Momkn SOC (applied), Fixed Solutions SOC Tier 1 (applied), TIS SOC L1, MedNet Junior Cyber, IBM SOC Tier 1, ZainTech Tier 1, IT Security C&T SOC L1/CTI, Help AG Defender/Purview L1, Zain Jordan Threat Mgmt Intern, Raya Security Engineer, Sirar/stc Tier 1, Group-IB CERT Tier 1, Henkel, IFZA, Odyssey, MigrationIT. Excluded: Senior/L2/L3/3+yr, UAE/Saudi-national-only (Help AG NextGen, CyberGate Emirati, IT-Security C&T Saudi-national), US-only Fortinet SOC contract, Wazuh Detection Engineer (not open for applications), SITE SOC L1 expired Sep 2025, Trend Micro Cairo IR 3+/5+yr, Elm Consultant 4-6yr, Cipher Senior Pentester. Elm direct search query failed in one sub-search; Elm/THIQAH/SITE covered via additional query. No other source blocked."
+    "notes": "Rotation: Bank, fintech & telecom career pages (banks-fintech-telecom), after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 0 raw. Verified: HD Bank (Housing and Development Bank) — Information Security Compliance Officer, Cairo, Egypt, work mode unspecified on listing, posted 2026-12-13, 1 year relevant experience, ISO 27001/PCI-DSS/CBE/NIST CSF, score 74 (grc-infosec). No new SOC L1 in window. Duplicates previously tracked skipped (~30): Al Ahly Momkn SOC Analyst Tier 1 (applied), Fixed Solutions SOC Tier 1 (applied), TIS SOC L1, MedNet Junior Cyber, IBM SOC Tier 1 Riyadh, ZainTech Tier 1, IT Security C&T SOC L1, Orange L1 Network & Security, Vodafone Discover Cyber/IT 2027, stc Tier 1 / sirar SOC L1, CIB IT/Security open call, Fawry IT Specialist, ez bank IT Service Desk/Security Ops/IT Security, HD Bank assurance/risk/governance officers, Premier NOC, Ghobash/Chalhoub help desk. Excluded: Senior/L2/L3/Manager/Lead/3+yr (CIB 3-8yr, QNB 6-15yr & advanced SOC, ADCB closed Oct, Tabby SOC L2 3-4yr & Senior Risk, Bokra 3-5yr, Al Ahly Momkn Network Security 3-7yr, TP SOC III 3+yr, Boubyan SOC L2, Suez Canal/Mashreq SOC/InfoSec managers, Vodafone Sr Specialist/SIEM L2, Orange 5+yr), national-only (Al Rajhi COOP Saudi, Mobily Elite Saudi, du UAE-national, CyberGate Emirati, QNB Qatarization), GIU-students-only Money Fellows Security Intern, French-required NCR helpdesk. No source blocked; several bank/telecom portals returned only senior or stale roles."
   },
   "jobs": [
     {
@@ -2486,6 +2498,52 @@
       "fingerprint": "tawantech|it grc officer|saudi arabia",
       "firstSeenAt": "2026-12-14T02:00:23.476Z",
       "lastSeenAt": "2026-12-14T02:00:23.476Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "hd-bank-information-security-compliance-officer-applyedge",
+      "title": "Information Security Compliance Officer",
+      "company": "HD Bank (Housing and Development Bank)",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Apply Edge / LinkedIn",
+      "applyUrl": "https://apply-edge.com/job-listings/job/information-security-compliance-officer-cmxllvaac07jd10tf0ppmq6id",
+      "postedDate": "2026-12-13",
+      "discoveredAt": "2026-12-14T14:58:53.470Z",
+      "experience": "1 year of relevant professional work experience",
+      "requirements": [
+        "Bachelor's degree in Engineering or Computer Science",
+        "Fluency in English and Arabic, spoken and written",
+        "1 year of relevant professional work experience",
+        "Strong understanding of ISO 27001, PCI-DSS, CBE Regulations, NIST CSF and other compliance frameworks",
+        "Experience conducting control testing, gap analysis and evidence validation",
+        "Familiarity with GDPR, PCI DSS and sector-specific laws"
+      ],
+      "description": "Information Security Compliance Specialist role at HD Bank, Cairo: compliance assessments on systems, applications, vendors and business processes; control testing and evidence validation; documenting gaps, risk levels and corrective actions; audit coordination and evidence submission; tracking remediation; compliance reporting and regulatory mapping.",
+      "matchScore": 74,
+      "matchReasons": [
+        "Egypt-based Cairo role, all work modes eligible; posted 2026-12-13, within 3-day window",
+        "GRC track fit: ISO 27001 and IT risk/compliance fundamentals in candidate profile",
+        "Cybersecurity degree (Arab Open University, June 2026) plus CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA",
+        "SOC/IR grounding (Splunk, QRadar, Wazuh, Sentinel, Elastic, TheHive, MISP, MITRE ATT&CK) supports evidence-based control validation",
+        "Arabic and English fluency requirement matches Cairo-based candidate"
+      ],
+      "gaps": [
+        "Listing asks 1 year relevant professional experience; candidate is a fresh graduate whose experience is DEPI training, SOC labs and SANS SEC450 projects rather than a prior compliance job",
+        "PCI-DSS and CBE regulation depth not evidenced beyond GRC fundamentals; would need ramp-up",
+        "Workplace type not stated on listing (unspecified)"
+      ],
+      "coverLetter": "Dear HD Bank Information Security team,\n\nI am applying for the Information Security Compliance Officer role in Cairo. I am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate of Arab Open University (June 2026) based in Cairo, with training and certifications including CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, plus DEPI incident response training, Microsoft Student SOC foundations and all 15 SANS SEC450 Cyber Dojo chapter exercises.\n\nMy background combines GRC fundamentals, including ISO 27001, IT risk and compliance, with hands-on blue-team practice across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, using TheHive for ticketing, MISP for threat intelligence and MITRE ATT&CK for analysis. That operational grounding helps me approach compliance assessments, control testing and evidence validation with a clear understanding of how controls work in practice, how gaps create risk, and how remediation should be documented and tracked.\n\nI would welcome the opportunity to support HD Bank's compliance framework, audit evidence preparation and regulatory mapping work, and to build deeper expertise in PCI-DSS and Central Bank of Egypt requirements under your team's guidance. I work fluently in Arabic and English and am available to start in Cairo.\n\nThank you for your consideration.\n\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "hd bank housing and development bank|information security compliance officer|egypt",
+      "firstSeenAt": "2026-12-14T14:58:53.470Z",
+      "lastSeenAt": "2026-12-14T14:58:53.470Z",
       "timesSeen": 1
     },
     {
