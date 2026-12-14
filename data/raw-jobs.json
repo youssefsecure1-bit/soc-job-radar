@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-14T12:21:27.839Z",
-  "sweep_id": "sweep-2026-12-14T10-28-31-362Z",
-  "total_count": 87,
+  "updated_at": "2026-12-14T13:02:11.274Z",
+  "sweep_id": "sweep-2026-12-14T12-58-53-271Z",
+  "total_count": 89,
   "jobs": [
+    {
+      "id": "misr-technology-services-jr-info-sec-analyst-jobsboard-raw",
+      "title": "Jr. Info Sec Analyst",
+      "company": "Misr Technology Services (MTS)",
+      "location": "Heliopolis, Cairo, Egypt",
+      "source": "JobsBoard.ai / LinkedIn similar jobs",
+      "url": "https://jobsboard.ai/job-listings/jr-info-sec-analyst--50d6910a-7ad9-45f3-9153-8ab241f886c5",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-13",
+      "discoveredAt": "2026-12-14T13:01:47.292Z",
+      "snippet": "Junior Information Security Analyst supports MTS Information Security and Cybersecurity posture by assisting in monitoring, analyzing and improving security controls. Posted 2026-12-13, Heliopolis. Aggregator page truncated: work mode, full requirements and direct employer apply link not visible; older Qureos version of same title/company exists, verify it is a fresh repost before applying."
+    },
+    {
+      "id": "zinad-ctf-challenge-author-program-raw",
+      "title": "CTF Challenge Author Program",
+      "company": "ZINAD",
+      "location": "Not stated",
+      "source": "ZINAD careers",
+      "url": "https://zinad.net/ctf-challenge-program-internship",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-14T13:01:47.292Z",
+      "snippet": "Seeking undergrads and fresh grads to create offensive and defensive cybersecurity challenges (Crypto, Forensics, Reverse Engineering, Web, Log analysis). No location, date or work mode stated on page; cybersecurity-adjacent content role, not SOC."
+    },
     {
       "id": "dge-trading-junior-soc-analyst-wellfound-raw",
       "title": "Junior SOC analyst",

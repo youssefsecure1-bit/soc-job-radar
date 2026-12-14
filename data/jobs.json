@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-14T12:21:27.839Z",
+  "lastUpdated": "2026-12-14T13:02:11.274Z",
   "runSummary": {
-    "totalJobs": 89,
-    "newAddedToday": 25,
+    "totalJobs": 90,
+    "newAddedToday": 26,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -283,9 +283,14 @@
       "Wuzzuf IT support",
       "RemoteAfrica / Remote Career Africa",
       "General web remote IT support/GRC",
-      "General web Arab junior cyber"
+      "General web Arab junior cyber",
+      "e& enterprise / Mobily",
+      "stc solutions / sirar",
+      "Zain careers",
+      "CrowdStrike / SentinelOne",
+      "Wazuh careers"
     ],
-    "notes": "Rotation: Global remote boards (Egypt-eligible only), after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 2 raw. Verified: Mozn — Counter Fraud Monitoring Analyst I, Riyadh, Saudi Arabia, work mode unspecified on listing, posted 2026-12-12, fresh graduates encouraged (GulfTalent). Raw: DGE Trading — Junior SOC analyst, remote within EU time zones, posted 2026-12-03, Egypt eligibility unconfirmed (Bulgarian employment contract); Remote Writer Global — Junior IT Support Specialist, remote worldwide (US preferred), posted 2026-12-13, employer legitimacy/pay to verify. Duplicates previously tracked skipped (~30): Al Ahly Momkn SOC (applied), TIS SOC L1, MedNet Junior Cyber Security Officer, Premier Services SOC L1, Outserving Plus, BARQ Tier 1, IBM SOC Tier 1 Riyadh, ZainTech Tier 1, IT Security C&T SOC L1, Alignerr Security Operations, Braintrust/Turing/Micro1, Chainguard GRC EMEA, Gruve L1, ScarlettAI SOC, WebBeds Service Desk Cairo, CXperts/Telecommunicate help desk, RATP GRC/SOC, Cyber Force, MigrationIT roles. Excluded: US/UK/EU-residency-only and clearance roles across RemoteOK/Remotive/WWR/Jobspresso/FlexJobs/SkipTheDrive (incl. Neovera, Epiq, Antigen, Dunhill, CrowdStrike UK, CertiK Europe/APAC), Senior/L2/L3/Lead/Manager/3+yr, Money Fellows intern (GIU students only), Owens & Minor Junior SOC (India), Dispel (UK-based), SES (NATO/EU clearance). No source blocked; Remote.co/Arc.dev returned only articles/candidate pages, no eligible listings."
+    "notes": "Rotation: MSSP & cybersecurity company career pages (mssp-security-vendors), after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 2 raw. Verified: Help AG — DFIR Intern, Dubai, UAE, onsite, posted 2026-12-09 (5 days ago, slightly outside 3-day window but live and fresh-graduate), score 80. Raw: Misr Technology Services (MTS) — Jr. Info Sec Analyst, Heliopolis, Cairo, Egypt, work mode unspecified, posted 2026-12-13 (aggregator page truncated, no direct apply link visible); ZINAD — CTF Challenge Author Program, location/date not stated, undergrads/fresh grads. Duplicates previously tracked skipped (~35): Al Ahly Momkn SOC (applied), Fixed Solutions SOC Tier 1 (applied), TIS SOC L1, MedNet Junior Cyber, IBM SOC Tier 1, ZainTech Tier 1, IT Security C&T SOC L1/CTI, Help AG Defender/Purview L1, Zain Jordan Threat Mgmt Intern, Raya Security Engineer, Sirar/stc Tier 1, Group-IB CERT Tier 1, Henkel, IFZA, Odyssey, MigrationIT. Excluded: Senior/L2/L3/3+yr, UAE/Saudi-national-only (Help AG NextGen, CyberGate Emirati, IT-Security C&T Saudi-national), US-only Fortinet SOC contract, Wazuh Detection Engineer (not open for applications), SITE SOC L1 expired Sep 2025, Trend Micro Cairo IR 3+/5+yr, Elm Consultant 4-6yr, Cipher Senior Pentester. Elm direct search query failed in one sub-search; Elm/THIQAH/SITE covered via additional query. No other source blocked."
   },
   "jobs": [
     {
@@ -1486,6 +1491,51 @@
       "fingerprint": "najim|cybersecurity trainee|saudi arabia",
       "firstSeenAt": "2026-12-14T03:59:09.649Z",
       "lastSeenAt": "2026-12-14T03:59:09.649Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "help-ag-dfir-intern-dubai-jobsdxb",
+      "title": "DFIR Intern",
+      "company": "Help AG",
+      "location": "Dubai",
+      "country": "United Arab Emirates",
+      "workplaceType": "onsite",
+      "seniority": "internship",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "JobsDXB / Help AG",
+      "applyUrl": "https://jobsdxb.com/job/dfir-intern-help-ag--57f8cf",
+      "postedDate": "2026-12-09",
+      "discoveredAt": "2026-12-14T13:01:47.292Z",
+      "experience": "Fresh graduate / Graduate Trainee; previous cybersecurity internship preferred",
+      "requirements": [
+        "Bachelor's in Cybersecurity, Information Security, Computer Science, IT or related field",
+        "Basic cybersecurity concepts and interest in Digital Forensics and Incident Response",
+        "Fresh graduate or Graduate Trainee status",
+        "Previous cybersecurity internship experience preferred",
+        "Attention to detail, documentation, confidentiality, follow SOPs"
+      ],
+      "description": "DFIR Intern in Help AG Defense operation team under Managed Security Services (MSS): support day-to-day DFIR operations, data collection and handling per SOPs, case administration, incident reports and case summaries, documentation and follow-up with internal teams under experienced DFIR specialists. Onsite Dubai; benefits mention flexible/hybrid environment. Posted 2026-12-09.",
+      "matchScore": 80,
+      "matchReasons": [
+        "Fresh-graduate intern role at a leading Arab MSSP, exact experience fit",
+        "Blue-team/DFIR adjacent to SOC L1: incident handling, case documentation, SOP-driven triage",
+        "DEPI incident response training plus SANS SEC450 exercises and SOC labs (Splunk, QRadar, Wazuh, Sentinel, Elastic, TheHive, MISP, MITRE ATT&CK)",
+        "CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA support the basic-cybersecurity requirement"
+      ],
+      "gaps": [
+        "Posted 2026-12-09, slightly outside the 3-day window but still live",
+        "DFIR-focused rather than pure SOC L1 monitoring; deep forensics tooling not yet in profile",
+        "Onsite Dubai: relocation from Egypt needed; no visa/relocation support stated, reasonable joining period required",
+        "Previous cybersecurity internship preferred; experience is training/labs based"
+      ],
+      "coverLetter": "Dear Help AG Hiring Team,\n\nI am applying for the DFIR Intern role in Dubai. I am a fresh Cybersecurity graduate of Arab Open University (June 2026), based in Cairo, and I have focused my training on blue-team operations: alert triage, log analysis, incident response and clear case documentation. That focus maps directly to your Defense operations team under Managed Security Services, where structured, SOP-driven DFIR support, careful data handling and accurate reporting matter every day.\n\nThrough DEPI incident response training, Microsoft Student SOC foundations and completing all 15 SANS SEC450 Cyber Dojo chapter exercises, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project, I have practised investigating alerts, building timelines and escalating with evidence. My hands-on stack includes Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, KQL query building, TheHive ticketing, MISP threat intelligence and MITRE ATT&CK mapping, on Linux and Windows/Active Directory. I also hold CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA certifications.\n\nI am detail-oriented, comfortable following procedures and confidentiality requirements, and eager to learn DFIR workflows under experienced specialists. I am fully willing to relocate from Egypt to Dubai and can join after a reasonable notice and travel period. I would welcome the chance to discuss how I can support your DFIR operations.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "help ag|dfir intern|united arab emirates",
+      "firstSeenAt": "2026-12-14T13:01:47.292Z",
+      "lastSeenAt": "2026-12-14T13:01:47.292Z",
       "timesSeen": 1
     },
     {
