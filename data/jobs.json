@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-14T14:58:57.263Z",
+  "lastUpdated": "2026-12-14T20:02:33.961Z",
   "runSummary": {
-    "totalJobs": 91,
-    "newAddedToday": 27,
+    "totalJobs": 92,
+    "newAddedToday": 28,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -300,9 +300,21 @@
       "Ooredoo careers",
       "du UAE careers",
       "Tamara careers",
-      "Arabic bank SOC search"
+      "Arabic bank SOC search",
+      "Greenhouse boards",
+      "Greenhouse job-boards",
+      "Lever",
+      "Ashby",
+      "SmartRecruiters Arab SOC",
+      "Workable security Cairo",
+      "Lever Cairo",
+      "Greenhouse Arab cities",
+      "Ashby Arab cities",
+      "SmartRecruiters IT Arab",
+      "Bayt Egypt SOC core",
+      "Remote junior SOC web"
     ],
-    "notes": "Rotation: Bank, fintech & telecom career pages (banks-fintech-telecom), after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 0 raw. Verified: HD Bank (Housing and Development Bank) — Information Security Compliance Officer, Cairo, Egypt, work mode unspecified on listing, posted 2026-12-13, 1 year relevant experience, ISO 27001/PCI-DSS/CBE/NIST CSF, score 74 (grc-infosec). No new SOC L1 in window. Duplicates previously tracked skipped (~30): Al Ahly Momkn SOC Analyst Tier 1 (applied), Fixed Solutions SOC Tier 1 (applied), TIS SOC L1, MedNet Junior Cyber, IBM SOC Tier 1 Riyadh, ZainTech Tier 1, IT Security C&T SOC L1, Orange L1 Network & Security, Vodafone Discover Cyber/IT 2027, stc Tier 1 / sirar SOC L1, CIB IT/Security open call, Fawry IT Specialist, ez bank IT Service Desk/Security Ops/IT Security, HD Bank assurance/risk/governance officers, Premier NOC, Ghobash/Chalhoub help desk. Excluded: Senior/L2/L3/Manager/Lead/3+yr (CIB 3-8yr, QNB 6-15yr & advanced SOC, ADCB closed Oct, Tabby SOC L2 3-4yr & Senior Risk, Bokra 3-5yr, Al Ahly Momkn Network Security 3-7yr, TP SOC III 3+yr, Boubyan SOC L2, Suez Canal/Mashreq SOC/InfoSec managers, Vodafone Sr Specialist/SIEM L2, Orange 5+yr), national-only (Al Rajhi COOP Saudi, Mobily Elite Saudi, du UAE-national, CyberGate Emirati, QNB Qatarization), GIU-students-only Money Fellows Security Intern, French-required NCR helpdesk. No source blocked; several bank/telecom portals returned only senior or stale roles."
+    "notes": "Rotation: ATS portals (Greenhouse/Lever/Workable/Ashby/SmartRecruiters + Breezy/Recruitee/Personio), after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 0 raw. Verified: La Poire — Technical Support Specialist, Basatin, Cairo, Egypt, on-site/branch support implied, posted 2026-12-14, it-support, score 72. No new SOC L1 in 3-day window. Duplicates previously tracked skipped (~12): Al Ahly Momkn applied, TIS SOC L1, MedNet, MigrationIT SOC, IBM SOC Tier1, IT Security C&T Amman/KSA, VAM Qatar, Mozn, Sutherland intern, Archirodon, Asymmetric, RITEC. Excluded: senior/L2/L3/manager/3+yr, Saudi-national-only, GIU-students-only Money Fellows, foreign hybrid/onsite (Aleph Madrid), US/EU work-auth, India-based Owens remote, stale ATS roles outside window (Options Dubai Oct, CXG Tunisia Oct, Brain Co, Easygenerator). No source blocked."
   },
   "jobs": [
     {
@@ -3109,6 +3121,50 @@
       "fingerprint": "mozn|counter fraud monitoring analyst i|saudi arabia",
       "firstSeenAt": "2026-12-14T10:32:12.955Z",
       "lastSeenAt": "2026-12-14T10:32:12.955Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "la-poire-technical-support-specialist-cairo-wuzzuf",
+      "title": "Technical Support Specialist",
+      "company": "La Poire",
+      "location": "Basatin, Cairo",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Wuzzuf",
+      "applyUrl": "https://wuzzuf.net/jobs/p/yl26oonfibgs-technical-support-specialist-la-poire-cairo-egypt",
+      "postedDate": "2026-12-14",
+      "discoveredAt": "2026-12-14T20:02:25.227Z",
+      "experience": "1-3 years Technical Support/Help Desk/Service Desk; entry-level candidates may be considered for junior positions",
+      "requirements": [
+        "Bachelor's degree or higher institute diploma in Information Systems, Computer Science, Computer Engineering or related discipline",
+        "1-3 years Technical Support, Help Desk or Service Desk; entry-level considered for junior positions",
+        "Windows 10/11, Microsoft 365, fundamentals of Active Directory and Group Policy",
+        "TCP/IP networking, DNS, DHCP and VPN troubleshooting",
+        "Ticketing/asset platforms such as ManageEngine ServiceDesk Plus, Jira Service Management or Freshservice an advantage"
+      ],
+      "description": "Ticket-based user support: desktops/laptops/printers, Windows and Microsoft 365, account creation and password resets, wired/wireless and VPN first-line checks (IP/DNS/DHCP), device asset records, onboarding/offboarding, OS and endpoint-protection updates per information security policies, knowledge base and SLA reporting.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Egypt-based Cairo role, all work modes eligible; posted 2026-12-14, freshest in window",
+        "Entry-level explicitly considered despite 1-3 year band",
+        "Windows/Active Directory, TCP/IP/DNS and CCNA networking overlap directly",
+        "Endpoint-protection updates and information-security policy compliance fit cybersecurity background"
+      ],
+      "gaps": [
+        "it-support track, not primary soc-l1",
+        "No hands-on ManageEngine/Jira/Freshservice stated in profile",
+        "Workplace type not explicitly labelled; on-site/branch support implied"
+      ],
+      "coverLetter": "Dear La Poire Hiring Team,\n\nI am applying for the Technical Support Specialist role in Basatin, Cairo. I am a fresh cybersecurity graduate of Arab Open University (June 2026) based in Cairo, with certifications including CEH, CCNA, HCIA-Security and CNSP, plus DEPI incident response training and Microsoft Student SOC foundations.\n\nYour requirements match my practical training closely. I work confidently with Windows and Active Directory fundamentals, TCP/IP, DNS and DHCP troubleshooting, VPN concepts, and structured ticket handling through incident-ticketing practice with TheHive during SOC labs. My networking background covers routing and switching, firewalls and Wireshark analysis, which helps me perform first-line connectivity checks and escalate advanced faults with clear documentation. I also understand why endpoint-protection updates, account provisioning, password resets and access permissions must follow documented procedures and information security policies, rather than informal shortcuts.\n\nThrough SANS SEC450 Cyber Dojo exercises and hands-on SOC labs using Splunk, Wazuh and Microsoft Sentinel, I have built disciplined habits in documenting incidents, following up pending cases, and communicating status clearly to non-technical users. I would bring that same care to device preparation, asset records, onboarding and offboarding checklists, and knowledge-base articles for recurring issues at La Poire.\n\nI would welcome the opportunity to discuss how I can support your branches reliably from day one.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "la poire|technical support specialist|egypt",
+      "firstSeenAt": "2026-12-14T20:02:25.227Z",
+      "lastSeenAt": "2026-12-14T20:02:25.227Z",
       "timesSeen": 1
     },
     {

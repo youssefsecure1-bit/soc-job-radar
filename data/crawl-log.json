@@ -1,7 +1,222 @@
 {
-  "lastUpdated": "2026-12-14T14:58:57.263Z",
+  "lastUpdated": "2026-12-14T20:02:33.961Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-14T19-59-37-549Z",
+      "startedAt": "2026-12-14T19:59:37.562Z",
+      "finishedAt": "2026-12-14T20:02:25.227Z",
+      "windowDays": 3,
+      "newVerified": 1,
+      "newRaw": 0,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "ats-portals",
+      "notes": "Rotation: ATS portals (Greenhouse/Lever/Workable/Ashby/SmartRecruiters + Breezy/Recruitee/Personio), after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 0 raw. Verified: La Poire — Technical Support Specialist, Basatin, Cairo, Egypt, on-site/branch support implied, posted 2026-12-14, it-support, score 72. No new SOC L1 in 3-day window. Duplicates previously tracked skipped (~12): Al Ahly Momkn applied, TIS SOC L1, MedNet, MigrationIT SOC, IBM SOC Tier1, IT Security C&T Amman/KSA, VAM Qatar, Mozn, Sutherland intern, Archirodon, Asymmetric, RITEC. Excluded: senior/L2/L3/manager/3+yr, Saudi-national-only, GIU-students-only Money Fellows, foreign hybrid/onsite (Aleph Madrid), US/EU work-auth, India-based Owens remote, stale ATS roles outside window (Options Dubai Oct, CXG Tunisia Oct, Brain Co, Easygenerator). No source blocked.",
+      "githubStatus": "Pending exportData + GitHub commit after save.",
+      "sources": [
+        {
+          "source": "Greenhouse boards",
+          "method": "search",
+          "urlOrQuery": "site:boards.greenhouse.io SOC analyst junior security remote Egypt OR EMEA December 2026",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 0,
+          "eligibleFound": 0,
+          "notes": "No results."
+        },
+        {
+          "source": "Greenhouse job-boards",
+          "method": "search",
+          "urlOrQuery": "site:job-boards.greenhouse.io \"SOC Analyst\" junior remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 17,
+          "eligibleFound": 0,
+          "notes": "Volexity USA/Australia, Energy Exemplar 5-8yr, senior/staff/lead roles excluded."
+        },
+        {
+          "source": "Lever",
+          "method": "search",
+          "urlOrQuery": "site:jobs.lever.co security analyst junior SOC remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "US/federal, NZ-based, EU work permit, L2 and stale roles excluded."
+        },
+        {
+          "source": "Workable Arab SOC",
+          "method": "search",
+          "urlOrQuery": "site:apply.workable.com SOC analyst Egypt OR Saudi OR UAE OR Jordan",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "SOC L2 Saudi-national, senior ZainTECH/DeepSource/Master-Works excluded; Mozn duplicate previously tracked."
+        },
+        {
+          "source": "Ashby",
+          "method": "search",
+          "urlOrQuery": "site:jobs.ashbyhq.com security analyst junior remote SOC",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "US citizenship/work-auth, France/Belgium/Spain, Malta hybrid and duplicate Asymmetric excluded."
+        },
+        {
+          "source": "SmartRecruiters Arab SOC",
+          "method": "search",
+          "urlOrQuery": "site:jobs.smartrecruiters.com SOC analyst junior Egypt OR Saudi OR UAE OR Qatar OR Jordan December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 16,
+          "eligibleFound": 0,
+          "notes": "Duplicates IT Security C&T Amman/KSA, VAM Qatar; L2/L3/senior and Saudi-national-only excluded."
+        },
+        {
+          "source": "Workable security Cairo",
+          "method": "search",
+          "urlOrQuery": "site:apply.workable.com \"security analyst\" Cairo Egypt junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Brazil remote, Greek-language, L2 and manager roles excluded."
+        },
+        {
+          "source": "Lever Cairo",
+          "method": "search",
+          "urlOrQuery": "site:jobs.lever.co Cairo Egypt security OR IT support junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 18,
+          "eligibleFound": 0,
+          "notes": "Aleph Security Operations Analyst verified Madrid hybrid, foreign hybrid excluded; rest sales/physical security."
+        },
+        {
+          "source": "Breezy",
+          "method": "search",
+          "urlOrQuery": "site:*.breezy.hr SOC analyst junior remote security",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Clearance/US, 3+yr and Singapore student intern excluded."
+        },
+        {
+          "source": "Recruitee",
+          "method": "search",
+          "urlOrQuery": "site:*.recruitee.com SOC analyst OR security analyst junior Egypt OR Dubai OR Riyadh OR remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 6,
+          "eligibleFound": 0,
+          "notes": "No eligible security roles; architect/senior data roles only."
+        },
+        {
+          "source": "Personio",
+          "method": "search",
+          "urlOrQuery": "site:*.jobs.personio.com security analyst junior SOC OR \"IT support\" Egypt OR Dubai",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 0,
+          "eligibleFound": 0,
+          "notes": "No results."
+        },
+        {
+          "source": "Greenhouse Arab cities",
+          "method": "search",
+          "urlOrQuery": "site:job-boards.greenhouse.io Cairo OR Dubai OR Riyadh OR Doha security analyst",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 18,
+          "eligibleFound": 0,
+          "notes": "Capco Doha verified: Poland/Qatar-based only, strong experience; senior consultant 9yr excluded."
+        },
+        {
+          "source": "Ashby Arab cities",
+          "method": "search",
+          "urlOrQuery": "site:jobs.ashbyhq.com Dubai OR Riyadh OR Cairo OR \"Abu Dhabi\" security OR support",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Options Dubai Technical Support posted 2026-10-02 stale; Brain Co 2+yr May; Easygenerator 2+yr Nov, all outside 3-day window."
+        },
+        {
+          "source": "Workable IT support Cairo",
+          "method": "search",
+          "urlOrQuery": "site:apply.workable.com \"IT support\" OR \"help desk\" Cairo Egypt December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 15,
+          "eligibleFound": 0,
+          "notes": "Tier2/lead/3+yr, US/Mexico/LatAm and CXG Tunisia Oct stale excluded."
+        },
+        {
+          "source": "SmartRecruiters IT Arab",
+          "method": "search",
+          "urlOrQuery": "site:jobs.smartrecruiters.com \"IT support\" OR \"help desk\" Egypt OR Saudi OR UAE junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Sutherland/Archirodon duplicates; 3+yr specialist roles; Minor Dubai 1-3yr undated/stale crawl excluded."
+        },
+        {
+          "source": "Bayt Egypt SOC core",
+          "method": "search",
+          "urlOrQuery": "\"SOC Analyst\" Egypt December 2026 Wuzzuf Bayt LinkedIn junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Duplicates Al Ahly Momkn applied, TIS, MedNet, MigrationIT; Money Fellows GIU-students-only."
+        },
+        {
+          "source": "GulfTalent core",
+          "method": "search",
+          "urlOrQuery": "site:gulftalent.com SOC analyst L1 junior December 2026 Saudi UAE Qatar",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "IBM SOC Tier1 duplicate; OT L2/L3, manager/architect excluded."
+        },
+        {
+          "source": "Wuzzuf core",
+          "method": "search",
+          "urlOrQuery": "site:wuzzuf.net SOC OR cybersecurity junior Cairo December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 1,
+          "notes": "NEW La Poire Technical Support Specialist Basatin Cairo posted 2026-12-14 verified on page; Peznet L2/L3 and RITEC duplicate excluded."
+        },
+        {
+          "source": "Remote junior SOC web",
+          "method": "search",
+          "urlOrQuery": "\"junior SOC analyst\" OR \"SOC intern\" remote worldwide EMEA apply December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Owens & Minor Junior SOC remote India-based, Egypt eligibility not shown, excluded."
+        },
+        {
+          "source": "GitHub repo dedupe",
+          "method": "browser",
+          "urlOrQuery": "https://raw.githubusercontent.com/youssefsecure1-bit/soc-job-radar/main/data/jobs.json",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 91,
+          "eligibleFound": 0,
+          "notes": "Checked repo jobs.json; La Poire not present."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-14T14-57-09-629Z",
       "startedAt": "2026-12-14T14:57:09.652Z",
