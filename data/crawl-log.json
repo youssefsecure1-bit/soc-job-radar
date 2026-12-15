@@ -1,7 +1,202 @@
 {
-  "lastUpdated": "2026-12-15T14:59:52.503Z",
+  "lastUpdated": "2026-12-15T20:02:49.427Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-15T19-59-49-671Z",
+      "startedAt": "2026-12-15T19:59:49.695Z",
+      "finishedAt": "2026-12-15T20:02:43.983Z",
+      "windowDays": 3,
+      "newVerified": 2,
+      "newRaw": 4,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "ats-portals",
+      "notes": "Rotation group: ATS portals (Greenhouse/Lever/Workable/Ashby/SmartRecruiters + Breezy/Recruitee/Personio). NEW discoveries first: 2 verified + 4 raw. Verified: SupportYourApp Cyber Threat Intelligence Analyst, Morocco (Remote), junior-cyber, posted 2026-11-17; CXG IT System Support Specialist, Tunisia office/onsite, it-support, posted 2026-10-22. Raw (location/Egypt eligibility unconfirmed on page): Ataccama Junior Security & Compliance Specialist (Lever, 2026-12-09), Kravet Cyber Security Help Desk Specialist (Recruitee, 2026-12-11), Sophos Threat Analyst Intern (Ashby, 2026-12-11), EGS System Administrator Intern (SmartRecruiters). Duplicates skipped as previously tracked: Al Ahly Momkn SOC Analyst, TIS SOC L1, MedNet Junior Cyber Security Officer, Premier Services SOC L1, OutServing Plus Junior Cyber, ConServ Misr Junior SOC L1, Marcyrl SOC, National Technology Group SOC, Henkel Cyber Defense, IBM SOC Tier 1, ZainTech SOC Tier 1, IT-Security C&T SOC L1 Amman/KSA, Sutherland Cairo IT intern, Partner One L1 Cairo, Ritec Junior DevOps. Excluded: senior/L2/L3/3+yrs and foreign onsite/hybrid (Defendify Portland Maine L1, Univers, Awin Berlin/Romania, etc.); Money Fellows Security Intern Cairo excluded as GIU-students-only. No source blocked.",
+      "githubStatus": "GitHub sync to follow after save via exportData and connector push; status recorded separately via recordGithubSync.",
+      "sources": [
+        {
+          "source": "Greenhouse boards",
+          "method": "search",
+          "urlOrQuery": "site:boards.greenhouse.io SOC analyst junior security analyst remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 13,
+          "eligibleFound": 0,
+          "notes": "Awin junior GRC Berlin/Romania foreign hybrid excluded; rest senior/US-only."
+        },
+        {
+          "source": "Greenhouse job-boards",
+          "method": "search",
+          "urlOrQuery": "site:job-boards.greenhouse.io \"SOC Analyst\" Egypt OR Saudi OR UAE OR remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 15,
+          "eligibleFound": 0,
+          "notes": "Senior/staff/L2 and US/Australia/India-based SOC roles excluded."
+        },
+        {
+          "source": "Lever",
+          "method": "search",
+          "urlOrQuery": "site:jobs.lever.co security analyst junior SOC remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 1,
+          "notes": "Ataccama Junior Security & Compliance kept raw (location unconfirmed); ION EU permit, WatchGuard NZ excluded."
+        },
+        {
+          "source": "Workable",
+          "method": "search",
+          "urlOrQuery": "site:apply.workable.com SOC analyst Egypt OR Saudi Arabia OR UAE",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "SOC L2 Saudi-national, senior roles, Mozn III excluded; ZainTECH 2-4yrs Nov listing not taken."
+        },
+        {
+          "source": "Ashby",
+          "method": "search",
+          "urlOrQuery": "site:jobs.ashbyhq.com security analyst junior remote SOC",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Known Asymmetric/Forward Financing duplicates; US/Malta/France-restricted excluded."
+        },
+        {
+          "source": "SmartRecruiters",
+          "method": "search",
+          "urlOrQuery": "site:jobs.smartrecruiters.com \"SOC Analyst\" junior OR intern Egypt OR Saudi OR UAE OR Jordan",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "IT-Security C&T Amman/KSA duplicates; Accesa Romania, Tier2/L2 excluded."
+        },
+        {
+          "source": "Workable junior cyber",
+          "method": "search",
+          "urlOrQuery": "site:apply.workable.com \"junior\" cybersecurity analyst remote OR Cairo OR Riyadh OR Dubai",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 15,
+          "eligibleFound": 0,
+          "notes": "Switzerland intern, US-only and senior AI-security roles excluded."
+        },
+        {
+          "source": "Lever Arab",
+          "method": "search",
+          "urlOrQuery": "site:jobs.lever.co cybersecurity intern OR \"security operations\" Cairo OR Egypt OR Dubai OR Riyadh",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 18,
+          "eligibleFound": 0,
+          "notes": "Bosta physical security manager and Singapore interns excluded."
+        },
+        {
+          "source": "Greenhouse intern EMEA",
+          "method": "search",
+          "urlOrQuery": "site:job-boards.greenhouse.io cybersecurity intern security analyst EMEA remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 15,
+          "eligibleFound": 0,
+          "notes": "US-citizen/US internships and principal/senior excluded."
+        },
+        {
+          "source": "Ashby IT/secops intern",
+          "method": "search",
+          "urlOrQuery": "site:jobs.ashbyhq.com \"IT support\" OR \"security operations\" intern remote EMEA",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 1,
+          "notes": "Sophos Threat Analyst Intern kept raw; location not shown."
+        },
+        {
+          "source": "Breezy",
+          "method": "search",
+          "urlOrQuery": "site:breezy.hr SOC analyst OR cybersecurity junior remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Defendify L1 opened: Portland Maine in-office excluded; clearance/3+yrs excluded."
+        },
+        {
+          "source": "Recruitee",
+          "method": "search",
+          "urlOrQuery": "site:recruitee.com \"security analyst\" junior OR SOC remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 3,
+          "eligibleFound": 1,
+          "notes": "Kravet Cyber Security Help Desk kept raw; location unconfirmed."
+        },
+        {
+          "source": "Personio",
+          "method": "search",
+          "urlOrQuery": "site:jobs.personio.com OR site:personio.de cybersecurity analyst junior SOC",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "ISCC SOC 2-3yrs hybrid Germany and senior excluded."
+        },
+        {
+          "source": "Workable Cairo IT",
+          "method": "search",
+          "urlOrQuery": "site:apply.workable.com Cairo \"IT support\" OR \"help desk\" junior December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 13,
+          "eligibleFound": 1,
+          "notes": "CXG Tunisia verified; Partner One Cairo duplicate; 3+yrs excluded."
+        },
+        {
+          "source": "SmartRecruiters Cairo IT",
+          "method": "search",
+          "urlOrQuery": "site:jobs.smartrecruiters.com Cairo Egypt \"IT\" support OR cybersecurity junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "EGS Sysadmin Intern raw; Sutherland Cairo duplicate/3yrs excluded."
+        },
+        {
+          "source": "Workable North Africa",
+          "method": "search",
+          "urlOrQuery": "site:apply.workable.com Tunisia OR Morocco OR Jordan cybersecurity OR \"IT support\" junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 1,
+          "notes": "SupportYourApp CTI Morocco-remote verified."
+        },
+        {
+          "source": "Greenhouse Cairo",
+          "method": "search",
+          "urlOrQuery": "site:job-boards.greenhouse.io Cairo Egypt \"IT support\" OR security analyst",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 15,
+          "eligibleFound": 0,
+          "notes": "Senior IT Specialist Cairo and non-IT Cairo roles only."
+        },
+        {
+          "source": "Bayt/Wuzzuf/LinkedIn/GulfTalent core",
+          "method": "search",
+          "urlOrQuery": "\"SOC Analyst\" Egypt Cairo junior December 2026 Wuzzuf Bayt LinkedIn; site:gulftalent.com OR site:naukrigulf.com \"SOC Analyst\" tier 1 junior; site:wuzzuf.net SOC; site:linkedin.com/jobs SOC Egypt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 40,
+          "eligibleFound": 0,
+          "notes": "Fast core check: all eligible hits previously tracked duplicates; Money Fellows GIU-only excluded."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-15T14-57-03-374Z",
       "startedAt": "2026-12-15T14:57:03.392Z",

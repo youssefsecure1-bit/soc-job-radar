@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-15T14:59:52.503Z",
+  "lastUpdated": "2026-12-15T20:02:49.427Z",
   "runSummary": {
-    "totalJobs": 113,
-    "newAddedToday": 21,
+    "totalJobs": 115,
+    "newAddedToday": 23,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -398,9 +398,20 @@
       "LinkedIn/Arab junior SOC fresh check",
       "FABMISR",
       "Money Fellows / Egyptian fintech",
-      "Egyptian Banks Company"
+      "Egyptian Banks Company",
+      "Workable",
+      "SmartRecruiters",
+      "Workable junior cyber",
+      "Lever Arab",
+      "Greenhouse intern EMEA",
+      "Ashby IT/secops intern",
+      "Workable Cairo IT",
+      "SmartRecruiters Cairo IT",
+      "Workable North Africa",
+      "Greenhouse Cairo",
+      "Bayt/Wuzzuf/LinkedIn/GulfTalent core"
     ],
-    "notes": "Rotation: Bank, fintech & telecom career pages (banks-fintech-telecom) after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 1 raw. Verified: Paymob — Integration Support Engineer, Paymob Head Office, Egypt, hybrid, 0-1 years (posted 2026-09-03, still open on Recruitera). Raw unverified: Tabby — Information Security Analyst I (PenTester), location/experience not shown on opened board page. Duplicates skipped as previously tracked: Al Ahly Momkn SOC Tier 1, TIS SOC L1, MedNet Junior Cyber, Fixed Solutions Tier 1, Premier Services SOC L1, Orange L1 Network Security, Fawry IT Specialist, stc Tier 1 SOC, sirar SOC L1, ZainTech Tier 1, CIB career-opportunities pool, HD Bank risk officer, ez bank roles. Excluded senior/3+yr/manager/L2: CIB infosec 3-5yr & SOC intelligence 5-7yr, QNB Egypt advanced/secondary-triage and governance-supervise pages (no title/experience shown), QNB Group offensive 8-15yr, Banque Misr Head/Senior Officer, ADCB Cyber Defense (closed/UAEN), Tabby SOC L2/Senior, Orange SOC Manager/L2, Boubyan SOC L2, Egyptian Banks Co Manager/Sr/Team Lead, QNBeyond IT Support 3+yr, Emirates NBD IT Ops Manager 5yr, Mobily GRC 6yr, Ooredoo MSS 10yr. Money Fellows Security Intern excluded: GIU students only. No source fully blocked; several bank portals returned only senior or generic open-application listings."
+    "notes": "Rotation group: ATS portals (Greenhouse/Lever/Workable/Ashby/SmartRecruiters + Breezy/Recruitee/Personio). NEW discoveries first: 2 verified + 4 raw. Verified: SupportYourApp Cyber Threat Intelligence Analyst, Morocco (Remote), junior-cyber, posted 2026-11-17; CXG IT System Support Specialist, Tunisia office/onsite, it-support, posted 2026-10-22. Raw (location/Egypt eligibility unconfirmed on page): Ataccama Junior Security & Compliance Specialist (Lever, 2026-12-09), Kravet Cyber Security Help Desk Specialist (Recruitee, 2026-12-11), Sophos Threat Analyst Intern (Ashby, 2026-12-11), EGS System Administrator Intern (SmartRecruiters). Duplicates skipped as previously tracked: Al Ahly Momkn SOC Analyst, TIS SOC L1, MedNet Junior Cyber Security Officer, Premier Services SOC L1, OutServing Plus Junior Cyber, ConServ Misr Junior SOC L1, Marcyrl SOC, National Technology Group SOC, Henkel Cyber Defense, IBM SOC Tier 1, ZainTech SOC Tier 1, IT-Security C&T SOC L1 Amman/KSA, Sutherland Cairo IT intern, Partner One L1 Cairo, Ritec Junior DevOps. Excluded: senior/L2/L3/3+yrs and foreign onsite/hybrid (Defendify Portland Maine L1, Univers, Awin Berlin/Romania, etc.); Money Fellows Security Intern Cairo excluded as GIU-students-only. No source blocked."
   },
   "jobs": [
     {
@@ -4498,6 +4509,51 @@
       "timesSeen": 1
     },
     {
+      "id": "supportyourapp-cyber-threat-intelligence-analyst-morocco-workable",
+      "title": "Cyber Threat Intelligence Analyst (remote)",
+      "company": "SupportYourApp",
+      "location": "Morocco (Remote)",
+      "country": "Morocco",
+      "workplaceType": "remote",
+      "seniority": "fresh-junior",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Workable",
+      "applyUrl": "https://apply.workable.com/supportyourapp/jobs/view/7BB443E843.md",
+      "postedDate": "2026-11-17",
+      "discoveredAt": "2026-12-15T20:02:43.983Z",
+      "experience": "At least 1-2 years in information security or similar",
+      "requirements": [
+        "1-2 years information security or similar",
+        "Understanding of dark web forums/marketplaces for data breaches",
+        "Basic ETL tools and Linux",
+        "Fluent English B2+",
+        "Attention to detail, independent work"
+      ],
+      "description": "Monitor forums/dark-web marketplaces for breaches, leaks, malware and threats; store/tag leaked data; first assignee for support tickets; escalate complex issues to Tier 2. Contract, Sun-Thu 09:00-18:00 GMT+2, compensation in USD.",
+      "matchScore": 68,
+      "matchReasons": [
+        "Arab-country remote role (Morocco) within relocation/remote rules",
+        "MISP threat intelligence, MITRE ATT&CK and log/alert triage background fits CTI monitoring",
+        "CEH/CTIGA training and Linux skills align with requirements",
+        "1-2 year band overlaps candidate 0-2 years"
+      ],
+      "gaps": [
+        "Listing is Morocco-remote; confirm whether Egypt-based remote or relocation to Morocco is required and allow reasonable joining/travel period",
+        "Dark-web leak-discovery experience not in profile",
+        "Posted 2026-11-17, outside 3-day window but newly discovered and still listed",
+        "Contract engagement, not permanent"
+      ],
+      "coverLetter": "Dear SupportYourApp hiring team, I am applying for the Cyber Threat Intelligence Analyst role. I am Yousef Mohamed Abdelaziz Elewa, a fresh cybersecurity graduate from Arab Open University (June 2026) based in Cairo, Egypt, with training including CEH, CTIGA, CBTP, CNSP, HCIA-Security and CCNA, plus DEPI incident response and Microsoft Student SOC foundations. I completed all 15 SANS SEC450 Cyber Dojo chapter exercises, including end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project. My hands-on stack includes Splunk, IBM QRadar, Wazuh, Microsoft Sentinel, Elastic SIEM, KQL query building, TheHive ticketing, MISP threat intelligence and MITRE ATT&CK mapping, alongside Linux and Windows/Active Directory administration. That background maps directly to monitoring sources for breaches and emerging threats, triaging and documenting findings carefully, handling tickets as first assignee, and escalating complex issues with clear evidence. I am fluent in Arabic and comfortable working in English, detail-oriented, and used to structured shift-based SOC workflows from my labs. I am fully willing to relocate from Egypt to Morocco if residency there is required, and I can join after a reasonable notice and travel period to arrange the move; if Egypt-based remote work is acceptable, I can start sooner. I would welcome the chance to discuss how my SOC and threat-intelligence training can support your team. Kind regards, Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "supportyourapp|cyber threat intelligence analyst|morocco",
+      "firstSeenAt": "2026-12-15T20:02:43.983Z",
+      "lastSeenAt": "2026-12-15T20:02:43.983Z",
+      "timesSeen": 1
+    },
+    {
       "id": "deloitte-associate-tech-assurance-gulftalent",
       "title": "Associate - Tech Assurance",
       "company": "Deloitte & Touche (M.E.)",
@@ -5210,6 +5266,48 @@
       "fingerprint": "capgemini egypt|associate service desk analyst|egypt",
       "firstSeenAt": "2026-12-15T00:00:26.291Z",
       "lastSeenAt": "2026-12-15T00:00:26.291Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "cxg-it-system-support-specialist-tunisia-workable",
+      "title": "IT System Support Specialist",
+      "company": "CXG",
+      "location": "Tunisia office",
+      "country": "Tunisia",
+      "workplaceType": "onsite",
+      "seniority": "unspecified",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Workable",
+      "applyUrl": "https://apply.workable.com/j/8E3693877C",
+      "postedDate": "2026-10-22",
+      "discoveredAt": "2026-12-15T20:02:43.983Z",
+      "experience": "Not stated; bachelor's or above in IT/CS",
+      "requirements": [
+        "Bachelor's or above in IT, Computer Science or related",
+        "Strong English communication",
+        "JavaScript, HTML, CSS and REST APIs familiarity/expertise",
+        "Customer service and computer literacy"
+      ],
+      "description": "First-line help-desk support for company systems/applications from CXG Tunisia office; L1/L2 support, setup of production environment, data/end-to-end testing, ticket prioritisation by business impact.",
+      "matchScore": 52,
+      "matchReasons": [
+        "Arab-country role (Tunisia), candidate willing to relocate from Egypt",
+        "IT support/help-desk track with Windows, Linux, networking and ticketing background",
+        "No minimum years stated, suitable for fresh graduate"
+      ],
+      "gaps": [
+        "JavaScript/HTML/CSS/REST API expertise is a gap versus SOC-focused profile",
+        "Posted 2026-10-22, stale; confirm still open",
+        "Relocation to Tunisia needed; allow reasonable joining/travel period, no visa/relocation support stated"
+      ],
+      "coverLetter": "Dear CXG hiring team, I am applying for the IT System Support Specialist role based in your Tunisia office. I am Yousef Mohamed Abdelaziz Elewa, a fresh cybersecurity graduate from Arab Open University (June 2026) based in Cairo, Egypt. My training includes CEH, CCNA, HCIA-Security, DEPI incident response and Microsoft Student SOC foundations, and my hands-on work covers Linux, Windows and Active Directory, VMware, TCP/IP and DNS, firewalls, Wireshark, and ticketing workflows through TheHive and SOC lab projects including the SANS SEC450 Cyber Dojo exercises. That experience has built the first-line support skills this role needs: diagnosing system and application issues methodically, prioritising tickets by impact, documenting findings clearly, and communicating patiently with users and technical teams in English and Arabic. I am a fast, independent learner and would quickly build the product-specific and web-technology knowledge your digital platforms require. I am fully willing to relocate from Egypt to Tunisia for this role and can join after a reasonable notice and travel period to arrange the move. I would welcome the opportunity to discuss how my IT support, networking and security background can help your Tunisia team deliver reliable, high-quality support. Kind regards, Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "cxg|it system support specialist|tunisia",
+      "firstSeenAt": "2026-12-15T20:02:43.983Z",
+      "lastSeenAt": "2026-12-15T20:02:43.983Z",
       "timesSeen": 1
     },
     {
