@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-15T00:00:50.973Z",
-  "sweep_id": "sweep-2026-12-14T23-56-29-654Z",
-  "total_count": 91,
+  "updated_at": "2026-12-15T01:58:54.112Z",
+  "sweep_id": "sweep-2026-12-15T01-55-38-407Z",
+  "total_count": 93,
   "jobs": [
+    {
+      "id": "owens-minor-junior-soc-analyst-remote-himalayas-raw",
+      "title": "Junior SOC Analyst",
+      "company": "Owens & Minor",
+      "location": "Remote, India timezone shown",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/owensminor/jobs/junior-soc-analyst-1",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-11-24",
+      "discoveredAt": "2026-12-15T01:58:45.903Z",
+      "snippet": "Entry level 0-1 year fresh graduates welcome, remote SOC triage 24x7. Himalayas shows India timezone; Egypt based eligibility unconfirmed, verify before applying."
+    },
+    {
+      "id": "remotenex-jr-security-operations-analyst-remote-raw",
+      "title": "Jr. Security Operations Analyst",
+      "company": "",
+      "location": "Remote, location not stated",
+      "source": "RemoteNex",
+      "url": "https://remotenex.us/remote-jobs/jr-security-operations-analyst-entry-level-full-time-remote",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-11",
+      "discoveredAt": "2026-12-15T01:58:45.903Z",
+      "snippet": "True entry level remote SecOps, Defender alerts phishing SOC escalations. US style benefits 401K PPO suggest US eligibility; Egypt based eligibility unconfirmed."
+    },
     {
       "id": "deloitte-cyber-security-event-monitoring-analyst-apply-raw",
       "title": "Cyber Security Event Monitoring Analyst",

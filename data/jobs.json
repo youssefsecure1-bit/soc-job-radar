@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-15T00:00:50.973Z",
+  "lastUpdated": "2026-12-15T01:58:54.112Z",
   "runSummary": {
-    "totalJobs": 98,
-    "newAddedToday": 6,
+    "totalJobs": 106,
+    "newAddedToday": 14,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -337,9 +337,30 @@
       "IBM Consulting",
       "Orange Business / Vodafone",
       "Graduate/intern programmes Egypt-Arab",
-      "Cybersecurity intern/trainee Arab"
+      "Cybersecurity intern/trainee Arab",
+      "Bayt Egypt SOC fast core",
+      "LinkedIn Egypt SOC fast core",
+      "GulfTalent fast core",
+      "Naukrigulf fast core",
+      "Fresh recap Arab SOC",
+      "Fresh recap SOC intern Egypt",
+      "Fresh recap dated Egypt",
+      "Fresh recap Wuzzuf",
+      "Fresh recap remote EMEA",
+      "Fresh recap IT help desk Cairo",
+      "Fresh recap TanQeeb",
+      "Fresh recap blue team Arab",
+      "Fresh recap intern Cairo",
+      "Fresh recap Marcyrl check",
+      "Fresh recap GRC Egypt",
+      "Fresh recap NOC Cairo",
+      "Fresh recap remote SecOps",
+      "Fresh recap Levant Maghreb",
+      "Fresh recap Saudi trainee",
+      "Fresh recap Bayt help desk",
+      "Fresh recap network security Arab"
     ],
-    "notes": "Rotation: Consulting, IT services & graduate programs, after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 6 verified + 2 raw. Top new: PwC ETIC Risk & Assurance Associate (Cairo, Egypt, work mode unspecified, 2026-12-06); KPMG Kuwait Internship - IT Internal Audit (Kuwait City, Kuwait, unspecified); IBM Security Consultant GRC (Al Baha, Saudi Arabia, unspecified, 2026-10-26); Alignerr Incident Response Analyst (Remote/Cairo, Egypt); Info Resume Edge Application Security Advisory Analyst (Jeddah, Saudi Arabia, 2026-12-08); Capgemini Associate Service Desk Analyst French Speaking (Cairo, hybrid, French fluency gap). Raw: Deloitte Cyber Security Event Monitoring Analyst (location/Egypt eligibility unverified, 2026-12-14), EY Cairo Consulting Graduate FY27 via iAgora (no direct apply page verified). Duplicates previously tracked skipped (~25): Al Ahly Momkn/Fixed Solutions applied, TIS, MedNet, MigrationIT SOC, IBM SOC Tier1, Accenture Kuwait/Saudi SOC, PwC ETIC GRC/cloud/business-continuity/threat-detection, Deloitte IAM/data-protection/Oman intern/Cyber-AI, DXC fresh-grad, Capgemini service-desk/connectivity, Vodafone Discover, Orange L1, Henkel, Misr Jr InfoSec. Excluded: senior/lead/manager/L2/L3/3+yr, Saudi/UAE-nationals-only, GIU-only MoneyFellows intern, student-only COOP/Brightstar, foreign onsite/hybrid (EY Cyprus, NTT Hyderabad). No source blocked."
+    "notes": "Rotation: Freshest-postings recap across all groups, after fast Egypt/Arab SOC L1 check. NEW discoveries first: 8 verified + 2 raw. Top new: Marcyrl Pharmaceutical SOC Analyst (El-Obour City, Egypt, work mode unspecified, 2026-11-22); ConServ Misr Junior SOC Analyst L1 (Egypt, unspecified, 2026-10-16); Thndr Cyber Security Intern Graduate Program (Cairo, Egypt, hybrid); Yokogawa Associate Engineer Cybersecurity Trainee (Saudi Arabia, unspecified, 2026-12-01); Deloitte Digital Forensics Business Analyst Fresh Grads (Dubai, UAE, unspecified); Cartona IT Help Desk (Giza, Egypt, onsite, 2026-12-07); Flagship Fintech Cyber GRC Associate (Heliopolis Cairo, Egypt, onsite); Qsource Backup NOC Engineer Fresh Graduates (New Cairo, Egypt, onsite). Raw: Owens & Minor Junior SOC Analyst remote India timezone Egypt eligibility unconfirmed; RemoteNex Jr Security Operations Analyst remote US-style benefits Egypt eligibility unconfirmed. Duplicates previously tracked skipped (~30): Al Ahly Momkn/Fixed Solutions applied, TIS, MedNet, MigrationIT, IBM, ZainTech, IT-Security C&T, SITA Amman, Braintrust, Chalhoub, Henkel, PwC ETIC, Deloitte cyber intern, RATP, Cyber Force, Misr Technology, Geidea NOC, Premier NOC. Blocked/excluded: Saudi-national Tamheer roles, GIU-only Money Fellows intern, L2/L3 and 3+ year roles, US-citizen remote SOC. Fresh 24-72h SOC L1 in Egypt/Arab was mostly repeats; several verified are newly found older still-listed postings, dates shown honestly."
   },
   "jobs": [
     {
@@ -644,6 +665,53 @@
       "timesSeen": 1
     },
     {
+      "id": "marcyrl-soc-analyst-el-obour-linkedin",
+      "title": "SOC Analyst",
+      "company": "Marcyrl Pharmaceutical Industries",
+      "location": "El-Obour City",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/posts/marcyrl-pharmaceutical-industries_marcyrl-pharmaceutical-industries-is-hiring-activity-7530163005515374592-zkhW",
+      "postedDate": "2026-11-22",
+      "discoveredAt": "2026-12-15T01:58:45.903Z",
+      "experience": "Hands-on SIEM experience; years not stated",
+      "requirements": [
+        "Bachelor degree in Engineering, Computer Science or related field",
+        "Networking fundamentals and network defense",
+        "Hands-on SIEM solutions",
+        "Incident response plans",
+        "EDR/XDR knowledge",
+        "Windows Server and Active Directory",
+        "FortiGate firewalls, Fortinet certification preferred",
+        "SOAR and DLP knowledge"
+      ],
+      "description": "Two SOC Analysts to monitor SIEM solutions and security alerts, isolate suspected compromised devices, monitor antivirus panel, run vulnerability scans, track patching, enhance firewall policies and support incident response in El-Obour City. Apply by email to HR@Marcyrlgp.com with subject SOC Analyst.",
+      "matchScore": 88,
+      "matchReasons": [
+        "Primary soc-l1 track in Egypt",
+        "SIEM monitoring, alert analysis and incident response match Splunk QRadar Wazuh Sentinel labs",
+        "FortiGate, AD, Windows and networking match core stack",
+        "CEH and DEPI incident response training relevant"
+      ],
+      "gaps": [
+        "Work mode and shift pattern not stated",
+        "Posting date 2026-11-22, older than 3-day window but newly found and still listed",
+        "Fortinet certification preferred, not held"
+      ],
+      "coverLetter": "Dear Marcyrl Pharmaceutical Industries team, I am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate from Arab Open University based in Cairo, applying for the SOC Analyst role in El-Obour City. My training has focused on exactly the work described: monitoring SIEM alerts, triaging suspicious activity, documenting incidents and escalating with clear evidence. I have hands-on lab experience with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, plus TheHive ticketing, MISP threat intelligence and MITRE ATT&CK mapping. I completed DEPI incident response training, Microsoft Student SOC foundations and all fifteen SANS SEC450 Cyber Dojo chapter exercises, including end-to-end attack scenarios and a five-alert day in the life of a SOC analyst project. I also hold CEH, CCNA and HCIA-Security training, and I have worked with FortiGate and pfSense firewalls, Wireshark, Linux, Windows Server and Active Directory concepts. That background fits your needs around vulnerability scanning, patch tracking, antivirus monitoring and firewall policy support. I am careful with documentation, calm during incidents and eager to learn your environment and playbooks quickly. I would welcome the chance to discuss how I can contribute to protecting Marcyrl systems from day one. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "marcyrl pharmaceutical industries|soc analyst|egypt",
+      "firstSeenAt": "2026-12-15T01:58:45.903Z",
+      "lastSeenAt": "2026-12-15T01:58:45.903Z",
+      "timesSeen": 1
+    },
+    {
       "id": "cigna-healthcare-cybersecurity-analyst-tanqeeb",
       "title": "Cybersecurity Analyst",
       "company": "Cigna Healthcare",
@@ -685,6 +753,46 @@
       "fingerprint": "cigna healthcare|cybersecurity analyst|saudi arabia",
       "firstSeenAt": "2026-12-12T16:12:20.558Z",
       "lastSeenAt": null,
+      "timesSeen": 1
+    },
+    {
+      "id": "conserv-misr-junior-soc-analyst-l1-linkedin",
+      "title": "Junior SOC Analyst L1",
+      "company": "ConServ Misr",
+      "location": "Egypt",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/posts/nour-ashraf-42621b1b5_conserv-misr-is-looking-for-soc-engineers-share-7516917037609168898-rIel",
+      "postedDate": "2026-10-16",
+      "discoveredAt": "2026-12-15T01:58:45.903Z",
+      "experience": "Not stated",
+      "requirements": [
+        "Monitor SIEM alerts and security events",
+        "Initial triage and basic incident analysis",
+        "Document incidents and escalate per procedures"
+      ],
+      "description": "Junior SOC Analyst L1 to monitor SIEM alerts and security events, perform initial triage and basic incident analysis, document incidents and escalate threats according to procedures. Apply by email to nour.ashraf@conservmisr.com.",
+      "matchScore": 86,
+      "matchReasons": [
+        "Exact junior SOC L1 title, primary track",
+        "SIEM triage and escalation match candidate labs",
+        "Egypt based role"
+      ],
+      "gaps": [
+        "Location city, work mode, shifts and experience not stated",
+        "Posting date 2026-10-16, older but newly found"
+      ],
+      "coverLetter": "Dear ConServ Misr team, I am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate from Arab Open University in Cairo, applying for the Junior SOC Analyst L1 position. The responsibilities match my preparation closely: monitoring SIEM alerts, performing initial triage, analysing basic incidents, documenting findings and escalating threats according to procedure. Through SOC labs and training I have used Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM for log analysis and alert investigation, with TheHive for ticketing, MISP for threat intelligence and MITRE ATT&CK for classifying attacker behaviour. I completed DEPI incident response training, Microsoft Student SOC foundations and the full SANS SEC450 Cyber Dojo programme, including two end-to-end attack scenarios. My certifications and training include CEH, CBTP, CTIGA, CNSP, CCNA and HCIA-Security, supported by Linux, Windows, Active Directory, TCP/IP, DNS and firewall fundamentals. I understand the importance of accurate notes, timely escalation and not closing alerts without evidence. I am based in Egypt, comfortable with structured SOC procedures and ready to learn your tools, clients and escalation paths. I would be grateful for an interview to show how my blue team training can support ConServ Misr security operations. Thank you for considering my application.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "conserv misr|junior soc analyst l1|egypt",
+      "firstSeenAt": "2026-12-15T01:58:45.903Z",
+      "lastSeenAt": "2026-12-15T01:58:45.903Z",
       "timesSeen": 1
     },
     {
@@ -1629,6 +1737,49 @@
       "timesSeen": 1
     },
     {
+      "id": "qsource-backup-noc-engineer-fresh-new-cairo-techjunction",
+      "title": "Backup NOC Engineer (Fresh Graduates)",
+      "company": "Qsource",
+      "location": "New Cairo",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "fresh-grad",
+      "roleTrack": "networking-noc",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Tech Junction",
+      "applyUrl": "https://techjunction.co/job/17875-backup-noc-engineer-fresh-graduates-qsource-new-cairo/",
+      "postedDate": "2026-10-09",
+      "discoveredAt": "2026-12-15T01:58:45.903Z",
+      "experience": "Fresh graduates",
+      "requirements": [
+        "Bachelor degree Computer Science Information Systems or related",
+        "Very good English",
+        "NOC networking IT infrastructure basics",
+        "Fresh graduates encouraged",
+        "Eligible to work in Egypt onsite New Cairo"
+      ],
+      "description": "Training for employment Backup NOC Engineer for international banking client in New Cairo onsite: network monitoring, alert triage, incident escalation, health checks, ticket logging, SLA and SOP adherence.",
+      "matchScore": 80,
+      "matchReasons": [
+        "Fresh graduate Egypt onsite networking-noc track",
+        "CCNA TCP/IP DNS routing switching match",
+        "Alert triage and incident logging overlap SOC skills"
+      ],
+      "gaps": [
+        "Immediate joining required in listing",
+        "Posting date 2026-10-09 older but open until filled",
+        "Banking NOC tools to learn"
+      ],
+      "coverLetter": "Dear Qsource team, I am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate from Arab Open University based in Cairo, applying for the Backup NOC Engineer fresh graduate role in New Cairo. The training for employment model appeals to me because I want to build strong operational discipline in network monitoring, alert triage, incident escalation and SLA based support for banking infrastructure. My CCNA training covers TCP/IP, DNS, routing and switching, and I have lab experience with Linux, Windows, firewalls, Wireshark and security monitoring tools including Splunk, Wazuh and Microsoft Sentinel. Through SOC training, DEPI incident response work and SANS SEC450 Cyber Dojo exercises, I learned to log incidents accurately, distinguish symptoms from root cause, escalate with evidence and write clear shift handovers. I hold CEH and HCIA-Security training, communicate well in English and Arabic, and I am comfortable following banking standard operating procedures. I am eligible to work in Egypt, available for onsite work in New Cairo and eager to learn enterprise NOC dashboards and monitoring tools under experienced engineers. I would welcome an interview to discuss how my networking and security foundation can support your client operations. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "qsource|backup noc engineer|egypt",
+      "firstSeenAt": "2026-12-15T01:58:45.903Z",
+      "lastSeenAt": "2026-12-15T01:58:45.903Z",
+      "timesSeen": 1
+    },
+    {
       "id": "al-futtaim-information-security-analyst-gulftalent",
       "title": "Information Security Analyst",
       "company": "Al Futtaim Group",
@@ -2058,6 +2209,47 @@
       "timesSeen": 1
     },
     {
+      "id": "thndr-cyber-security-intern-cairo-hub71",
+      "title": "Cyber Security Intern - Graduate Program",
+      "company": "Thndr",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "hybrid",
+      "seniority": "internship",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Hub71",
+      "applyUrl": "https://jobs.hub71.com/companies/thndr/jobs/75447112-cyber-security-intern",
+      "postedDate": "2026-04-19",
+      "discoveredAt": "2026-12-15T01:58:45.903Z",
+      "experience": "Senior student or recent graduate",
+      "requirements": [
+        "Senior student or recent graduate in CS cybersecurity or related field",
+        "Security concepts encryption authentication access control",
+        "Operating systems networking and cloud AWS familiarity",
+        "Python or Bash and Git familiarity"
+      ],
+      "description": "Cybersecurity Intern in Cairo hybrid Tech team: threat modeling, penetration testing support, security operations monitoring and triage with AWS Security Hub and GuardDuty, vulnerability management, awareness training and automation with Python Bash GitHub Actions.",
+      "matchScore": 78,
+      "matchReasons": [
+        "Recent cybersecurity graduate in Cairo, hybrid Egypt role",
+        "Security operations triage and vulnerability work match profile",
+        "CEH and blue team labs relevant"
+      ],
+      "gaps": [
+        "Posting date 2026-04-19, old listing still live, confirm still open",
+        "AWS and scripting depth are growth areas"
+      ],
+      "coverLetter": "Dear Thndr team, I am Yousef Mohamed Abdelaziz Elewa, a recent Cybersecurity graduate from Arab Open University based in Cairo, applying for the Cyber Security Intern Graduate Program. Thndr appeals to me because security must protect a fast growing investing platform without slowing product delivery, and I want to learn that balance in a real engineering environment. My background is blue team focused: SIEM monitoring and triage with Splunk, QRadar, Wazuh, Microsoft Sentinel and Elastic, incident documentation with TheHive, threat intelligence with MISP and MITRE ATT&CK mapping. I completed DEPI incident response training, Microsoft Student SOC foundations and all SANS SEC450 Cyber Dojo exercises, alongside CEH, CCNA and HCIA-Security training. I understand networking, Linux and Windows fundamentals, firewalls and vulnerability scanning, and I am building cloud and scripting skills that would help with AWS security tooling, Python and Bash automation. I would bring careful documentation, curiosity about threat modeling and a strong interest in vulnerability management and secure by design reviews. Working hybrid from Cairo suits me well. I would welcome the opportunity to contribute, learn from your security engineers and grow into a dependable member of the team. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "thndr|cyber security intern graduate program|egypt",
+      "firstSeenAt": "2026-12-15T01:58:45.903Z",
+      "lastSeenAt": "2026-12-15T01:58:45.903Z",
+      "timesSeen": 1
+    },
+    {
       "id": "encryptedge-labs-junior-soc-analyst-internship-builtin",
       "title": "Junior SOC Analyst Internship",
       "company": "EncryptEdge Labs",
@@ -2312,6 +2504,92 @@
       "fingerprint": "socium teams done differently|cybersecurity grc specialist|saudi arabia",
       "firstSeenAt": "2026-12-14T02:00:23.476Z",
       "lastSeenAt": "2026-12-14T02:00:23.476Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "cartona-it-help-desk-giza-bosla",
+      "title": "IT Help Desk",
+      "company": "Cartona",
+      "location": "Giza",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Bosla Jobs",
+      "applyUrl": "https://bosla-jobs.com/job/it-help-desk-55cf1d81-429b-455c-a023-bbe4720c8504",
+      "postedDate": "2026-12-07",
+      "discoveredAt": "2026-12-15T01:58:45.903Z",
+      "experience": "1-3 years IT support or help desk",
+      "requirements": [
+        "Bachelor degree CS Information Systems Engineering or related",
+        "1-3 years IT support or help desk",
+        "Windows macOS troubleshooting",
+        "Google Workspace and Slack admin",
+        "FortiGate firewall policies VPN web filtering",
+        "Networking Wi-Fi LAN VLAN DNS DHCP VPN",
+        "Ticketing tool experience"
+      ],
+      "description": "IT Help Desk onsite Giza: day to day IT operations, user support, hardware software network printer camera troubleshooting, Google Workspace and Slack administration, FortiGate 120G firewall VPN web filtering, CCTV, assets and onboarding.",
+      "matchScore": 76,
+      "matchReasons": [
+        "Egypt onsite it-support track",
+        "FortiGate networking Windows AD match stack",
+        "CCNA and security background for infrastructure security"
+      ],
+      "gaps": [
+        "Google Workspace Slack CCTV admin depth to build",
+        "Experience range starts at 1 year"
+      ],
+      "coverLetter": "Dear Cartona team, I am Yousef Mohamed Abdelaziz Elewa, a Cybersecurity graduate from Arab Open University based in Cairo, applying for the IT Help Desk role in Giza. I bring a support mindset backed by networking and security training, which fits a role spanning user tickets, onboarding, assets, Google Workspace, Slack, FortiGate firewall administration and office infrastructure. I have hands-on lab experience with Windows, Linux, Active Directory concepts, TCP/IP, DNS, DHCP, VPN, routing and switching, and FortiGate and pfSense firewalls. My CCNA and HCIA-Security training, plus CEH and SOC labs with Splunk, Wazuh and Microsoft Sentinel, help me troubleshoot methodically while keeping access control and security settings in mind. I am comfortable logging tickets, prioritising by impact, documenting fixes, escalating with evidence and following up until closure. I also understand asset registers, account lifecycle tasks, device setup, antivirus and least privilege access. Fluent Arabic and good English will help me support office, field and warehouse users clearly. I would welcome the chance to help Cartona employees stay productive while keeping systems reliable and secure. Thank you for considering my application and I look forward to speaking with you.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "cartona|it help desk|egypt",
+      "firstSeenAt": "2026-12-15T01:58:45.903Z",
+      "lastSeenAt": "2026-12-15T01:58:45.903Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "flagship-fintech-cyber-grc-associate-cairo-tanqeeb",
+      "title": "Cyber GRC Associate",
+      "company": "Flagship Fintech",
+      "location": "Heliopolis, Cairo",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "TanQeeb",
+      "applyUrl": "https://yemen.tanqeeb.com/jobs-in-middle-east/all/jobs/021448499.html",
+      "postedDate": "2026-11-23",
+      "discoveredAt": "2026-12-15T01:58:45.903Z",
+      "experience": "Not stated",
+      "requirements": [
+        "Bachelor degree CS Information Security Information Systems Engineering or related",
+        "Cybersecurity principles governance frameworks ISO 27001 NIST IT risk",
+        "Analytical research and documentation skills",
+        "Fintech payments or banking familiarity a plus",
+        "ISO 27001 CRISC CISA a plus"
+      ],
+      "description": "Full-time onsite Cyber GRC Associate in Heliopolis Cairo supporting GRC frameworks for digital payment platforms, risk assessments, control testing, compliance reviews, ISO 27001 PCI DSS SOC 2 audit evidence, vulnerability tracking and risk registers.",
+      "matchScore": 75,
+      "matchReasons": [
+        "Egypt onsite grc-infosec track",
+        "ISO 27001 GRC fundamentals in profile",
+        "Security operations knowledge helps control testing"
+      ],
+      "gaps": [
+        "PCI DSS and fintech regulation depth to build",
+        "Posting date 2026-11-23 older than window"
+      ],
+      "coverLetter": "Dear Flagship Fintech team, I am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate from Arab Open University based in Cairo, applying for the Cyber GRC Associate role in Heliopolis. I am interested in how governance, risk and compliance protect digital payment platforms where trust, availability and regulatory evidence are essential. My training includes ISO 27001 and GRC fundamentals alongside security operations, so I understand both the control objective and the technical evidence behind it. I have lab experience with SIEM monitoring using Splunk, QRadar, Wazuh and Microsoft Sentinel, incident documentation, vulnerability concepts, firewalls, network segmentation, VPN and access controls. I completed DEPI incident response training and SANS SEC450 Cyber Dojo exercises, and hold CEH, CCNA and HCIA-Security training. That background would help me support risk assessments, control testing, audit evidence collection, remediation tracking and clear management reporting. I write carefully, organise trackers well and enjoy researching standards such as ISO 27001, NIST and PCI DSS requirements. Working onsite in Cairo suits me, and I would welcome the chance to learn fintech compliance while contributing disciplined analysis from day one. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "flagship fintech|cyber grc associate|egypt",
+      "firstSeenAt": "2026-12-15T01:58:45.903Z",
+      "lastSeenAt": "2026-12-15T01:58:45.903Z",
       "timesSeen": 1
     },
     {
@@ -2663,6 +2941,49 @@
       "fingerprint": "hd bank housing and development bank|information security compliance officer|egypt",
       "firstSeenAt": "2026-12-14T14:58:53.470Z",
       "lastSeenAt": "2026-12-14T14:58:53.470Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "deloitte-digital-forensics-business-analyst-dubai-gulftalent",
+      "title": "Digital Forensics - Business Analyst (Fresh Grads)",
+      "company": "Deloitte & Touche (M.E.)",
+      "location": "Dubai",
+      "country": "United Arab Emirates",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-grad",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/uae/jobs/business-analyst-407287",
+      "postedDate": null,
+      "discoveredAt": "2026-12-15T01:58:45.903Z",
+      "experience": "Preferably 1-2 years digital forensics or cybersecurity",
+      "requirements": [
+        "Bachelor degree preferably technical",
+        "Preferably 1-2 years digital forensics forensic technology or cybersecurity",
+        "Network mobile computer or cloud forensics knowledge",
+        "Programming databases data analysis IT infrastructure",
+        "Excellent English, Arabic a plus"
+      ],
+      "description": "Financial Advisory Digital Forensics fresh grads Business Analyst in Dubai: data extraction analysis, digital and cyber investigations, technology assessment and client deliverables.",
+      "matchScore": 74,
+      "matchReasons": [
+        "Arab country fresh grad role, willing to relocate from Egypt",
+        "Cyber investigations and log analysis overlap",
+        "Arabic and English, CEH background"
+      ],
+      "gaps": [
+        "Forensics certifications preferred not held",
+        "Posted date not shown on page",
+        "No visa or relocation support stated"
+      ],
+      "coverLetter": "Dear Deloitte Middle East team, I am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate from Arab Open University based in Cairo, Egypt, applying for the Digital Forensics Business Analyst fresh graduate role in Dubai. I am fully willing to relocate from Egypt to the United Arab Emirates and can join after a reasonable notice and travel period. My preparation is in security operations and investigation: SIEM log analysis with Splunk, QRadar, Wazuh, Microsoft Sentinel and Elastic, alert triage, incident documentation in TheHive, threat intelligence with MISP and MITRE ATT&CK analysis. I completed DEPI incident response training, Microsoft Student SOC foundations and the full SANS SEC450 Cyber Dojo programme, including attack scenarios that required reconstructing events from evidence. I hold CEH, CCNA and HCIA-Security training, with Linux, Windows, networking, firewalls and Wireshark fundamentals. I understand that forensic work demands methodical handling, clear reporting and confidentiality, and I bring strong analytical writing in English and Arabic. I am eager to build deeper digital forensics skills with Deloitte while contributing disciplined investigation support from the start. I would welcome the chance to discuss my fit and relocation plans. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "deloitte touche m e|digital forensics business analyst|united arab emirates",
+      "firstSeenAt": "2026-12-15T01:58:45.903Z",
+      "lastSeenAt": "2026-12-15T01:58:45.903Z",
       "timesSeen": 1
     },
     {
@@ -3313,6 +3634,48 @@
       "fingerprint": "kpmg kuwait|internship it internal audit|kuwait",
       "firstSeenAt": "2026-12-15T00:00:26.291Z",
       "lastSeenAt": "2026-12-15T00:00:26.291Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "yokogawa-associate-engineer-cybersecurity-trainee-saudi-upliftgcc",
+      "title": "Associate Engineer - Cybersecurity Trainee",
+      "company": "Yokogawa",
+      "location": "Saudi Arabia",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "internship",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "UpliftGCC",
+      "applyUrl": "https://www.upliftgcc.com/jobs/associate-engineer-cybersecurity-trainee-saudi-arabia-907d5c",
+      "postedDate": "2026-12-01",
+      "discoveredAt": "2026-12-15T01:58:45.903Z",
+      "experience": "Trainee level, basic systems experience",
+      "requirements": [
+        "Post-secondary education",
+        "Basic office and operational systems experience",
+        "Computer skills and documentation",
+        "Willingness to build cybersecurity capability"
+      ],
+      "description": "Trainee level cybersecurity engineering position in Saudi Arabia supporting development and implementation of cybersecurity solutions, quality assurance, operational compliance and capability building in industrial automation.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Arab country trainee role, candidate willing to relocate from Egypt",
+        "Cybersecurity graduate with networking and security controls",
+        "Fresh graduate fit"
+      ],
+      "gaps": [
+        "Exact city and work mode not stated",
+        "Industrial automation focus is new",
+        "No visa or relocation support stated"
+      ],
+      "coverLetter": "Dear Yokogawa team, I am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate from Arab Open University based in Cairo, Egypt, applying for the Associate Engineer Cybersecurity Trainee role in Saudi Arabia. I am fully willing to relocate from Egypt to Saudi Arabia and can join after a reasonable notice and travel period to arrange relocation. My training covers security operations, networking and controls that transfer well to industrial environments where reliability and compliance matter. I have hands-on lab experience with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, log analysis, alert triage, TheHive ticketing, MISP and MITRE ATT&CK. I completed DEPI incident response training, SANS SEC450 Cyber Dojo exercises and hold CEH, CCNA and HCIA-Security training, with Linux, Windows, Active Directory, TCP/IP, DNS, firewalls and Wireshark fundamentals. I value accurate documentation, quality assurance and following operational procedures, all central to this trainee role. I am eager to learn Yokogawa systems, industrial cybersecurity practices and project delivery methods while contributing careful analysis and dependable follow through. I would welcome an interview to discuss relocation timing and how my blue team foundation can support your Saudi team. Thank you for your consideration.",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "yokogawa|associate engineer cybersecurity trainee|saudi arabia",
+      "firstSeenAt": "2026-12-15T01:58:45.903Z",
+      "lastSeenAt": "2026-12-15T01:58:45.903Z",
       "timesSeen": 1
     },
     {

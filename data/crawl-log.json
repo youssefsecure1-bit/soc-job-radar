@@ -1,7 +1,242 @@
 {
-  "lastUpdated": "2026-12-15T00:00:50.973Z",
+  "lastUpdated": "2026-12-15T01:58:54.112Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-15T01-55-38-407Z",
+      "startedAt": "2026-12-15T01:55:38.434Z",
+      "finishedAt": "2026-12-15T01:58:45.903Z",
+      "windowDays": 3,
+      "newVerified": 8,
+      "newRaw": 2,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "fresh-sweep-recap",
+      "notes": "Rotation: Freshest-postings recap across all groups, after fast Egypt/Arab SOC L1 check. NEW discoveries first: 8 verified + 2 raw. Top new: Marcyrl Pharmaceutical SOC Analyst (El-Obour City, Egypt, work mode unspecified, 2026-11-22); ConServ Misr Junior SOC Analyst L1 (Egypt, unspecified, 2026-10-16); Thndr Cyber Security Intern Graduate Program (Cairo, Egypt, hybrid); Yokogawa Associate Engineer Cybersecurity Trainee (Saudi Arabia, unspecified, 2026-12-01); Deloitte Digital Forensics Business Analyst Fresh Grads (Dubai, UAE, unspecified); Cartona IT Help Desk (Giza, Egypt, onsite, 2026-12-07); Flagship Fintech Cyber GRC Associate (Heliopolis Cairo, Egypt, onsite); Qsource Backup NOC Engineer Fresh Graduates (New Cairo, Egypt, onsite). Raw: Owens & Minor Junior SOC Analyst remote India timezone Egypt eligibility unconfirmed; RemoteNex Jr Security Operations Analyst remote US-style benefits Egypt eligibility unconfirmed. Duplicates previously tracked skipped (~30): Al Ahly Momkn/Fixed Solutions applied, TIS, MedNet, MigrationIT, IBM, ZainTech, IT-Security C&T, SITA Amman, Braintrust, Chalhoub, Henkel, PwC ETIC, Deloitte cyber intern, RATP, Cyber Force, Misr Technology, Geidea NOC, Premier NOC. Blocked/excluded: Saudi-national Tamheer roles, GIU-only Money Fellows intern, L2/L3 and 3+ year roles, US-citizen remote SOC. Fresh 24-72h SOC L1 in Egypt/Arab was mostly repeats; several verified are newly found older still-listed postings, dates shown honestly.",
+      "githubStatus": "Pending GitHub sync after save; will export, merge with repo, commit data/*.json to main via GitHub connector and record result.",
+      "sources": [
+        {
+          "source": "Bayt Egypt SOC fast core",
+          "method": "search",
+          "urlOrQuery": "SOC Analyst L1 Tier 1 Egypt Cairo job December 2026 Wuzzuf Bayt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Al Ahly Momkn applied and TIS repeats only"
+        },
+        {
+          "source": "LinkedIn Egypt SOC fast core",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs SOC analyst Egypt junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 2,
+          "notes": "Marcyrl and ConServ Misr new; others repeats or excluded"
+        },
+        {
+          "source": "GulfTalent fast core",
+          "method": "search",
+          "urlOrQuery": "site:gulftalent.com SOC analyst tier 1 junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "IBM Al Futtaim Mozn repeats; Deloitte forensics fresh grad new"
+        },
+        {
+          "source": "Naukrigulf fast core",
+          "method": "search",
+          "urlOrQuery": "site:naukrigulf.com SOC analyst junior Dubai Riyadh",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Mostly L2 L3 senior or 3+ years, IT-Security repeat"
+        },
+        {
+          "source": "Fresh recap Arab SOC",
+          "method": "search",
+          "urlOrQuery": "junior SOC analyst Saudi Arabia UAE Qatar job 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Corvit 3-4y, ZainTech repeat, Saudi national roles excluded"
+        },
+        {
+          "source": "Fresh recap SOC intern Egypt",
+          "method": "search",
+          "urlOrQuery": "SOC intern OR SOC trainee Egypt cybersecurity job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 1,
+          "notes": "Thndr intern new; Money Fellows GIU only excluded"
+        },
+        {
+          "source": "Fresh recap dated Egypt",
+          "method": "search",
+          "urlOrQuery": "SOC Analyst Egypt hiring December 14 2026 OR December 15 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 14,
+          "eligibleFound": 0,
+          "notes": "Fixed T2 and Boubyan L2 excluded, Bayt repeats"
+        },
+        {
+          "source": "Fresh recap Wuzzuf",
+          "method": "search",
+          "urlOrQuery": "wuzzuf SOC analyst cyber security Cairo job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Senior and 3+ year roles, Fixed repeat"
+        },
+        {
+          "source": "Fresh recap remote EMEA",
+          "method": "search",
+          "urlOrQuery": "junior cybersecurity analyst remote EMEA Egypt eligible job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Braintrust repeat, EU permit role excluded"
+        },
+        {
+          "source": "Fresh recap IT help desk Cairo",
+          "method": "search",
+          "urlOrQuery": "IT help desk Cairo Egypt job December 2026 junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "Cartona new; WebBeds TaskUs CXperts repeats"
+        },
+        {
+          "source": "Fresh recap TanQeeb",
+          "method": "search",
+          "urlOrQuery": "tanqeeb SOC analyst Egypt Saudi junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Fixed ABA Braintrust repeats"
+        },
+        {
+          "source": "Fresh recap blue team Arab",
+          "method": "search",
+          "urlOrQuery": "blue team analyst junior Egypt OR Saudi OR UAE job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Cyber Force repeat, senior blue team excluded"
+        },
+        {
+          "source": "Fresh recap intern Cairo",
+          "method": "search",
+          "urlOrQuery": "cybersecurity intern Cairo Egypt graduate program 2026 Thndr Money Fellows",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 13,
+          "eligibleFound": 1,
+          "notes": "Thndr verified, Money Fellows GIU only"
+        },
+        {
+          "source": "Fresh recap Marcyrl check",
+          "method": "search",
+          "urlOrQuery": "Marcyrl SOC Analyst El Obour Egypt SIEM",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 1,
+          "notes": "Opened LinkedIn post and verified"
+        },
+        {
+          "source": "Fresh recap GRC Egypt",
+          "method": "search",
+          "urlOrQuery": "junior GRC Egypt Cairo cybersecurity job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 1,
+          "notes": "Flagship Fintech new; RATP PwC repeats"
+        },
+        {
+          "source": "Fresh recap NOC Cairo",
+          "method": "search",
+          "urlOrQuery": "NOC engineer junior Cairo Egypt job December",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 1,
+          "notes": "Qsource fresh NOC new; Premier Geidea repeats"
+        },
+        {
+          "source": "Fresh recap remote SecOps",
+          "method": "search",
+          "urlOrQuery": "security operations analyst remote worldwide junior job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 2,
+          "notes": "Owens and RemoteNex raw, Egypt eligibility unconfirmed; US citizen roles excluded"
+        },
+        {
+          "source": "Fresh recap Levant Maghreb",
+          "method": "search",
+          "urlOrQuery": "SOC analyst Jordan Lebanon Morocco Tunisia junior job December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "SITA IT-Security Rabat repeats"
+        },
+        {
+          "source": "Fresh recap Saudi trainee",
+          "method": "search",
+          "urlOrQuery": "cybersecurity trainee Saudi Arabia Riyadh December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 1,
+          "notes": "Yokogawa trainee new; Tamheer Saudi national excluded, Marzam repeat"
+        },
+        {
+          "source": "Fresh recap Bayt help desk",
+          "method": "search",
+          "urlOrQuery": "site:bayt.com Egypt IT help desk Cairo",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "Chalhoub DHL Ghobash repeats"
+        },
+        {
+          "source": "Fresh recap network security Arab",
+          "method": "search",
+          "urlOrQuery": "junior network security Egypt OR Saudi OR UAE job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Najim repeat, Tamheer excluded"
+        },
+        {
+          "source": "GitHub repo dedupe",
+          "method": "browser",
+          "urlOrQuery": "https://raw.githubusercontent.com/youssefsecure1-bit/soc-job-radar/main/data/jobs.json",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 98,
+          "eligibleFound": 0,
+          "notes": "Checked repo jobs before saving; known ids urls fingerprints skipped"
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-14T23-56-29-654Z",
       "startedAt": "2026-12-14T23:56:29.668Z",
