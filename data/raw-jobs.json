@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-15T13:45:16.692Z",
-  "sweep_id": "sweep-2026-12-15T12-58-53-389Z",
-  "total_count": 104,
+  "updated_at": "2026-12-15T14:59:52.503Z",
+  "sweep_id": "sweep-2026-12-15T14-57-03-374Z",
+  "total_count": 105,
   "jobs": [
+    {
+      "id": "tabby-information-security-analyst-i-pentester-globalvc-raw",
+      "title": "Information Security Analyst I (PenTester)",
+      "company": "Tabby",
+      "location": "Not stated on opened page",
+      "source": "Global Ventures Job Board / Tabby",
+      "url": "https://jobs.global.vc/companies/tabby/jobs/76104983-information-security-analyst-l-pentester",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-15T14:59:46.651Z",
+      "snippet": "Structured entry point into offensive security, learning OWASP Top 10 and MITRE ATT&CK, supporting validation of security posture. Opened page showed no location, workplace type, experience band or posted date, so unverified; confirm Arab-country/remote-Egypt eligibility before applying."
+    },
     {
       "id": "help-ag-cybersecurity-intern-qureos-raw",
       "title": "Cybersecurity Intern",

@@ -1,7 +1,202 @@
 {
-  "lastUpdated": "2026-12-15T13:45:16.692Z",
+  "lastUpdated": "2026-12-15T14:59:52.503Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-15T14-57-03-374Z",
+      "startedAt": "2026-12-15T14:57:03.392Z",
+      "finishedAt": "2026-12-15T14:59:46.651Z",
+      "windowDays": 3,
+      "newVerified": 1,
+      "newRaw": 1,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "banks-fintech-telecom",
+      "notes": "Rotation: Bank, fintech & telecom career pages (banks-fintech-telecom) after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 1 raw. Verified: Paymob — Integration Support Engineer, Paymob Head Office, Egypt, hybrid, 0-1 years (posted 2026-09-03, still open on Recruitera). Raw unverified: Tabby — Information Security Analyst I (PenTester), location/experience not shown on opened board page. Duplicates skipped as previously tracked: Al Ahly Momkn SOC Tier 1, TIS SOC L1, MedNet Junior Cyber, Fixed Solutions Tier 1, Premier Services SOC L1, Orange L1 Network Security, Fawry IT Specialist, stc Tier 1 SOC, sirar SOC L1, ZainTech Tier 1, CIB career-opportunities pool, HD Bank risk officer, ez bank roles. Excluded senior/3+yr/manager/L2: CIB infosec 3-5yr & SOC intelligence 5-7yr, QNB Egypt advanced/secondary-triage and governance-supervise pages (no title/experience shown), QNB Group offensive 8-15yr, Banque Misr Head/Senior Officer, ADCB Cyber Defense (closed/UAEN), Tabby SOC L2/Senior, Orange SOC Manager/L2, Boubyan SOC L2, Egyptian Banks Co Manager/Sr/Team Lead, QNBeyond IT Support 3+yr, Emirates NBD IT Ops Manager 5yr, Mobily GRC 6yr, Ooredoo MSS 10yr. Money Fellows Security Intern excluded: GIU students only. No source fully blocked; several bank portals returned only senior or generic open-application listings.",
+      "githubStatus": "Pending GitHub commit after save via exportData and github push-files; will record exact result with recordGithubSync.",
+      "sources": [
+        {
+          "source": "Bayt Egypt SOC (fast core)",
+          "method": "search",
+          "urlOrQuery": "SOC analyst L1 junior Egypt December 2026 Wuzzuf Bayt LinkedIn",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Al Ahly Momkn, TIS, MedNet duplicates; Money Fellows GIU-only excluded."
+        },
+        {
+          "source": "Wuzzuf Egypt (fast core)",
+          "method": "search",
+          "urlOrQuery": "Wuzzuf cybersecurity SOC analyst IT help desk Cairo December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Fixed/Premier/MigrationIT duplicates; senior L2 excluded."
+        },
+        {
+          "source": "GulfTalent/Naukrigulf (fast core)",
+          "method": "search",
+          "urlOrQuery": "GulfTalent Naukrigulf SOC analyst level 1 Saudi UAE Qatar December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "ZainTech duplicate; Corvit L1 3-4yr, L2/L3, Emirati-only excluded."
+        },
+        {
+          "source": "CIB Egypt careers",
+          "method": "search",
+          "urlOrQuery": "CIB Egypt careers information security SOC analyst job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Infosec 3-5yr, SOC intelligence 5-7yr, vuln officer 3-6yr, network security senior track; career pool duplicate."
+        },
+        {
+          "source": "QNB Egypt careers",
+          "method": "browser",
+          "urlOrQuery": "https://qnb.sniperhire.net/vacancy/169085/egypt and /169087/egypt",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "Opened pages: advanced/secondary triage and governance supervising subordinates, no title/experience; QNBeyond IT support 3+yr excluded."
+        },
+        {
+          "source": "Banque Misr / National Bank of Egypt",
+          "method": "search",
+          "urlOrQuery": "Banque Misr National Bank of Egypt careers IT security SOC job; NBE fresh graduate",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 18,
+          "eligibleFound": 0,
+          "notes": "Head/Senior Officer/Manager roles; generic fresh-grad open applications only, no specific junior security vacancy."
+        },
+        {
+          "source": "Emirates NBD / FAB / ADCB",
+          "method": "search",
+          "urlOrQuery": "Emirates NBD FAB ADCB careers SOC analyst information security junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "ADCB Cyber Defense closed/UAEN; FAB careers no junior SOC shown."
+        },
+        {
+          "source": "Al Rajhi / SNB / Riyad Bank",
+          "method": "search",
+          "urlOrQuery": "Al Rajhi Bank SNB Riyad Bank careers SOC analyst cybersecurity junior Saudi",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "COOP Saudi-national students only; manager cloud 5-8yr excluded."
+        },
+        {
+          "source": "Kuwait Finance House / QNB Group",
+          "method": "search",
+          "urlOrQuery": "Kuwait Finance House QNB Group careers information security analyst job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "QNB offensive/SVP 8-15yr; KFH no specific junior vacancy surfaced."
+        },
+        {
+          "source": "Fawry / Paymob / MNT-Halan / valU",
+          "method": "browser",
+          "urlOrQuery": "Fawry Paymob MNT-Halan valU careers cybersecurity SOC IT support Egypt; opened Paymob Recruitera page",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "Paymob Integration Support 0-1yr verified new; Fawry IT Specialist duplicate/2yr; MNT network security manager excluded."
+        },
+        {
+          "source": "Tamara / Tabby",
+          "method": "browser",
+          "urlOrQuery": "Tamara Tabby careers security analyst SOC information security; opened Global Ventures Tabby page",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "Tabby SOC L2/Senior 3-5yr excluded; Analyst I PenTester entry raw, location not shown."
+        },
+        {
+          "source": "Telecom Egypt / Vodafone / Orange / e& Egypt",
+          "method": "search",
+          "urlOrQuery": "Telecom Egypt Vodafone Egypt Orange Egypt e& Egypt careers SOC security NOC junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Orange L1 duplicate; SOC Manager and L2 excluded; Security Incident Manager title excluded."
+        },
+        {
+          "source": "stc / Mobily / du / Ooredoo",
+          "method": "search",
+          "urlOrQuery": "stc Mobily du Ooredoo careers SOC analyst Tier 1 cybersecurity junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 24,
+          "eligibleFound": 0,
+          "notes": "stc/sirar duplicates; Mobily GRC 6yr, Ooredoo MSS 10yr, du UAE-national excluded."
+        },
+        {
+          "source": "Emirates NBD Egypt",
+          "method": "search",
+          "urlOrQuery": "Emirates NBD Egypt careers information security IT support job Cairo",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "IT Operations Manager 5yr excluded; no junior security role."
+        },
+        {
+          "source": "FABMISR",
+          "method": "search",
+          "urlOrQuery": "FABMISR First Abu Dhabi Bank Egypt careers fresh graduate IT security",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Senior System Engineer 3+yr; generic open application only."
+        },
+        {
+          "source": "Money Fellows / Egyptian fintech",
+          "method": "search",
+          "urlOrQuery": "Money Fellows Khazna Telda careers cybersecurity intern SOC Egypt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Security Intern GIU students only, ineligible."
+        },
+        {
+          "source": "Egyptian Banks Company",
+          "method": "search",
+          "urlOrQuery": "Egyptian Banks Company careers security operations engineer IT risk analyst Cairo",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Manager/Sr Specialist/Team Lead/Senior Engineer excluded."
+        },
+        {
+          "source": "GitHub repo data dedupe",
+          "method": "browser",
+          "urlOrQuery": "https://raw.githubusercontent.com/youssefsecure1-bit/soc-job-radar/main/data/jobs.json",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 112,
+          "eligibleFound": 0,
+          "notes": "Checked Paymob not in jobs.json (only source-group mentions); known ids/URLs/fingerprints skipped."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-15T12-58-53-389Z",
       "startedAt": "2026-12-15T12:58:53.414Z",
@@ -13,7 +208,7 @@
       "excludedSkipped": 0,
       "sourceGroup": "mssp-security-vendors",
       "notes": "Rotation: MSSP & cybersecurity company career pages (mssp-security-vendors), after fast Egypt/Arab SOC L1 check. NEW discoveries: 1 verified + 3 raw. Top new verified: Help AG — Associate Cybersecurity Defense Analyst, Riyadh, Saudi Arabia, onsite (office only), 0-2 years, Splunk/QRadar, visa sponsorship stated on listing page; posting date not shown and direct apply link is behind aggregator unlock, so verify on Help AG/e& careers before applying. Raw new: Help AG Cybersecurity Intern (location/date not confirmed on Qureos page), Accenture SOC Intern Riyadh (KSA COOP, published 2026-04-06 on aggregator, eligibility for Egypt-based graduate unconfirmed), Axis Pay Cyber Security Engineer (SOC Analyst) Egypt hybrid (page says posted 6+ months ago, freshness unconfirmed). Duplicates skipped as previously tracked: Fixed Solutions SOC T1, Al Ahly Momkn SOC, Premier Services SOC L1, MigrationIT SOC, Cyber Force Junior Cyber Defense, TIS SOC L1, MedNet Junior Cyber Security Officer, IBM Middle East SOC Tier 1 Riyadh, Pristine Graduate SOC, STC Tier 1 SOC, sirar by stc SOC L1 Jeddah, ZainTech SOC Tier 1 Kuwait, Raya Security Engineer Cairo, Orange L1 Network Security, Group-IB CERT Tier 1, Associate Security Analyst Dubai (Talentmate), Al Ghurair Graduate Analyst, IT-Security C&T SOC L1, EncryptEdge Junior SOC Internship, Owens & Minor Junior SOC, RATPDev Jr SOC, Personal Project SOC Cairo, Odyssey SOC L1 Egypt, ABA SOC Tier 1 Alexandria. Excluded: senior/L2/L3/3+yr roles, UAE/Saudi/Emirati-national-only roles, US-only remote, student-only internships. Blocked/limited: several vendor pages surfaced only via aggregators with locked direct links; no source returned a hard block in search.",
-      "githubStatus": "GitHub sync FAILED for sweep sweep-2026-12-15T10-28-31-404Z: push-files to youssefsecure1-bit/soc-job-radar main was dispatched twice and both times the service restarted before completion; verified afterwards that main head is unchanged at 01521361e8fd6aa4c37e4850da92d5a22f7f4d9a (previous sweep commit), so data/jobs.json, data/raw-jobs.json and data/crawl-log.json from this sweep are saved in the Space but not yet committed to GitHub. Retry sync needed.",
+      "githubStatus": "GitHub sync pending after saveSweepResults export; outcome will be recorded via recordGithubSync.",
       "sources": [
         {
           "source": "Bayt Egypt SOC (fast core)",

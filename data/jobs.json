@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-15T13:45:16.692Z",
+  "lastUpdated": "2026-12-15T14:59:52.503Z",
   "runSummary": {
-    "totalJobs": 112,
-    "newAddedToday": 20,
+    "totalJobs": 113,
+    "newAddedToday": 21,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -395,9 +395,12 @@
       "ZINAD careers direct",
       "Fortinet Dubai direct check",
       "Trend Micro / Kaspersky MENA",
-      "LinkedIn/Arab junior SOC fresh check"
+      "LinkedIn/Arab junior SOC fresh check",
+      "FABMISR",
+      "Money Fellows / Egyptian fintech",
+      "Egyptian Banks Company"
     ],
-    "notes": "Rotation: MSSP & cybersecurity company career pages (mssp-security-vendors), after fast Egypt/Arab SOC L1 check. NEW discoveries: 1 verified + 3 raw. Top new verified: Help AG — Associate Cybersecurity Defense Analyst, Riyadh, Saudi Arabia, onsite (office only), 0-2 years, Splunk/QRadar, visa sponsorship stated on listing page; posting date not shown and direct apply link is behind aggregator unlock, so verify on Help AG/e& careers before applying. Raw new: Help AG Cybersecurity Intern (location/date not confirmed on Qureos page), Accenture SOC Intern Riyadh (KSA COOP, published 2026-04-06 on aggregator, eligibility for Egypt-based graduate unconfirmed), Axis Pay Cyber Security Engineer (SOC Analyst) Egypt hybrid (page says posted 6+ months ago, freshness unconfirmed). Duplicates skipped as previously tracked: Fixed Solutions SOC T1, Al Ahly Momkn SOC, Premier Services SOC L1, MigrationIT SOC, Cyber Force Junior Cyber Defense, TIS SOC L1, MedNet Junior Cyber Security Officer, IBM Middle East SOC Tier 1 Riyadh, Pristine Graduate SOC, STC Tier 1 SOC, sirar by stc SOC L1 Jeddah, ZainTech SOC Tier 1 Kuwait, Raya Security Engineer Cairo, Orange L1 Network Security, Group-IB CERT Tier 1, Associate Security Analyst Dubai (Talentmate), Al Ghurair Graduate Analyst, IT-Security C&T SOC L1, EncryptEdge Junior SOC Internship, Owens & Minor Junior SOC, RATPDev Jr SOC, Personal Project SOC Cairo, Odyssey SOC L1 Egypt, ABA SOC Tier 1 Alexandria. Excluded: senior/L2/L3/3+yr roles, UAE/Saudi/Emirati-national-only roles, US-only remote, student-only internships. Blocked/limited: several vendor pages surfaced only via aggregators with locked direct links; no source returned a hard block in search."
+    "notes": "Rotation: Bank, fintech & telecom career pages (banks-fintech-telecom) after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 1 verified + 1 raw. Verified: Paymob — Integration Support Engineer, Paymob Head Office, Egypt, hybrid, 0-1 years (posted 2026-09-03, still open on Recruitera). Raw unverified: Tabby — Information Security Analyst I (PenTester), location/experience not shown on opened board page. Duplicates skipped as previously tracked: Al Ahly Momkn SOC Tier 1, TIS SOC L1, MedNet Junior Cyber, Fixed Solutions Tier 1, Premier Services SOC L1, Orange L1 Network Security, Fawry IT Specialist, stc Tier 1 SOC, sirar SOC L1, ZainTech Tier 1, CIB career-opportunities pool, HD Bank risk officer, ez bank roles. Excluded senior/3+yr/manager/L2: CIB infosec 3-5yr & SOC intelligence 5-7yr, QNB Egypt advanced/secondary-triage and governance-supervise pages (no title/experience shown), QNB Group offensive 8-15yr, Banque Misr Head/Senior Officer, ADCB Cyber Defense (closed/UAEN), Tabby SOC L2/Senior, Orange SOC Manager/L2, Boubyan SOC L2, Egyptian Banks Co Manager/Sr/Team Lead, QNBeyond IT Support 3+yr, Emirates NBD IT Ops Manager 5yr, Mobily GRC 6yr, Ooredoo MSS 10yr. Money Fellows Security Intern excluded: GIU students only. No source fully blocked; several bank portals returned only senior or generic open-application listings."
   },
   "jobs": [
     {
@@ -4448,6 +4451,50 @@
       "fingerprint": "info resume edge|application security advisory analyst|saudi arabia",
       "firstSeenAt": "2026-12-15T00:00:26.291Z",
       "lastSeenAt": "2026-12-15T00:00:26.291Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "paymob-integration-support-engineer-recruitera",
+      "title": "Integration Support Engineer",
+      "company": "Paymob",
+      "location": "Paymob Head Office, Egypt",
+      "country": "Egypt",
+      "workplaceType": "hybrid",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Paymob careers (Recruitera)",
+      "applyUrl": "https://app.recruitera.ai/careers/paymob/integration-support-engineer-paymob---9000",
+      "postedDate": "2026-09-03",
+      "discoveredAt": "2026-12-15T14:59:46.651Z",
+      "experience": "0-1 years in technical support, integration engineering, or system support",
+      "requirements": [
+        "Bachelor's in Computer Science, Engineering, IT or related field",
+        "0-1 years technical support / integration / system support, preferably fintech/banking/payments",
+        "SQL and relational databases",
+        "Basic networking, security protocols and encryption in financial transactions",
+        "Freshdesk/Jira/Kibana or similar; Windows/macOS/Linux a plus"
+      ],
+      "description": "Primary technical contact for merchants, partners and internal teams during API and payment gateway integration; troubleshoot integration and transaction issues within SLAs, provide Level 1/2 technical support, monitor system logs and transaction health, maintain integration documentation. Flexible hybrid model stated.",
+      "matchScore": 68,
+      "matchReasons": [
+        "0-1 year experience band fits fresh graduate profile",
+        "Egypt hybrid role in fintech, eligible under Egypt all-modes rule",
+        "Networking, security protocols, Linux/Windows and log monitoring overlap CCNA, SOC labs and SIEM training",
+        "Level 1 support and SLA troubleshooting transfer from alert triage and ticketing practice"
+      ],
+      "gaps": [
+        "Posted 2026-09-03, older than 3-day window though page still open when checked 2026-12-15; confirm vacancy still active",
+        "API/payment-gateway integration and SQL depth not core SOC stack; Kibana/Postman-type tooling to strengthen",
+        "Secondary it-support track, not primary soc-l1"
+      ],
+      "coverLetter": "Dear Paymob Hiring Team,\n\nI am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate of Arab Open University (June 2026) based in Cairo, applying for the Integration Support Engineer role. The position appeals to me because it combines structured technical support, log and transaction monitoring, and secure financial integrations, which closely match the direction of my training.\n\nMy background includes CEH, CCNA, HCIA-Security, DEPI incident response training, Microsoft Student SOC foundations, and the SANS SEC450 Cyber Dojo exercises. Through hands-on SOC labs I have practised log analysis, alert triage, incident documentation and escalation using Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, alongside TheHive ticketing and MITRE ATT&CK mapping. I also have foundations in Linux, Windows and Active Directory, TCP/IP, DNS, routing and switching, firewalls, IDS/IPS and Wireshark, which support troubleshooting connectivity and security-protocol issues methodically.\n\nI understand Paymob needs someone who can support merchants and partners through API and payment gateway integration, investigate transaction issues within SLAs, and document clearly for Product, Engineering and Operations teams. I would bring careful first-line diagnosis, honest escalation when an issue exceeds my level, and a strong willingness to deepen my SQL, API testing and Kibana skills quickly.\n\nThank you for considering my application. I would welcome the opportunity to discuss how my support, networking and security foundations could contribute to Paymob.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "paymob|integration support engineer|egypt",
+      "firstSeenAt": "2026-12-15T14:59:46.651Z",
+      "lastSeenAt": "2026-12-15T14:59:46.651Z",
       "timesSeen": 1
     },
     {
