@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-14T21:59:12.726Z",
-  "sweep_id": "sweep-2026-12-14T21-56-17-528Z",
-  "total_count": 89,
+  "updated_at": "2026-12-15T00:00:50.973Z",
+  "sweep_id": "sweep-2026-12-14T23-56-29-654Z",
+  "total_count": 91,
   "jobs": [
+    {
+      "id": "deloitte-cyber-security-event-monitoring-analyst-apply-raw",
+      "title": "Cyber Security Event Monitoring Analyst",
+      "company": "Deloitte",
+      "location": "Not stated on opened page",
+      "source": "Deloitte careers",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Security-Event-Monitoring-Analyst/373114",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-14",
+      "discoveredAt": "2026-12-15T00:00:26.291Z",
+      "snippet": "Global SOC analyst: SIEM/EDR alert investigation, phishing, malware/network analysis, 24x7 follow-the-sun 9-hour shifts. Published 2026-12-14. Location, work mode and Egypt eligibility not shown on opened page (en_US site, limited immigration sponsorship) — verify before applying."
+    },
+    {
+      "id": "ey-cairo-consulting-graduate-program-fy27-iagora-raw",
+      "title": "Consulting Graduate Program (FY27)",
+      "company": "EY",
+      "location": "Cairo, Egypt",
+      "source": "iAgora",
+      "url": "https://www.iagora.com/work/en/graduate-programmes/in-accounting/egypt",
+      "roleTrack": "grc-infosec",
+      "postedDate": null,
+      "discoveredAt": "2026-12-15T00:00:26.291Z",
+      "snippet": "iAgora summary: EY Cairo Consulting Graduate Program FY27 for recent graduates within 24 months, Arabic/English, MENA travel, nationals only. No direct EY apply page verified in this sweep — check EY careers before applying."
+    },
     {
       "id": "misr-technology-services-jr-info-sec-analyst-jobsboard-raw",
       "title": "Jr. Info Sec Analyst",

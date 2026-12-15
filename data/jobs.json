@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-14T21:59:12.726Z",
+  "lastUpdated": "2026-12-15T00:00:50.973Z",
   "runSummary": {
-    "totalJobs": 92,
-    "newAddedToday": 28,
+    "totalJobs": 98,
+    "newAddedToday": 6,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -322,9 +322,24 @@
       "LinkedIn IT Help Desk Egypt",
       "Indeed remote junior SOC",
       "Glassdoor UAE/Dubai",
-      "Glassdoor Cyber Defense Gulf"
+      "Glassdoor Cyber Defense Gulf",
+      "Bayt Egypt SOC (fast core)",
+      "Wuzzuf Egypt (fast core)",
+      "LinkedIn Egypt SOC (fast core)",
+      "Naukrigulf/GulfTalent Arab SOC (fast core)",
+      "Deloitte Middle East / Global",
+      "EY Egypt/MENA",
+      "EY graduate programmes",
+      "PwC ETIC associate check",
+      "Accenture Middle East",
+      "DXC Technology",
+      "Atos/Eviden + Avanade",
+      "IBM Consulting",
+      "Orange Business / Vodafone",
+      "Graduate/intern programmes Egypt-Arab",
+      "Cybersecurity intern/trainee Arab"
     ],
-    "notes": "Rotation: LinkedIn / Indeed / Glassdoor deep pass (big-boards), after fast Egypt/Arab SOC L1 core check on Wuzzuf/Bayt/LinkedIn/GulfTalent/Naukrigulf. NEW discoveries first: 0 verified + 0 raw in last-3-days window. No new SOC L1/junior cyber/IT support/NOC/GRC vacancy meeting location+experience rules. Duplicates previously tracked skipped (~18): Al Ahly Momkn applied, Fixed Solutions applied, Premier Services, Outserving Plus, BARQ Tier1, TIS L1, MedNet, MigrationIT SOC, IBM SOC Tier1 Riyadh, IT Security C&T, ZainTECH Kuwait Tier1, Accenture Kuwait L1/L2, Help AG Defender L1, Alignerr SecOps, Cyber Force Junior Cyber Defense/GRC (GRC expired Apr 2026), Henkel, TaskUs, CXperts/Telecommunicate help desk, Oman Indeed SOC L1. Excluded: SOC Lead/L2/L3/Manager/Director/Senior/Team Lead, 3+yr (Boubyan L2 3-5y, Meem 6y Saudi-national, Obrela Director, Alaan 3-6y, Emirates Senior 5y, Qatar L1 3y/QID-immediate, Corvit Doha 3-4y must-be-in-Qatar, DTS Tier1 3+y, DataOne Casablanca 2-3y mid-senior, Bank of Jordan IAM 3-5y, Faurecia Tunis IR 3y), foreign onsite/hybrid/US-EU work-auth (Thales Madrid, Huntress Ireland, ISCC Cologne, UST India, PwC KL), stale/expired outside window (Marcyrl Obour ~22d, NUMENTIS Cairo, CINET Kuwait Officer 0-2y 2026-11-26, Ratomag help desk). Indeed Egypt/Jordan/Morocco searches returned no relevant results; no source blocked/rate-limited."
+    "notes": "Rotation: Consulting, IT services & graduate programs, after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 6 verified + 2 raw. Top new: PwC ETIC Risk & Assurance Associate (Cairo, Egypt, work mode unspecified, 2026-12-06); KPMG Kuwait Internship - IT Internal Audit (Kuwait City, Kuwait, unspecified); IBM Security Consultant GRC (Al Baha, Saudi Arabia, unspecified, 2026-10-26); Alignerr Incident Response Analyst (Remote/Cairo, Egypt); Info Resume Edge Application Security Advisory Analyst (Jeddah, Saudi Arabia, 2026-12-08); Capgemini Associate Service Desk Analyst French Speaking (Cairo, hybrid, French fluency gap). Raw: Deloitte Cyber Security Event Monitoring Analyst (location/Egypt eligibility unverified, 2026-12-14), EY Cairo Consulting Graduate FY27 via iAgora (no direct apply page verified). Duplicates previously tracked skipped (~25): Al Ahly Momkn/Fixed Solutions applied, TIS, MedNet, MigrationIT SOC, IBM SOC Tier1, Accenture Kuwait/Saudi SOC, PwC ETIC GRC/cloud/business-continuity/threat-detection, Deloitte IAM/data-protection/Oman intern/Cyber-AI, DXC fresh-grad, Capgemini service-desk/connectivity, Vodafone Discover, Orange L1, Henkel, Misr Jr InfoSec. Excluded: senior/lead/manager/L2/L3/3+yr, Saudi/UAE-nationals-only, GIU-only MoneyFellows intern, student-only COOP/Brightstar, foreign onsite/hybrid (EY Cyprus, NTT Hyderabad). No source blocked."
   },
   "jobs": [
     {
@@ -1573,6 +1588,47 @@
       "timesSeen": 1
     },
     {
+      "id": "pwc-etic-risk-assurance-associate-cairo-jobesta",
+      "title": "ETIC, Risk & Assurance - Associate",
+      "company": "PwC",
+      "location": "Cairo - ETIC",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Jobesta",
+      "applyUrl": "https://jobs.jobesta.com/job/ETIC%2C%20Risk%20%26%20Assurance%20-%20Associate-EG-Cairo%20-%20ETIC-157t69pj00z9ysquyi9ljauuesuis5wr1ib0dqizv68qs3g56gtfugs78x10nrftobfiv4uxspv",
+      "postedDate": "2026-12-06",
+      "discoveredAt": "2026-12-15T00:00:26.291Z",
+      "experience": "Associate level; years not stated on listing",
+      "requirements": [
+        "IT audit and technology assurance support",
+        "IT general controls (ITGC) and application controls reviews",
+        "Cybersecurity and IT risk management",
+        "Control testing and clear documentation"
+      ],
+      "description": "Associate in PwC ETIC Technology Audit & Assurance, Cairo: IT audit/technology assurance, ITGC and application controls, cybersecurity and IT risk reviews, control testing and documentation with Middle East/Europe teams.",
+      "matchScore": 80,
+      "matchReasons": [
+        "ISO 27001/GRC fundamentals and CEH/CNSP align with IT controls and cyber posture work",
+        "Cairo-based Egypt role, all work modes eligible",
+        "Associate level fits 0-2 years profile"
+      ],
+      "gaps": [
+        "German-client collaboration mentioned; German not in profile",
+        "Formal IT audit experience is from training/labs, not employment"
+      ],
+      "coverLetter": "Dear PwC ETIC hiring team, I am applying for the Risk & Assurance Associate role in Cairo because it sits exactly where my cybersecurity training and governance interests meet. I am a fresh Cybersecurity graduate of Arab Open University (June 2026) based in Cairo, holding CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, with DEPI incident response training and Microsoft Student SOC foundations. My hands-on work has centred on Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, alert triage, log analysis and incident response, mapped to MITRE ATT&CK and documented through TheHive. That operational grounding, together with ISO 27001 and IT risk fundamentals, helps me understand what IT general controls and application controls are protecting in practice, and how to test and evidence them clearly. I have completed all fifteen SANS SEC450 Cyber Dojo chapter exercises, including end-to-end attack scenarios, which strengthened my analytical writing and structured problem-solving. I would welcome the chance to bring that combination of security operations awareness and careful documentation to PwC's Technology Audit & Assurance engagements across the Middle East and Europe, and to keep building formal audit skills under senior guidance. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "pwc|etic risk assurance associate|egypt",
+      "firstSeenAt": "2026-12-15T00:00:26.291Z",
+      "lastSeenAt": "2026-12-15T00:00:26.291Z",
+      "timesSeen": 1
+    },
+    {
       "id": "al-futtaim-information-security-analyst-gulftalent",
       "title": "Information Security Analyst",
       "company": "Al Futtaim Group",
@@ -1958,6 +2014,47 @@
       "fingerprint": "sucafina|junior cybersecurity engineer|lebanon",
       "firstSeenAt": "2026-12-14T08:27:30.639Z",
       "lastSeenAt": "2026-12-14T08:27:30.639Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "ibm-security-consultant-grc-al-baha-opennash",
+      "title": "Security Consultant - Security Strategy, Risk & Compliance Services",
+      "company": "IBM",
+      "location": "Al Baha",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "OpenNash / IBM careers listing",
+      "applyUrl": "https://jobs.opennash.com/companies/ibm/jobs/e827ece4e250882518e8/",
+      "postedDate": "2026-10-26",
+      "discoveredAt": "2026-12-15T00:00:26.291Z",
+      "experience": "Entry-level team member",
+      "requirements": [
+        "Core cybersecurity concepts and risk management basics",
+        "Familiarity with ISO/IEC 27001, NIST CSF or CIS Controls from coursework/training",
+        "Networking, OS and cloud fundamentals",
+        "Clear English report writing"
+      ],
+      "description": "Entry-level IBM Consulting security consultant supporting cybersecurity strategy, governance, risk assessments, ISO 27001/NIST/CIS assessments, policy documentation, third-party risk and GRC registers.",
+      "matchScore": 78,
+      "matchReasons": [
+        "Explicitly entry-level under senior guidance",
+        "ISO 27001/GRC fundamentals plus CEH/CNSP match required basics",
+        "Arab-country role; willing to relocate from Egypt"
+      ],
+      "gaps": [
+        "Posted 2026-10-26, outside 3-day window but still listed active; confirm availability on IBM site",
+        "Needs reasonable joining period to relocate; GRC tooling (ServiceNow/Archer) not in profile"
+      ],
+      "coverLetter": "Dear IBM Consulting hiring team, I am applying for the entry-level Security Consultant role in Security Strategy, Risk & Compliance Services in Al Baha. I am a fresh Cybersecurity graduate of Arab Open University (June 2026) based in Cairo, Egypt, and I am willing to relocate to Saudi Arabia, joining after a reasonable notice and travel period. I hold CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, with DEPI incident response training and hands-on SOC labs using Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM. That experience in alert triage, log analysis and MITRE ATT&CK mapping gives me a practical view of the threats and control gaps that risk assessments document. I have also studied ISO 27001, IT risk and compliance fundamentals, and I enjoy turning technical findings into clear reports, risk ratings and treatment recommendations. Working under senior consultants across strategy, governance and compliance engagements is exactly how I want to start my consulting career, while continuing toward relevant certifications. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "ibm|security consultant security strategy risk compliance services|saudi arabia",
+      "firstSeenAt": "2026-12-15T00:00:26.291Z",
+      "lastSeenAt": "2026-12-15T00:00:26.291Z",
       "timesSeen": 1
     },
     {
@@ -3178,6 +3275,47 @@
       "timesSeen": 1
     },
     {
+      "id": "kpmg-kuwait-internship-it-internal-audit-careers",
+      "title": "Internship - IT Internal Audit",
+      "company": "KPMG Kuwait",
+      "location": "Kuwait City",
+      "country": "Kuwait",
+      "workplaceType": "unspecified",
+      "seniority": "internship",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "KPMG careers",
+      "applyUrl": "https://ema-careers.kpmg.com/job/Kuwait-City-Internship-IT-Internal-Audit/1445342733/",
+      "postedDate": null,
+      "discoveredAt": "2026-12-15T00:00:26.291Z",
+      "experience": "Recent graduate or early-career",
+      "requirements": [
+        "Recent graduate/early-career, bachelor's in IT, IS, CS, Cybersecurity or related",
+        "Basic understanding of technology risk, internal controls, cybersecurity or IT governance preferred",
+        "Interest in CISA, CRISC, ISO 27001 or related certification an advantage",
+        "Microsoft Office proficiency"
+      ],
+      "description": "Long-term internship in KPMG Kuwait IT Risk Consulting: technology risk assessments, IT governance/ITGC, cybersecurity, access management, business continuity reviews, control testing and documentation.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Cybersecurity degree plus ISO 27001/GRC fundamentals match IT risk consulting",
+        "Recent-graduate internship fits experience level",
+        "Arab-country role; candidate willing to relocate from Egypt"
+      ],
+      "gaps": [
+        "Work mode and start date not stated; needs reasonable joining period to relocate from Egypt",
+        "No CISA/CRISC yet"
+      ],
+      "coverLetter": "Dear KPMG Kuwait hiring team, I am applying for the IT Internal Audit internship in your IT Risk Consulting practice. I am a fresh Cybersecurity graduate of Arab Open University (June 2026), currently based in Cairo, Egypt, and I am fully willing to relocate to Kuwait for this opportunity, joining after a reasonable period to arrange travel. My certifications include CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, supported by DEPI incident response training. In SOC labs I have worked with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, triaging alerts, analysing logs and documenting incidents in TheHive with MITRE ATT&CK mapping. Alongside that operational experience I have studied ISO 27001, IT risk and compliance fundamentals, which is why reviews of IT governance, general controls, access management and business continuity appeal to me: I want to learn how controls are assessed and evidenced in real client engagements. I bring strong analytical writing, attention to detail and eagerness to learn from experienced professionals, and I am interested in progressing toward ISO 27001 and related assurance qualifications. Thank you for considering my application. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "kpmg kuwait|internship it internal audit|kuwait",
+      "firstSeenAt": "2026-12-15T00:00:26.291Z",
+      "lastSeenAt": "2026-12-15T00:00:26.291Z",
+      "timesSeen": 1
+    },
+    {
       "id": "hd-bank-information-security-governance-officer-applyedge",
       "title": "Information Security Governance Officer",
       "company": "HD Bank",
@@ -3348,6 +3486,47 @@
       "fingerprint": "pwc egypt and innovation centre etic|etic it support engineer|egypt",
       "firstSeenAt": "2026-12-14T06:44:39.605Z",
       "lastSeenAt": "2026-12-14T06:44:39.605Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "alignerr-incident-response-analyst-remote-linkedin",
+      "title": "Incident Response Analyst (AI Training)",
+      "company": "Alignerr",
+      "location": "Remote (listed Cairo)",
+      "country": "Egypt",
+      "workplaceType": "remote",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/jobs/view/incident-response-analyst-at-alignerr-4499203892",
+      "postedDate": null,
+      "discoveredAt": "2026-12-15T00:00:26.291Z",
+      "experience": "2+ years hands-on SOC/IR/security operations",
+      "requirements": [
+        "2+ years hands-on SOC, incident response or security operations",
+        "SIEM platforms, alert queues and investigation tooling",
+        "Strong written communication",
+        "MITRE ATT&CK / NIST IR familiarity a plus"
+      ],
+      "description": "Remote hourly contract evaluating AI systems on realistic security incident data: analyse events/alerts, root cause, detection rules, playbooks and structured feedback. 10-40 hrs/week, $30-60/hr listed.",
+      "matchScore": 70,
+      "matchReasons": [
+        "SIEM stack (Splunk/QRadar/Wazuh/Sentinel/Elastic), TheHive and MITRE ATT&CK directly relevant",
+        "Remote role listed for Cairo/Egypt",
+        "Incident response training (DEPI, SANS SEC450 scenarios)"
+      ],
+      "gaps": [
+        "Asks 2+ years hands-on employment; candidate experience is training/labs/projects",
+        "Hourly contract, not permanent SOC role"
+      ],
+      "coverLetter": "Dear Alignerr hiring team, I am applying for the remote Incident Response Analyst role because evaluating AI detection and investigation workflows is a natural extension of my SOC training. I am a fresh Cybersecurity graduate of Arab Open University (June 2026) based in Cairo, holding CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, with DEPI incident response training and Microsoft Student SOC foundations. In hands-on labs I have triaged alerts and investigated incidents across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, using KQL and query building, TheHive ticketing, MISP threat intelligence and MITRE ATT&CK mapping to separate genuine threats from noise. I completed all fifteen SANS SEC450 Cyber Dojo exercises, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project, which trained me to document root cause, impact and remediation clearly. I write structured, detailed feedback and work comfortably independently on asynchronous tasks. I would be glad to help ensure AI-generated incident analysis reflects how real SOC teams operate. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "alignerr|incident response analyst|egypt",
+      "firstSeenAt": "2026-12-15T00:00:26.291Z",
+      "lastSeenAt": "2026-12-15T00:00:26.291Z",
       "timesSeen": 1
     },
     {
@@ -3650,6 +3829,47 @@
       "fingerprint": "dubizzle egypt|junior it support engineer|egypt",
       "firstSeenAt": "2026-12-14T06:44:39.605Z",
       "lastSeenAt": "2026-12-14T06:44:39.605Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "info-resume-edge-application-security-advisory-analyst-jeddah-drjobpro",
+      "title": "Application Security Advisory Analyst",
+      "company": "Info Resume Edge",
+      "location": "Jeddah",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "unspecified",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Dr. Job Pro",
+      "applyUrl": "https://www.drjobpro.com/saudi-arabia/jobs/application-security-advisory-analyst-jeddah-info-resume-edge-MXDWKZEA03TWQRB",
+      "postedDate": "2026-12-08",
+      "discoveredAt": "2026-12-15T00:00:26.291Z",
+      "experience": "Not stated; AppSec testing experience listed",
+      "requirements": [
+        "Bachelor's in Cybersecurity, Computer Science or related",
+        "Application security testing incl. SAST/DAST",
+        "SQL injection, XSS, CSRF and authentication flaws knowledge",
+        "CEH/OSCP/CISSP/CSSLP a plus"
+      ],
+      "description": "Application security assessments with manual/automated tools, secure coding support, threat modeling, security reviews, OWASP/NIST/GDPR compliance and awareness training in Jeddah.",
+      "matchScore": 68,
+      "matchReasons": [
+        "CEH certification explicitly listed as a plus",
+        "Cybersecurity degree and vulnerability analysis background",
+        "Arab-country role; willing to relocate from Egypt"
+      ],
+      "gaps": [
+        "Experience years and work mode not stated; confirm level before applying",
+        "SAST/DAST tooling depth not evidenced in profile; needs reasonable relocation joining period"
+      ],
+      "coverLetter": "Dear Info Resume Edge hiring team, I am applying for the Application Security Advisory Analyst role in Jeddah. I am a fresh Cybersecurity graduate of Arab Open University (June 2026) based in Cairo, Egypt, and I am willing to relocate to Saudi Arabia, joining after a reasonable period to arrange travel. I hold CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, with DEPI incident response training. My background combines blue-team operations — Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, alert triage, log analysis and MITRE ATT&CK mapping — with vulnerability analysis and an understanding of common application flaws such as injection, cross-site scripting and authentication weaknesses. That defender's perspective helps me assess application risk, explain findings to development and IT teams, and support secure coding and remediation through the SDLC. I have studied ISO 27001 and compliance fundamentals relevant to OWASP and NIST-aligned reviews, and I document findings clearly. I would welcome the opportunity to grow my application security testing skills with your team. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "info resume edge|application security advisory analyst|saudi arabia",
+      "firstSeenAt": "2026-12-15T00:00:26.291Z",
+      "lastSeenAt": "2026-12-15T00:00:26.291Z",
       "timesSeen": 1
     },
     {
@@ -4241,6 +4461,46 @@
       "fingerprint": "concentrix|technical support advisor english speakers|egypt",
       "firstSeenAt": "2026-12-14T03:59:09.649Z",
       "lastSeenAt": "2026-12-14T03:59:09.649Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "capgemini-associate-service-desk-analyst-french-cairo-successfactors",
+      "title": "Associate Service Desk Analyst (French Speaking)",
+      "company": "Capgemini Egypt LLC",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "hybrid",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Capgemini SuccessFactors",
+      "applyUrl": "https://career5.successfactors.eu/careers?company=capgemitecP3&career_ns=job_listing&career_job_req_id=562992",
+      "postedDate": null,
+      "discoveredAt": "2026-12-15T00:00:26.291Z",
+      "experience": "0-2 years",
+      "requirements": [
+        "Bachelor's degree in relevant field",
+        "0-2 years related experience",
+        "Fluency in French required, very good English"
+      ],
+      "description": "Hybrid first-line technical support for global clients in Cairo, 24/7 shifts, SLA-based ticket handling, troubleshooting and escalation via Intelligent Service Center tooling.",
+      "matchScore": 55,
+      "matchReasons": [
+        "0-2 years fits fresh graduate profile",
+        "Cairo hybrid role; AD/networking/troubleshooting background",
+        "CCNA and systems experience relevant to first-line support"
+      ],
+      "gaps": [
+        "French fluency is required and not evidenced in candidate profile — confirm before applying",
+        "24/7 shift pattern"
+      ],
+      "coverLetter": "Dear Capgemini Egypt hiring team, I am applying for the Associate Service Desk Analyst role in Cairo. I am a fresh Cybersecurity graduate of Arab Open University (June 2026) based in Cairo, holding CEH, CNSP, HCIA-Security and CCNA, with training across Linux, Windows and Active Directory, networking, firewalls and security operations. My lab and project work with Splunk, Wazuh, Microsoft Sentinel and ticketing through TheHive has built disciplined incident handling: logging, categorising, prioritising, troubleshooting methodically and escalating with clear documentation against agreed timelines. I am comfortable supporting users across hardware, software, network and access issues, and I work well in shift-based, SLA-driven environments. Capgemini's Intelligent Service Center and global client base appeal to me as a place to build strong service management foundations while contributing my security awareness to first-line support. I would welcome the opportunity to discuss how my technical background and customer-focused approach fit your team. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "capgemini egypt|associate service desk analyst|egypt",
+      "firstSeenAt": "2026-12-15T00:00:26.291Z",
+      "lastSeenAt": "2026-12-15T00:00:26.291Z",
       "timesSeen": 1
     },
     {
