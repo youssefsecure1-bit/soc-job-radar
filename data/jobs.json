@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-15T01:58:54.112Z",
+  "lastUpdated": "2026-12-15T03:57:51.522Z",
   "runSummary": {
-    "totalJobs": 106,
-    "newAddedToday": 14,
+    "totalJobs": 108,
+    "newAddedToday": 16,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -358,9 +358,14 @@
       "Fresh recap Levant Maghreb",
       "Fresh recap Saudi trainee",
       "Fresh recap Bayt help desk",
-      "Fresh recap network security Arab"
+      "Fresh recap network security Arab",
+      "TanQeeb Egypt/Saudi",
+      "Jadarat Saudi",
+      "Arabic queries TanQeeb/LinkedIn",
+      "Sadara careers SAP",
+      "Bayt/LinkedIn IT support Egypt"
     ],
-    "notes": "Rotation: Freshest-postings recap across all groups, after fast Egypt/Arab SOC L1 check. NEW discoveries first: 8 verified + 2 raw. Top new: Marcyrl Pharmaceutical SOC Analyst (El-Obour City, Egypt, work mode unspecified, 2026-11-22); ConServ Misr Junior SOC Analyst L1 (Egypt, unspecified, 2026-10-16); Thndr Cyber Security Intern Graduate Program (Cairo, Egypt, hybrid); Yokogawa Associate Engineer Cybersecurity Trainee (Saudi Arabia, unspecified, 2026-12-01); Deloitte Digital Forensics Business Analyst Fresh Grads (Dubai, UAE, unspecified); Cartona IT Help Desk (Giza, Egypt, onsite, 2026-12-07); Flagship Fintech Cyber GRC Associate (Heliopolis Cairo, Egypt, onsite); Qsource Backup NOC Engineer Fresh Graduates (New Cairo, Egypt, onsite). Raw: Owens & Minor Junior SOC Analyst remote India timezone Egypt eligibility unconfirmed; RemoteNex Jr Security Operations Analyst remote US-style benefits Egypt eligibility unconfirmed. Duplicates previously tracked skipped (~30): Al Ahly Momkn/Fixed Solutions applied, TIS, MedNet, MigrationIT, IBM, ZainTech, IT-Security C&T, SITA Amman, Braintrust, Chalhoub, Henkel, PwC ETIC, Deloitte cyber intern, RATP, Cyber Force, Misr Technology, Geidea NOC, Premier NOC. Blocked/excluded: Saudi-national Tamheer roles, GIU-only Money Fellows intern, L2/L3 and 3+ year roles, US-citizen remote SOC. Fresh 24-72h SOC L1 in Egypt/Arab was mostly repeats; several verified are newly found older still-listed postings, dates shown honestly."
+    "notes": "Rotation: Egypt & Arab job portals (egypt-arab-portals), fast core check first. NEW discoveries: 2 verified, 0 raw. Top new: Sadara Chemical Company — Information Protection Analyst I, Al Jubail, Saudi Arabia, workplace unspecified, entry level (LinkedIn); Sadara Chemical Company — IS Risk Management Analyst I, Al Jubail, Saudi Arabia, workplace unspecified, posted 2026-12-03 (official SAP careers). Duplicates skipped as previously tracked: ~35 encounters incl. Al Ahly Momkn, Fixed Solutions, Premier, TIS, MedNet, IBM SOC Tier 1/intern, ZainTech, IT-Security C&T, VAM, Cognna, DXC fresh associate, Marzam, Help AG, Henkel, Orange L1, Arrow, TaskUs, CXperts, WebBeds, Cartona. Excluded: Emirati/Saudi/Jordanian-national-only (CyberGate, Talents Tide, MSI, ICRC), GIU-student-only Money Fellows, L2/L3/Senior/3+ years. Forasna/Shaghalni no results; Jobzella/Mihnati no vacancy pages."
   },
   "jobs": [
     {
@@ -2250,6 +2255,49 @@
       "timesSeen": 1
     },
     {
+      "id": "sadara-information-protection-analyst-i-al-jubail-linkedin",
+      "title": "Information Protection Analyst I",
+      "company": "Sadara Chemical Company",
+      "location": "Al Jubail, Eastern",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/jobs/view/information-protection-analyst-i-at-sadara-chemical-company-4496462206",
+      "postedDate": null,
+      "discoveredAt": "2026-12-15T03:57:43.416Z",
+      "experience": "Entry level; years not stated on listing",
+      "requirements": [
+        "Bachelor's degree in Computer Science, Engineering, Cybersecurity or related field",
+        "Preference: Security+, CISSP, CCNA Security or CEH",
+        "Entry level, full-time"
+      ],
+      "description": "Entry-level Information Protection Analyst I covering Access Management, Security & Vulnerability Management, or Security Intelligence Center: identify/monitor/mitigate threats, use cyber defense tools to analyze events, vulnerability assessments, incident investigation and evidence collection, threat TTP analysis and proactive IOC hunting.",
+      "matchScore": 78,
+      "matchReasons": [
+        "CEH and CCNA held, matching preferred certifications",
+        "SIEM/SOC lab stack: Splunk, QRadar, Wazuh, Sentinel, Elastic, MITRE ATT&CK, TheHive/MISP",
+        "Fresh cybersecurity graduate June 2026 fits entry level",
+        "Vulnerability and incident-response training (DEPI, SANS SEC450)"
+      ],
+      "gaps": [
+        "Years of experience not stated; confirm eligibility",
+        "Workplace type not stated on listing",
+        "Relocation from Egypt to Al Jubail needed; reasonable joining period required",
+        "No visa/relocation support stated"
+      ],
+      "coverLetter": "Dear Sadara Chemical Company hiring team,\n\nI am applying for the Information Protection Analyst I role in Al Jubail. I am Yousef Mohamed Abdelaziz Elewa, a fresh cybersecurity graduate of Arab Open University (June 2026) based in Cairo, Egypt, and I am fully willing to relocate to Saudi Arabia and can join after a reasonable notice and travel period to arrange relocation from Egypt.\n\nThe role's mix of Security Intelligence Center monitoring, vulnerability management and access management matches my training closely. I hold CEH, CCNA, CBTP, CTIGA, CNSP and HCIA-Security, and I have completed DEPI incident response training, Microsoft Student SOC foundations, and all 15 SANS SEC450 Cyber Dojo chapter exercises, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project. In hands-on SOC labs I have worked with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, building KQL queries, triaging alerts, mapping activity to MITRE ATT&CK, and documenting cases in TheHive with MISP threat intelligence.\n\nI also bring Linux, Windows and Active Directory, TCP/IP and DNS, FortiGate, pfSense and Palo Alto firewalls, IDS/IPS and Wireshark analysis, which support the defensive measures, vulnerability assessments and incident evidence work described in your listing.\n\nI would welcome the opportunity to discuss how my entry-level SOC and security monitoring skills can contribute to Sadara's information protection team.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "sadara chemical|information protection analyst i|saudi arabia",
+      "firstSeenAt": "2026-12-15T03:57:43.416Z",
+      "lastSeenAt": "2026-12-15T03:57:43.416Z",
+      "timesSeen": 1
+    },
+    {
       "id": "encryptedge-labs-junior-soc-analyst-internship-builtin",
       "title": "Junior SOC Analyst Internship",
       "company": "EncryptEdge Labs",
@@ -3890,6 +3938,48 @@
       "fingerprint": "alignerr|incident response analyst|egypt",
       "firstSeenAt": "2026-12-15T00:00:26.291Z",
       "lastSeenAt": "2026-12-15T00:00:26.291Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "sadara-is-risk-management-analyst-i-al-jubail-sap",
+      "title": "IS Risk Management Analyst I",
+      "company": "Sadara Chemical Company",
+      "location": "Al Jubail, Eastern",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Sadara careers (SAP) via Bayt/LinkedIn discovery",
+      "applyUrl": "https://career-sa20.hr.cloud.sap/career?company=SadaraProd&career_job_req_id=22047&career_ns=job_listing&utm_source=rashih&utm_medium=referral&utm_campaign=rashih_jobs",
+      "postedDate": "2026-12-03",
+      "discoveredAt": "2026-12-15T03:57:43.416Z",
+      "experience": "Analyst I; years not stated on listing",
+      "requirements": [
+        "Bachelor's in Computer Science, Computer Engineering, Information Management Systems, Cybersecurity or Information Security",
+        "Professional qualifications: N/A stated"
+      ],
+      "description": "IS Risk Management Analyst I (req 22047): information security governance, risk management and compliance; develop policies/standards/baselines, security risk assessments for IT and ICS, awareness programs, CAB participation, incident/forensics participation, third-party and cloud security profiling.",
+      "matchScore": 70,
+      "matchReasons": [
+        "Cybersecurity degree June 2026 matches education requirement",
+        "ISO 27001 and GRC fundamentals, IT risk and compliance training",
+        "CEH/CCNA plus SOC stack gives technical grounding for risk assessments",
+        "Analyst I grade with no stated years requirement"
+      ],
+      "gaps": [
+        "Years of experience not stated; confirm eligibility",
+        "Workplace type not stated; Al Jubail location from LinkedIn/Bayt mirrors",
+        "OT/ICS risk exposure is limited to fundamentals",
+        "Relocation from Egypt needed; reasonable joining period required; no visa/relocation stated"
+      ],
+      "coverLetter": "Dear Sadara Chemical Company hiring team,\n\nI am applying for the IS Risk Management Analyst I position (requisition 22047) in Al Jubail. I am Yousef Mohamed Abdelaziz Elewa, a fresh cybersecurity graduate of Arab Open University (June 2026) based in Cairo, Egypt. I am fully willing to relocate to Saudi Arabia and can join after a reasonable notice and travel period to arrange relocation from Egypt.\n\nMy degree is in cybersecurity, and my training includes ISO 27001 and GRC fundamentals, IT risk and compliance basics, alongside CEH, CCNA, CBTP, CTIGA, CNSP and HCIA-Security. That combination helps me connect governance work — policies, standards, minimum security baselines and risk assessments — with the technical controls behind them. Through DEPI incident response training, Microsoft Student SOC foundations, SANS SEC450 exercises and hands-on SOC labs with Splunk, QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, I have practised alert triage, log analysis, MITRE ATT&CK mapping, and documenting incidents in TheHive with MISP intelligence.\n\nI also bring Linux, Windows and Active Directory, networking and firewall fundamentals, which support security assessments across IT environments and informed discussion of exceptions, corrective actions and awareness programs.\n\nI would welcome the chance to discuss how I can contribute to Sadara's information security governance, risk and compliance work as an entry-level analyst.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "sadara chemical|is risk management analyst i|saudi arabia",
+      "firstSeenAt": "2026-12-15T03:57:43.416Z",
+      "lastSeenAt": "2026-12-15T03:57:43.416Z",
       "timesSeen": 1
     },
     {

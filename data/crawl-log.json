@@ -1,7 +1,202 @@
 {
-  "lastUpdated": "2026-12-15T01:58:54.112Z",
+  "lastUpdated": "2026-12-15T03:57:51.522Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-15T03-55-17-185Z",
+      "startedAt": "2026-12-15T03:55:17.205Z",
+      "finishedAt": "2026-12-15T03:57:43.416Z",
+      "windowDays": 3,
+      "newVerified": 2,
+      "newRaw": 0,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "egypt-arab-portals",
+      "notes": "Rotation: Egypt & Arab job portals (egypt-arab-portals), fast core check first. NEW discoveries: 2 verified, 0 raw. Top new: Sadara Chemical Company — Information Protection Analyst I, Al Jubail, Saudi Arabia, workplace unspecified, entry level (LinkedIn); Sadara Chemical Company — IS Risk Management Analyst I, Al Jubail, Saudi Arabia, workplace unspecified, posted 2026-12-03 (official SAP careers). Duplicates skipped as previously tracked: ~35 encounters incl. Al Ahly Momkn, Fixed Solutions, Premier, TIS, MedNet, IBM SOC Tier 1/intern, ZainTech, IT-Security C&T, VAM, Cognna, DXC fresh associate, Marzam, Help AG, Henkel, Orange L1, Arrow, TaskUs, CXperts, WebBeds, Cartona. Excluded: Emirati/Saudi/Jordanian-national-only (CyberGate, Talents Tide, MSI, ICRC), GIU-student-only Money Fellows, L2/L3/Senior/3+ years. Forasna/Shaghalni no results; Jobzella/Mihnati no vacancy pages.",
+      "githubStatus": "Pending: saveSweepResults first per workflow, then exportData + GitHub push + recordGithubSync in this task.",
+      "sources": [
+        {
+          "source": "Bayt Egypt SOC",
+          "method": "search",
+          "urlOrQuery": "SOC Analyst L1 Tier 1 Egypt Cairo December 2026 job / site:bayt.com SOC Analyst Egypt Saudi UAE junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 20,
+          "eligibleFound": 0,
+          "notes": "Al Ahly Momkn, TIS, MedNet, Money Fellows (GIU students only, ineligible) all previously tracked or ineligible; duplicates skipped."
+        },
+        {
+          "source": "LinkedIn Egypt/Gulf",
+          "method": "search",
+          "urlOrQuery": "site:linkedin.com/jobs SOC Analyst L1 Egypt Saudi UAE junior December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "Premier, Help AG, Henkel, Alignerr, Orange known; NEW Sadara Information Protection Analyst I Al Jubail verified by opening page."
+        },
+        {
+          "source": "Wuzzuf",
+          "method": "search",
+          "urlOrQuery": "site:wuzzuf.net SOC analyst cybersecurity Cairo; site:wuzzuf.net/jobs IT Help Desk Technical Support Cairo",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Senior IT Specialist 3-5y excluded; Peznet L2/L3 excluded; no fresh eligible SOC L1."
+        },
+        {
+          "source": "GulfTalent",
+          "method": "search",
+          "urlOrQuery": "site:gulftalent.com SOC analyst junior intern Saudi UAE Qatar December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Cognna, IBM intern/SOC Tier1, Al Futtaim known; QatarEnergy 3-5y excluded; PwC Coop requires enrolled undergrad."
+        },
+        {
+          "source": "Naukrigulf",
+          "method": "search",
+          "urlOrQuery": "Junior SOC Analyst Saudi Arabia UAE; site:naukrigulf.com SOC Analyst 0-2 years Dubai Riyadh Doha",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 25,
+          "eligibleFound": 0,
+          "notes": "ZainTech, IT-Security C&T, VAM known; L2/L3/Senior and 3+ years excluded."
+        },
+        {
+          "source": "TanQeeb Egypt/Saudi",
+          "method": "search",
+          "urlOrQuery": "site:tanqeeb.com SOC analyst junior cybersecurity Egypt Saudi; محلل أمن سيبراني SOC مصر",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 18,
+          "eligibleFound": 0,
+          "notes": "ABA, Fixed, Cigna, Socium, DXC known; MSI Associate Saudi-national only excluded; L2 excluded."
+        },
+        {
+          "source": "Forasna",
+          "method": "search",
+          "urlOrQuery": "site:forasna.com cybersecurity IT support Cairo",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 0,
+          "eligibleFound": 0,
+          "notes": "No results returned."
+        },
+        {
+          "source": "Akhtaboot",
+          "method": "search",
+          "urlOrQuery": "site:akhtaboot.com cybersecurity SOC analyst Jordan",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "ICRC Field Cyber Jordanian nationals only; Amideast 5y excluded."
+        },
+        {
+          "source": "Jobzella",
+          "method": "search",
+          "urlOrQuery": "site:jobzella.com cybersecurity SOC IT support Egypt",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "Only company/blog pages, no eligible vacancy."
+        },
+        {
+          "source": "Shaghalni",
+          "method": "search",
+          "urlOrQuery": "site:shaghalni.com IT support cybersecurity Cairo",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 0,
+          "eligibleFound": 0,
+          "notes": "No results returned."
+        },
+        {
+          "source": "Dubizzle Jobs UAE/Egypt",
+          "method": "search",
+          "urlOrQuery": "site:dubizzle.com.eg OR site:uae.dubizzle.com cybersecurity SOC IT support junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 14,
+          "eligibleFound": 0,
+          "notes": "Dubai IT Support Engineer is previously tracked raw hit; rest jobs-wanted/admin."
+        },
+        {
+          "source": "Careerjet Egypt/Gulf",
+          "method": "search",
+          "urlOrQuery": "site:careerjet.com.eg OR site:careerjet.com SOC analyst Egypt Gulf",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Stale/senior/architect/manager listings only."
+        },
+        {
+          "source": "Mihnati",
+          "method": "search",
+          "urlOrQuery": "site:mihnati.com cybersecurity SOC Saudi",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 20,
+          "eligibleFound": 0,
+          "notes": "Company about pages only, no vacancy."
+        },
+        {
+          "source": "Sabbar",
+          "method": "search",
+          "urlOrQuery": "site:sabbar.com cybersecurity SOC analyst Saudi",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Zoho SOC L3, Accenture Senior L2, senior roles excluded."
+        },
+        {
+          "source": "Jadarat Saudi",
+          "method": "search",
+          "urlOrQuery": "Jadarat Saudi cybersecurity SOC analyst fresh graduate",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "Saudi-national platform guidance only; no accessible eligible vacancy for Egyptian candidate."
+        },
+        {
+          "source": "Arabic queries TanQeeb/LinkedIn",
+          "method": "search",
+          "urlOrQuery": "وظائف أمن سيبراني السعودية الإمارات حديثي التخرج SOC; مركز العمليات الأمنية",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "DXC/Marzam known; Emirati-only CyberGate/Talents Tide excluded; MIFZZA GRC trainee undisclosed/Oct stale."
+        },
+        {
+          "source": "Sadara careers SAP",
+          "method": "browser",
+          "urlOrQuery": "https://career-sa20.hr.cloud.sap/career?company=SadaraProd&career_job_req_id=22047&career_ns=job_listing&utm_source=rashih&utm_medium=referral&utm_campaign=rashih_jobs",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 1,
+          "eligibleFound": 1,
+          "notes": "Opened official page: IS Risk Management Analyst I verified, no years stated."
+        },
+        {
+          "source": "Bayt/LinkedIn IT support Egypt",
+          "method": "search",
+          "urlOrQuery": "IT Help Desk IT Support fresh graduate Cairo Egypt December 2026 hiring",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Arrow, CXperts, TaskUs, Telecommunicate, Concentrix, Engineering Tracks, WebBeds, Cartona all previously tracked."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-15T01-55-38-407Z",
       "startedAt": "2026-12-15T01:55:38.434Z",
