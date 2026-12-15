@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-15T20:02:49.427Z",
-  "sweep_id": "sweep-2026-12-15T19-59-49-671Z",
-  "total_count": 109,
+  "updated_at": "2026-12-15T21:59:17.236Z",
+  "sweep_id": "sweep-2026-12-15T21-56-12-758Z",
+  "total_count": 113,
   "jobs": [
+    {
+      "id": "metax-soc-analyst-level-1-qatar-aconite-raw",
+      "title": "SOC Analyst Level 1 — 1-year Contract in Qatar (LogRhythm SIEM)",
+      "company": "Metax",
+      "location": "Qatar",
+      "source": "Aconite Jobs",
+      "url": "https://jobs.aconitesoft.com/jobs/soc-analyst-leve-9fb31f1ec0",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-13",
+      "discoveredAt": "2026-12-15T21:59:06.488Z",
+      "snippet": "SOC Analyst Level 1, 1-year contract in Qatar, LogRhythm SIEM, 24/7 shifts, ideal 2+ years cybersecurity operations, readiness for client interviews in Qatar. Third-party sourced listing, original apply route not verified."
+    },
+    {
+      "id": "red-tic-administrateur-securite-casablanca-snpro-raw",
+      "title": "Administrateur Sécurité",
+      "company": "RED TIC",
+      "location": "Casablanca, Morocco",
+      "source": "SNPro.jobs",
+      "url": "https://snpro.jobs/jobs/administrateur-securite-b2ce4",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-14",
+      "discoveredAt": "2026-12-15T21:59:06.488Z",
+      "snippet": "Freelance Cybersecurity Administrator via RED TIC, Casablanca onsite, RSSI/SOC/CERT scope, EDR/AV/MFA/log centralization, suits 2-5 years operational security. French/freelance terms unverified."
+    },
+    {
+      "id": "cybershield-soc-cyber-incident-escalation-monitor-remote-raw",
+      "title": "SOC Cyber Incident Escalation Monitor",
+      "company": "CyberShield Defense",
+      "location": "Remote (Egypt listed eligible)",
+      "source": "The Elite Job",
+      "url": "https://in.theelitejob.com/job/1273/soc-cyber-incident-escalation-monitor-839758",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-10",
+      "discoveredAt": "2026-12-15T21:59:06.488Z",
+      "snippet": "SOC Cyber Incident Escalation Monitor, fully remote, Egypt listed among 16 eligible countries, 1-3 years SOC/network monitoring. Aggregator listing, employer legitimacy/apply route unverified."
+    },
+    {
+      "id": "pwc-etic-cybersecurity-graduate-program-cairo-drjobpro-raw",
+      "title": "ETIC Cybersecurity Graduate Program",
+      "company": "PwC",
+      "location": "Cairo, Egypt",
+      "source": "DrJobPro",
+      "url": "https://www.drjobpro.com/egypt/jobs/etic-cybersecurity-graduate-program-cairo-pricewaterhousecoopers-MXJMGYKS279X0II",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-11",
+      "discoveredAt": "2026-12-15T21:59:06.488Z",
+      "snippet": "ETIC Cybersecurity Graduate Program, Cairo, Intern/Trainee level, posted 11 Dec 2026. Generic description; possible overlap with previously tracked PwC ETIC cybersecurity internship, so kept raw pending direct PwC verification."
+    },
     {
       "id": "ataccama-junior-security-compliance-specialist-lever-raw",
       "title": "Junior Security & Compliance Specialist",

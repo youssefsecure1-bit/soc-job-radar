@@ -1,7 +1,222 @@
 {
-  "lastUpdated": "2026-12-15T20:02:49.427Z",
+  "lastUpdated": "2026-12-15T21:59:17.236Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-15T21-56-12-758Z",
+      "startedAt": "2026-12-15T21:56:12.789Z",
+      "finishedAt": "2026-12-15T21:59:06.488Z",
+      "windowDays": 3,
+      "newVerified": 3,
+      "newRaw": 4,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "big-boards",
+      "notes": "Rotation: LinkedIn / Indeed / Glassdoor deep pass (big-boards) after fast Egypt/Arab SOC L1 check. NEW discoveries first: 3 verified - NextEra Security Operations Center Analyst, Eastern Saudi Arabia, onsite, posted 2026-12-15; Esri Security Operations Center Analyst, Riyadh Saudi Arabia, onsite, posted 2026-12-11; Luciq Software Technical Support Engineer, Cairo Egypt, onsite/unspecified mode, posted 2026-12-08. Plus 4 raw hits (Metax Qatar, RED TIC Morocco, CyberShield remote Egypt-eligible, PwC ETIC Cybersecurity Graduate Cairo). Duplicates skipped as previously tracked: Premier/Fixed/Al Ahly/TIS/MedNet/MigrationIT Egypt SOC, IBM/STC/Accenture/ZainTECH/Cigna Saudi-Kuwait, CTM360/Gulf Air Bahrain, SITA/IT Security C&T Jordan-KSA, Cyber Force Cairo, Oman Indeed SOC L1, PwC ETIC known programs - approx 25 duplicate/excluded senior/L2/L3/3+yr/national-only hits filtered. No source fully blocked; LinkedIn/Indeed/Glassdoor accessed via search indexing, individual pages opened for verified roles.",
+      "githubStatus": "Pending GitHub commit after save; exportData then push-files to main, then recordGithubSync.",
+      "sources": [
+        {
+          "source": "LinkedIn Egypt",
+          "method": "search",
+          "urlOrQuery": "LinkedIn SOC Analyst L1 Egypt Cairo December 2026 hiring",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Fast core Egypt SOC L1; Premier/Fixed/Al Ahly/TIS/Marcyrl all previously tracked duplicates."
+        },
+        {
+          "source": "LinkedIn Saudi Arabia",
+          "method": "search",
+          "urlOrQuery": "LinkedIn SOC Analyst Tier 1 Saudi Arabia Riyadh jobs December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 1,
+          "notes": "NextEra SOC Saudi posted 2026-12-15 new; IBM/STC/IT Security C&T duplicates, Giza Systems Saudi-national only excluded."
+        },
+        {
+          "source": "LinkedIn UAE",
+          "method": "search",
+          "urlOrQuery": "LinkedIn Junior SOC Analyst UAE Dubai jobs",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "TalentIn junior cyber Dubai duplicate; L2 and Emirati-only roles excluded."
+        },
+        {
+          "source": "Indeed Egypt",
+          "method": "search",
+          "urlOrQuery": "Indeed SOC Analyst Egypt Cairo jobs",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Senior L2/L3 and 3+yr roles excluded; known Egypt SOC duplicates."
+        },
+        {
+          "source": "Indeed Saudi Arabia",
+          "method": "search",
+          "urlOrQuery": "Indeed Security Operations Analyst Saudi Arabia jobs",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "Esri SOC Riyadh posted 11 Dec new; Cigna/STC duplicates, senior Accenture excluded."
+        },
+        {
+          "source": "Glassdoor Egypt",
+          "method": "search",
+          "urlOrQuery": "Glassdoor SOC Analyst Egypt Cairo jobs",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Cyber Force junior cyber defense duplicate raw; senior L2 excluded."
+        },
+        {
+          "source": "LinkedIn/Indeed Qatar",
+          "method": "search",
+          "urlOrQuery": "LinkedIn SOC Analyst Qatar Doha junior jobs December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 13,
+          "eligibleFound": 1,
+          "notes": "Metax SOC L1 Qatar contract raw; VAM duplicate, 3yr/QID-required L1 excluded."
+        },
+        {
+          "source": "LinkedIn Kuwait",
+          "method": "search",
+          "urlOrQuery": "LinkedIn SOC Analyst Kuwait junior security operations jobs",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Accenture Kuwait L1 and ZainTECH Tier1 previously tracked duplicates."
+        },
+        {
+          "source": "Indeed UAE",
+          "method": "search",
+          "urlOrQuery": "Indeed SOC Analyst UAE Dubai Abu Dhabi jobs",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Senior/L2/L3/7yr UAE SOC roles excluded; no fresh junior eligible."
+        },
+        {
+          "source": "Indeed Jordan",
+          "method": "search",
+          "urlOrQuery": "Indeed junior cybersecurity analyst Jordan Amman SOC jobs",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "SITA Amman and IT Security C&T Amman duplicates; ICRC Jordanian-nationals only."
+        },
+        {
+          "source": "Glassdoor Saudi Arabia",
+          "method": "search",
+          "urlOrQuery": "Glassdoor SOC analyst Saudi Arabia Riyadh jobs",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 14,
+          "eligibleFound": 0,
+          "notes": "IBM duplicate; L3/senior Saudi roles excluded."
+        },
+        {
+          "source": "Wuzzuf Egypt",
+          "method": "search",
+          "urlOrQuery": "Wuzzuf SOC analyst junior cybersecurity Egypt December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Fast core Wuzzuf/Bayt Egypt; known SOC duplicates, MTS Jr InfoSec previously tracked."
+        },
+        {
+          "source": "Indeed Morocco",
+          "method": "search",
+          "urlOrQuery": "Indeed SOC analyst Morocco Casablanca junior jobs",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 6,
+          "eligibleFound": 1,
+          "notes": "RED TIC Casablanca raw; PwC Morocco intern summary only, Rabat SOC L1 duplicate/French required."
+        },
+        {
+          "source": "LinkedIn Oman",
+          "method": "search",
+          "urlOrQuery": "LinkedIn security operations analyst Oman Muscat junior SOC",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 6,
+          "eligibleFound": 0,
+          "notes": "Oman Indeed SOC L1 previously tracked raw duplicate; Omani-only specialist excluded."
+        },
+        {
+          "source": "Glassdoor Bahrain",
+          "method": "search",
+          "urlOrQuery": "Glassdoor junior SOC analyst Bahrain Manama cybersecurity",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "CTM360 and Gulf Air duplicates; L2 Bahrain excluded."
+        },
+        {
+          "source": "Indeed Remote / worldwide",
+          "method": "search",
+          "urlOrQuery": "remote junior SOC analyst worldwide EMEA Egypt eligible December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 1,
+          "notes": "CyberShield remote Egypt-eligible raw; EU/Ireland/India-only remote roles excluded, Owens Minor duplicate."
+        },
+        {
+          "source": "Bayt Gulf",
+          "method": "search",
+          "urlOrQuery": "Bayt SOC analyst L1 Saudi UAE Qatar December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "Fast core Bayt Gulf; TIS/VAM duplicates, senior Qatar SOC excluded."
+        },
+        {
+          "source": "GulfTalent/Naukrigulf",
+          "method": "search",
+          "urlOrQuery": "GulfTalent junior cybersecurity SOC analyst Egypt Saudi December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Fast core GulfTalent; IBM/PwC ETIC duplicates, NextEra already captured via Saudi search."
+        },
+        {
+          "source": "LinkedIn IT Support Egypt",
+          "method": "search",
+          "urlOrQuery": "LinkedIn IT help desk junior Egypt Cairo December 15 2026 hiring",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 1,
+          "notes": "Luciq software technical support Cairo new; CXperts/Telecommunicate/TaskUs/WebBeds duplicates."
+        },
+        {
+          "source": "Glassdoor Intern Egypt",
+          "method": "search",
+          "urlOrQuery": "Glassdoor cybersecurity intern Egypt Cairo December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "PwC ETIC Cybersecurity Graduate raw; Money Fellows GIU-students-only excluded, known PwC programs duplicates."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-15T19-59-49-671Z",
       "startedAt": "2026-12-15T19:59:49.695Z",

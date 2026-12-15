@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-15T20:02:49.427Z",
+  "lastUpdated": "2026-12-15T21:59:17.236Z",
   "runSummary": {
-    "totalJobs": 115,
-    "newAddedToday": 23,
+    "totalJobs": 118,
+    "newAddedToday": 26,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -409,9 +409,23 @@
       "SmartRecruiters Cairo IT",
       "Workable North Africa",
       "Greenhouse Cairo",
-      "Bayt/Wuzzuf/LinkedIn/GulfTalent core"
+      "Bayt/Wuzzuf/LinkedIn/GulfTalent core",
+      "LinkedIn Saudi Arabia",
+      "LinkedIn UAE",
+      "Indeed Saudi Arabia",
+      "LinkedIn/Indeed Qatar",
+      "LinkedIn Kuwait",
+      "Indeed Jordan",
+      "Glassdoor Saudi Arabia",
+      "Wuzzuf Egypt",
+      "Indeed Morocco",
+      "LinkedIn Oman",
+      "Glassdoor Bahrain",
+      "Indeed Remote / worldwide",
+      "LinkedIn IT Support Egypt",
+      "Glassdoor Intern Egypt"
     ],
-    "notes": "Rotation group: ATS portals (Greenhouse/Lever/Workable/Ashby/SmartRecruiters + Breezy/Recruitee/Personio). NEW discoveries first: 2 verified + 4 raw. Verified: SupportYourApp Cyber Threat Intelligence Analyst, Morocco (Remote), junior-cyber, posted 2026-11-17; CXG IT System Support Specialist, Tunisia office/onsite, it-support, posted 2026-10-22. Raw (location/Egypt eligibility unconfirmed on page): Ataccama Junior Security & Compliance Specialist (Lever, 2026-12-09), Kravet Cyber Security Help Desk Specialist (Recruitee, 2026-12-11), Sophos Threat Analyst Intern (Ashby, 2026-12-11), EGS System Administrator Intern (SmartRecruiters). Duplicates skipped as previously tracked: Al Ahly Momkn SOC Analyst, TIS SOC L1, MedNet Junior Cyber Security Officer, Premier Services SOC L1, OutServing Plus Junior Cyber, ConServ Misr Junior SOC L1, Marcyrl SOC, National Technology Group SOC, Henkel Cyber Defense, IBM SOC Tier 1, ZainTech SOC Tier 1, IT-Security C&T SOC L1 Amman/KSA, Sutherland Cairo IT intern, Partner One L1 Cairo, Ritec Junior DevOps. Excluded: senior/L2/L3/3+yrs and foreign onsite/hybrid (Defendify Portland Maine L1, Univers, Awin Berlin/Romania, etc.); Money Fellows Security Intern Cairo excluded as GIU-students-only. No source blocked."
+    "notes": "Rotation: LinkedIn / Indeed / Glassdoor deep pass (big-boards) after fast Egypt/Arab SOC L1 check. NEW discoveries first: 3 verified - NextEra Security Operations Center Analyst, Eastern Saudi Arabia, onsite, posted 2026-12-15; Esri Security Operations Center Analyst, Riyadh Saudi Arabia, onsite, posted 2026-12-11; Luciq Software Technical Support Engineer, Cairo Egypt, onsite/unspecified mode, posted 2026-12-08. Plus 4 raw hits (Metax Qatar, RED TIC Morocco, CyberShield remote Egypt-eligible, PwC ETIC Cybersecurity Graduate Cairo). Duplicates skipped as previously tracked: Premier/Fixed/Al Ahly/TIS/MedNet/MigrationIT Egypt SOC, IBM/STC/Accenture/ZainTECH/Cigna Saudi-Kuwait, CTM360/Gulf Air Bahrain, SITA/IT Security C&T Jordan-KSA, Cyber Force Cairo, Oman Indeed SOC L1, PwC ETIC known programs - approx 25 duplicate/excluded senior/L2/L3/3+yr/national-only hits filtered. No source fully blocked; LinkedIn/Indeed/Glassdoor accessed via search indexing, individual pages opened for verified roles."
   },
   "jobs": [
     {
@@ -1360,6 +1374,49 @@
       "fingerprint": "مرزم marzam mahd program|cybersecurity trainee|saudi arabia",
       "firstSeenAt": "2026-12-14T03:59:09.649Z",
       "lastSeenAt": "2026-12-14T03:59:09.649Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "nextera-security-operations-center-analyst-saudi-snpro",
+      "title": "Security Operations Center Analyst",
+      "company": "NextEra",
+      "location": "Eastern Province, Saudi Arabia",
+      "country": "Saudi Arabia",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "SNPro.jobs",
+      "applyUrl": "https://snpro.jobs/jobs/security-operations-center-analyst-3dbc4",
+      "postedDate": "2026-12-15",
+      "discoveredAt": "2026-12-15T21:59:06.488Z",
+      "experience": "Entry Level; suits 1-3 years SOC/cybersecurity monitoring",
+      "requirements": [
+        "Monitor and investigate SIEM security alerts",
+        "Triage, escalate and close security incidents to SLA",
+        "Threat hunting using MITRE ATT&CK, IOC analysis",
+        "Investigate malware, phishing, unauthorized access, suspicious network activity",
+        "Incident reporting and security service desk tickets"
+      ],
+      "description": "Full-time Cybersecurity SOC Analyst role based in Eastern, Saudi Arabia, onsite, entry level. Monitor, analyze and investigate security alerts with SIEM tools; triage, investigate, escalate and close incidents; threat hunting with MITRE ATT&CK; analyze IOCs, malware, phishing and unauthorized access; incident reports and SLA coordination.",
+      "matchScore": 82,
+      "matchReasons": [
+        "soc-l1 primary track, entry level, posted 2026-12-15 (freshest this cycle)",
+        "SIEM triage, MITRE ATT&CK threat hunting, IOC/malware/phishing investigation match Splunk/QRadar/Wazuh/Sentinel/TheHive/MISP stack",
+        "Arab-country onsite eligible; candidate willing to relocate from Egypt"
+      ],
+      "gaps": [
+        "Listing suggests 1-3 years; candidate is fresh graduate with labs/training rather than production SOC tenure",
+        "Exact city in Eastern Province not stated; relocation from Egypt needs reasonable joining period",
+        "Aggregator listing (SNPro) - confirm original employer apply route before submitting"
+      ],
+      "coverLetter": "Dear NextEra Hiring Team,\n\nI am applying for the Security Operations Center Analyst role based in Eastern Saudi Arabia. I am a fresh cybersecurity graduate from Arab Open University (June 2026), based in Cairo, Egypt, and I am fully willing to relocate to Saudi Arabia for this opportunity, joining after a reasonable notice and travel period to arrange relocation.\n\nMy training is centred on exactly the work your SOC describes: monitoring and triaging SIEM alerts, investigating phishing, malware and suspicious network activity, and escalating confirmed incidents with clear reporting. I have hands-on lab experience with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, plus TheHive ticketing, MISP threat intelligence and MITRE ATT&CK mapping. I completed all fifteen SANS SEC450 Cyber Dojo chapter exercises, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project, alongside DEPI incident response training.\n\nI hold CEH, CCNA and HCIA-Security among other certifications, with a solid foundation in Linux, Windows and Active Directory, TCP/IP and DNS, firewalls and Wireshark analysis. I am comfortable with shift-based SOC operations and SLA-driven incident handling.\n\nI would welcome the chance to discuss how my blue-team training fits your team. Thank you for your consideration.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "nextera|security operations center analyst|saudi arabia",
+      "firstSeenAt": "2026-12-15T21:59:06.488Z",
+      "lastSeenAt": "2026-12-15T21:59:06.488Z",
       "timesSeen": 1
     },
     {
@@ -4554,6 +4611,50 @@
       "timesSeen": 1
     },
     {
+      "id": "esri-security-operations-center-analyst-riyadh-drjobpro",
+      "title": "Security Operations Center Analyst",
+      "company": "Esri",
+      "location": "Riyadh, Saudi Arabia",
+      "country": "Saudi Arabia",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "DrJobPro",
+      "applyUrl": "https://www.drjobpro.com/saudi-arabia/jobs/security-operations-center-analyst-riyadh-esri-MXJMFCOL03MW1CM",
+      "postedDate": "2026-12-11",
+      "discoveredAt": "2026-12-15T21:59:06.488Z",
+      "experience": "Minimum 2 years Information Security/Cybersecurity",
+      "requirements": [
+        "Bachelor degree in computer science, mathematics, engineering or related technical field",
+        "Minimum 2 years Information Security/Cybersecurity experience",
+        "Strong spoken and written English and Arabic",
+        "Security protocols, cryptography, authentication and authorization",
+        "Systems, virtualization, storage and networking technologies",
+        "Saudi/regional security and privacy frameworks"
+      ],
+      "description": "Enterprise Security Analyst / SOC Analyst in Riyadh, onsite (#LIOnsite). Respond to system alerts, serve as escalation point for security and IT incidents, document incident response standards, review cyber threat intelligence, create/amend runbooks, address regional security and privacy requirements.",
+      "matchScore": 68,
+      "matchReasons": [
+        "SOC/security operations track in Arab country, onsite Riyadh eligible with relocation",
+        "Arabic and English required - candidate native Arabic, professional English",
+        "Incident response, CTI review, runbooks match DEPI IR, MISP, TheHive and SANS SEC450 training"
+      ],
+      "gaps": [
+        "Minimum 2 years required; candidate is fresh graduate (0-2) with labs/training, below stated minimum",
+        "Escalation-point responsibility suggests more seniority than pure L1",
+        "No visa/relocation support stated; relocation from Egypt at candidate arrangement"
+      ],
+      "coverLetter": "Dear Esri Hiring Team,\n\nI am applying for the Security Operations Center Analyst position in Riyadh. I am a fresh cybersecurity graduate from Arab Open University (June 2026), currently based in Cairo, Egypt, and I am fully willing to relocate to Saudi Arabia, joining after a reasonable notice and travel period to arrange the move.\n\nYour role combines security alert response, incident documentation, cyber threat intelligence review and runbook development, which aligns closely with my blue-team training. I have hands-on experience in SOC labs with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, using TheHive for ticketing, MISP for threat intelligence and MITRE ATT&CK for analysis. I completed the full SANS SEC450 Cyber Dojo programme, including end-to-end attack scenarios, plus DEPI incident response training and Microsoft Student SOC foundations.\n\nI hold CEH, CCNA and HCIA-Security, and I bring strong Arabic and English communication, Linux and Windows administration, networking fundamentals and ISO 27001 awareness. While I am early in my career, my training has focused specifically on SOC alert triage, escalation and incident response procedures.\n\nI would be grateful for the opportunity to discuss my fit for your Riyadh team. Thank you for your time and consideration.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "esri|security operations center analyst|saudi arabia",
+      "firstSeenAt": "2026-12-15T21:59:06.488Z",
+      "lastSeenAt": "2026-12-15T21:59:06.488Z",
+      "timesSeen": 1
+    },
+    {
       "id": "deloitte-associate-tech-assurance-gulftalent",
       "title": "Associate - Tech Assurance",
       "company": "Deloitte & Touche (M.E.)",
@@ -4931,6 +5032,49 @@
       "fingerprint": "mozn|counter fraud monitoring analyst ii|saudi arabia",
       "firstSeenAt": "2026-12-15T08:28:40.929Z",
       "lastSeenAt": "2026-12-15T08:28:40.929Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "luciq-software-technical-support-engineer-cairo-techny",
+      "title": "Software Technical Support Engineer",
+      "company": "Luciq",
+      "location": "Cairo, Egypt",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Techny",
+      "applyUrl": "https://techny.dev/jobs/software-technical-support-engineer-instabug-aa3ed9",
+      "postedDate": "2026-12-08",
+      "discoveredAt": "2026-12-15T21:59:06.488Z",
+      "experience": "0-1 years technical support/software",
+      "requirements": [
+        "Bachelor degree in Computer Science or related field",
+        "0-1 years technical support, software engineering or similar",
+        "Basic mobile app development, APIs and SDKs understanding",
+        "Comfortable reading logs, stack traces and code",
+        "Fluent written and spoken English"
+      ],
+      "description": "Software Technical Support Engineer for Luciq enterprise customers, Cairo based, junior, 0-1 years. Troubleshoot technical cases, root cause analysis, SLA/ETA tracking, escalate to engineering, contribute to knowledge base. Posted 8 Dec 2026, verified open 15 Dec 2026.",
+      "matchScore": 64,
+      "matchReasons": [
+        "it-support track, junior 0-1 years, Cairo Egypt all modes eligible",
+        "Log/stack-trace reading, root cause analysis and SLA tracking match SOC triage experience",
+        "Fluent English and CS degree requirements met"
+      ],
+      "gaps": [
+        "Mobile app/SDK/API support domain is new; candidate background is SOC/networking",
+        "Posted 2026-12-08, slightly outside 3-day window but verified open 2026-12-15",
+        "Work mode not explicitly stated on page"
+      ],
+      "coverLetter": "Dear Luciq Hiring Team,\n\nI am applying for the Software Technical Support Engineer role in Cairo. I am a fresh cybersecurity graduate from Arab Open University (June 2026), based in Cairo, with training across SOC operations, systems and networking that translates well to technical support work: reading logs, isolating root causes, documenting cases clearly and escalating with evidence.\n\nIn my SOC labs I worked daily with log analysis and alert triage across Splunk, Wazuh, Microsoft Sentinel and Elastic SIEM, and completed the SANS SEC450 Cyber Dojo exercises, including end-to-end incident scenarios. That experience built the structured troubleshooting approach your enterprise support team needs, along with SLA awareness from incident ticketing in TheHive.\n\nI hold CEH, CCNA and HCIA-Security, with foundations in Linux, Windows and Active Directory, TCP/IP, DNS and Wireshark. I write and speak fluent English, communicate clearly with non-technical users, and I am eager to build product knowledge of Luciq's mobile SDKs, APIs and support workflows while contributing to your knowledge base.\n\nI would welcome the chance to discuss how my technical background and customer-focused mindset fit your Cairo team. Thank you for your consideration.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "luciq|software technical support engineer|egypt",
+      "firstSeenAt": "2026-12-15T21:59:06.488Z",
+      "lastSeenAt": "2026-12-15T21:59:06.488Z",
       "timesSeen": 1
     },
     {
