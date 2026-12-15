@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-15T03:57:51.522Z",
+  "lastUpdated": "2026-12-15T13:45:16.692Z",
   "runSummary": {
-    "totalJobs": 108,
-    "newAddedToday": 16,
+    "totalJobs": 112,
+    "newAddedToday": 20,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -363,9 +363,41 @@
       "Jadarat Saudi",
       "Arabic queries TanQeeb/LinkedIn",
       "Sadara careers SAP",
-      "Bayt/LinkedIn IT support Egypt"
+      "Bayt/LinkedIn IT support Egypt",
+      "Bayt Cairo junior SOC",
+      "GulfTalent Saudi SOC",
+      "Arabic SOC query",
+      "Bayt Money Fellows check",
+      "Akhtaboot/Jobzella/Shaghalni",
+      "Dubizzle Egypt",
+      "Careerjet Egypt",
+      "Jadarat/Sabbar/Mihnati",
+      "Bayt IT Help Desk Cairo",
+      "Bayt/GulfTalent UAE junior cyber",
+      "Naukrigulf NOC/network Egypt",
+      "GulfTalent junior cyber",
+      "Arabic IT support Egypt",
+      "GulfTalent/Naukrigulf",
+      "RemoteAfrica / Africa remote boards",
+      "Global remote IT support boards",
+      "GulfTalent/Naukrigulf Saudi SOC (fast core)",
+      "Help AG / e& enterprise careers",
+      "CyberKnight careers",
+      "Cipher (Saudi) careers",
+      "SITE / Elm / THIQAH careers",
+      "SecureMisr / ZINAD / Fixed Solutions",
+      "Raya / Link Development / ITS Egypt",
+      "e& enterprise Egypt",
+      "Palo Alto / Fortinet / CrowdStrike",
+      "Wazuh / Splunk / IBM / Microsoft",
+      "Group-IB / Kaspersky / Trend Micro / Recorded Future",
+      "SentinelOne / Mandiant-Google",
+      "ZINAD careers direct",
+      "Fortinet Dubai direct check",
+      "Trend Micro / Kaspersky MENA",
+      "LinkedIn/Arab junior SOC fresh check"
     ],
-    "notes": "Rotation: Egypt & Arab job portals (egypt-arab-portals), fast core check first. NEW discoveries: 2 verified, 0 raw. Top new: Sadara Chemical Company — Information Protection Analyst I, Al Jubail, Saudi Arabia, workplace unspecified, entry level (LinkedIn); Sadara Chemical Company — IS Risk Management Analyst I, Al Jubail, Saudi Arabia, workplace unspecified, posted 2026-12-03 (official SAP careers). Duplicates skipped as previously tracked: ~35 encounters incl. Al Ahly Momkn, Fixed Solutions, Premier, TIS, MedNet, IBM SOC Tier 1/intern, ZainTech, IT-Security C&T, VAM, Cognna, DXC fresh associate, Marzam, Help AG, Henkel, Orange L1, Arrow, TaskUs, CXperts, WebBeds, Cartona. Excluded: Emirati/Saudi/Jordanian-national-only (CyberGate, Talents Tide, MSI, ICRC), GIU-student-only Money Fellows, L2/L3/Senior/3+ years. Forasna/Shaghalni no results; Jobzella/Mihnati no vacancy pages."
+    "notes": "Rotation: MSSP & cybersecurity company career pages (mssp-security-vendors), after fast Egypt/Arab SOC L1 check. NEW discoveries: 1 verified + 3 raw. Top new verified: Help AG — Associate Cybersecurity Defense Analyst, Riyadh, Saudi Arabia, onsite (office only), 0-2 years, Splunk/QRadar, visa sponsorship stated on listing page; posting date not shown and direct apply link is behind aggregator unlock, so verify on Help AG/e& careers before applying. Raw new: Help AG Cybersecurity Intern (location/date not confirmed on Qureos page), Accenture SOC Intern Riyadh (KSA COOP, published 2026-04-06 on aggregator, eligibility for Egypt-based graduate unconfirmed), Axis Pay Cyber Security Engineer (SOC Analyst) Egypt hybrid (page says posted 6+ months ago, freshness unconfirmed). Duplicates skipped as previously tracked: Fixed Solutions SOC T1, Al Ahly Momkn SOC, Premier Services SOC L1, MigrationIT SOC, Cyber Force Junior Cyber Defense, TIS SOC L1, MedNet Junior Cyber Security Officer, IBM Middle East SOC Tier 1 Riyadh, Pristine Graduate SOC, STC Tier 1 SOC, sirar by stc SOC L1 Jeddah, ZainTech SOC Tier 1 Kuwait, Raya Security Engineer Cairo, Orange L1 Network Security, Group-IB CERT Tier 1, Associate Security Analyst Dubai (Talentmate), Al Ghurair Graduate Analyst, IT-Security C&T SOC L1, EncryptEdge Junior SOC Internship, Owens & Minor Junior SOC, RATPDev Jr SOC, Personal Project SOC Cairo, Odyssey SOC L1 Egypt, ABA SOC Tier 1 Alexandria. Excluded: senior/L2/L3/3+yr roles, UAE/Saudi/Emirati-national-only roles, US-only remote, student-only internships. Blocked/limited: several vendor pages surfaced only via aggregators with locked direct links; no source returned a hard block in search."
   },
   "jobs": [
     {
@@ -714,6 +746,54 @@
       "fingerprint": "marcyrl pharmaceutical industries|soc analyst|egypt",
       "firstSeenAt": "2026-12-15T01:58:45.903Z",
       "lastSeenAt": "2026-12-15T01:58:45.903Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "help-ag-associate-cybersecurity-defense-analyst-riyadh-zerotaxjobs",
+      "title": "Associate Cybersecurity Defense Analyst",
+      "company": "Help AG",
+      "location": "Riyadh",
+      "country": "Saudi Arabia",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": true,
+      "source": "ZeroTaxJobs (Help AG listing)",
+      "applyUrl": "https://zerotaxjobs.com/jobs/associate-cybersecurity-defense-analyst-84ta64h0",
+      "postedDate": null,
+      "discoveredAt": "2026-12-15T13:02:57.919Z",
+      "experience": "0-2 years",
+      "requirements": [
+        "Degree in Computer Science, Information Systems, Electrical Engineering or closely related field",
+        "0-2 years information security: security operations, incident handling, log analysis or endpoint/firewall administration",
+        "SIEM experience: Splunk, LogRhythm, QRadar",
+        "Monitor SIEM, IDS/IPS, firewalls and VPNs; TCP/IP and network concepts",
+        "Cyber Kill Chain and MITRE ATT&CK familiarity",
+        "CCNA, CEH, Security+ or CySA+ preferred",
+        "English required, Arabic preferred; rotating 24/7 shifts"
+      ],
+      "description": "Associate Cybersecurity Defense Analyst in Help AG's Cybersecurity Operations Center (CSOC), Managed Security Services unit, Riyadh, office only. Monitor multiple client environments, analyze/escalate/remediate incidents, handle ticket queues by criticality, use Splunk/LogRhythm/QRadar, monitor SIEM/IDS/IPS/firewall/VPN logs, rotating 24/7 shifts. Listing page states visa sponsorship: Yes, apply from abroad: Yes, entry level. Direct employer apply link is behind aggregator unlock; posting date not shown.",
+      "matchScore": 88,
+      "matchReasons": [
+        "soc-l1 track: associate/entry SOC defense analyst in an MSSP CSOC, exactly the primary target",
+        "Direct SIEM overlap: Splunk and IBM QRadar are core candidate stack, plus IDS/IPS/firewall log monitoring",
+        "Experience fit: 0-2 years, fresh graduate eligible",
+        "MITRE ATT&CK, incident handling, log analysis and ticketing match DEPI IR, TheHive and SANS SEC450 SOC labs",
+        "CEH and CCNA held, both listed as preferred; Arabic speaker",
+        "Arab-country onsite in Riyadh is eligible; listing states visa sponsorship and apply-from-abroad"
+      ],
+      "gaps": [
+        "Posting date not shown on aggregator page and direct Help AG apply link is locked behind aggregator unlock - confirm vacancy is still open on Help AG/e& enterprise careers before applying",
+        "LogRhythm not in candidate stack (Splunk/QRadar/Wazuh/Sentinel/Elastic cover the SIEM requirement)",
+        "Rotating 24/7 shifts in Riyadh; relocation from Egypt needs a reasonable joining period to arrange travel"
+      ],
+      "coverLetter": "Dear Help AG Hiring Team,\n\nI am applying for the Associate Cybersecurity Defense Analyst role in your Riyadh Cybersecurity Operations Center. As a fresh cybersecurity graduate from Arab Open University (June 2026) based in Cairo, I have built my profile specifically for first-line SOC work: monitoring SIEM alerts, triaging incidents, documenting investigations clearly, and escalating with evidence when an alert is a genuine threat.\n\nYour listing emphasises Splunk and QRadar, IDS/IPS and firewall log monitoring, MITRE ATT&CK, and structured ticket handling in a 24/7 managed services environment. That maps directly to my hands-on training: I have worked with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM in SOC labs, used TheHive for incident ticketing and MISP for threat intelligence enrichment, and completed all fifteen SANS SEC450 Cyber Dojo chapter exercises, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project. My DEPI incident response training and Microsoft Student SOC foundations strengthened my alert triage, log analysis and escalation discipline, while CEH, CCNA and HCIA-Security give me the networking and security fundamentals behind the alerts I investigate.\n\nI am fully willing to relocate from Egypt to Riyadh for this role and can join after a reasonable period to arrange travel and relocation. I am comfortable with rotating shifts and with learning LogRhythm quickly alongside the SIEM platforms I already know.\n\nThank you for your consideration. I would welcome the opportunity to discuss how I can contribute to Help AG's managed security services team.\n\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "$20k - $30k/yr (est. on listing)",
+      "status": "new",
+      "fingerprint": "help ag|associate cybersecurity defense analyst|saudi arabia",
+      "firstSeenAt": "2026-12-15T13:02:57.919Z",
+      "lastSeenAt": "2026-12-15T13:02:57.919Z",
       "timesSeen": 1
     },
     {
@@ -3727,6 +3807,51 @@
       "timesSeen": 1
     },
     {
+      "id": "valleysoft-it-service-desk-engineer-l1-cairo-applyedge",
+      "title": "IT Service Desk Engineer - L1",
+      "company": "Valleysoft",
+      "location": "Cairo, Cairo Governorate",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "ApplyEdge (via Bayt Egypt listing)",
+      "applyUrl": "https://apply-edge.com/job-listings/job/it-service-desk-engineer-l1-6abf9e5efc4c46889b903c7f46e30d33",
+      "postedDate": "2026-12-13",
+      "discoveredAt": "2026-12-15T10:30:02.271Z",
+      "experience": "Minimum 1 year in IT support, helpdesk, or service desk roles",
+      "requirements": [
+        "Minimum 1 year of experience in IT support, helpdesk, or service desk roles",
+        "Experience troubleshooting PC hardware and software issues",
+        "Basic knowledge of Windows and Linux operating systems",
+        "Familiarity with enterprise software and IT support processes",
+        "Ability to work on-site in Cairo",
+        "Banking/financial-institution support and high-volume ticket experience are a plus"
+      ],
+      "description": "Frontline IT service desk role in Cairo providing first-line support, managing incoming technical requests, troubleshooting hardware/software/OS issues, PC management and basic system configuration, escalating complex issues to second-level support with documentation, and delivering remote and on-site assistance including basic enterprise software and banking systems within agreed service levels.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Egypt on-site role fits location rules with no relocation needed",
+        "Windows/Linux, Active Directory and networking fundamentals (CCNA) match first-line troubleshooting",
+        "Ticketing discipline from TheHive incident work and SOC labs transfers to service-desk documentation and escalation",
+        "Fresh cybersecurity graduate (June 2026) with CEH/CCNA and hands-on labs is close to the 1-year minimum"
+      ],
+      "gaps": [
+        "Listing asks minimum 1 year formal IT support/helpdesk experience; candidate experience is mainly SOC training, labs and certifications rather than a service-desk job",
+        "Banking-systems support experience is a plus he does not claim",
+        "Secondary it-support track, not primary soc-l1"
+      ],
+      "coverLetter": "Dear Valleysoft Hiring Team,\n\nI am applying for the IT Service Desk Engineer - L1 position in Cairo. I am a fresh cybersecurity graduate of Arab Open University (June 2026), based in Cairo, and I am looking to build my career in frontline IT support and security operations with a regional services provider like Valleysoft.\n\nMy training covers the core of first-line support: Windows and Linux administration, Active Directory, TCP/IP and DNS troubleshooting, and structured ticket handling. I hold CCNA and CEH certifications, alongside HCIA-Security and DEPI incident-response training. Through extensive SOC labs and the SANS SEC450 Cyber Dojo exercises, I have practised documenting incidents clearly, triaging alerts by severity, resolving what I can at first line, and escalating complex cases with complete notes for the next level — the same discipline a service desk needs when managing high ticket volumes within service levels.\n\nI am comfortable supporting users directly, explaining technical issues in plain language in Arabic and English, and working on-site in Cairo. I am a fast learner with enterprise software and IT support processes, and I would welcome the chance to grow from L1 support toward deeper infrastructure and security work at Valleysoft.\n\nThank you for your consideration. I would be glad to discuss how my background fits your team.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "valleysoft|it service desk engineer l1|egypt",
+      "firstSeenAt": "2026-12-15T10:30:02.271Z",
+      "lastSeenAt": "2026-12-15T10:30:02.271Z",
+      "timesSeen": 1
+    },
+    {
       "id": "hd-bank-information-security-governance-officer-applyedge",
       "title": "Information Security Governance Officer",
       "company": "HD Bank",
@@ -4663,6 +4788,49 @@
       "timesSeen": 1
     },
     {
+      "id": "mozn-counter-fraud-monitoring-analyst-ii-gulftalent",
+      "title": "Counter Fraud Monitoring Analyst II",
+      "company": "Mozn",
+      "location": "Riyadh",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/saudi-arabia/jobs/counter-fraud-monitoring-analyst-ii-665541",
+      "postedDate": "2026-12-12",
+      "discoveredAt": "2026-12-15T08:28:40.929Z",
+      "experience": "1-3 years",
+      "requirements": [
+        "Bachelor/diploma in cybersecurity, data, GRC, finance or related",
+        "1-3 years fraud monitoring/investigation or financial crime operations",
+        "Bank/fintech internship preferred",
+        "Arabic and English proficiency",
+        "Rotational shifts"
+      ],
+      "description": "Monitor fraud alerts, triage and prioritise, investigate using CFM platform, escalate suspicious alerts, rotational shifts including nights/weekends, Arabic and English proficiency.",
+      "matchScore": 64,
+      "matchReasons": [
+        "Alert triage, investigation, escalation and playbook disposition mirror SOC L1 work",
+        "Cybersecurity degree, CEH/CBTP/CTIGA and SOC labs (Splunk, QRadar, Wazuh, Sentinel, TheHive, MISP, MITRE)",
+        "Arabic/English and shift willingness; Arab-country relocation willing"
+      ],
+      "gaps": [
+        "No direct fraud/financial-crime operations experience; experience framed as training/labs",
+        "Title is Analyst II and range reaches 3 years, though minimum is 1",
+        "Visa/relocation not stated; would need reasonable joining period from Egypt"
+      ],
+      "coverLetter": "Dear Mozn hiring team, I am applying for the Counter Fraud Monitoring Analyst II role in Riyadh. I am a fresh cybersecurity graduate of Arab Open University (June 2026) based in Cairo, with CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA training, plus DEPI incident response and Microsoft Student SOC foundations. In hands-on SOC labs and the SANS SEC450 Cyber Dojo exercises, including a five-alert Day in the Life of a SOC Analyst project, I practised exactly the discipline your managed service needs: monitoring alerts, triaging and prioritising by risk, investigating with SIEM tooling such as Splunk, IBM QRadar, Wazuh and Microsoft Sentinel, documenting disposition against playbooks, and escalating suspicious activity with clear evidence using TheHive, MISP and MITRE ATT&CK mapping. I am honest that my experience so far is training and lab based rather than bank fraud operations, but alert analysis, pattern recognition, careful documentation and shift handover are strengths I have deliberately built, and I am comfortable with rotational shifts including nights and weekends. I work in Arabic and English. I am fully willing to relocate from Egypt to Saudi Arabia and could join after a reasonable notice and travel period. I would welcome the chance to bring a SOC analyst's rigour to Mozn's counter-fraud monitoring team. Kind regards, Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "mozn|counter fraud monitoring analyst ii|saudi arabia",
+      "firstSeenAt": "2026-12-15T08:28:40.929Z",
+      "lastSeenAt": "2026-12-15T08:28:40.929Z",
+      "timesSeen": 1
+    },
+    {
       "id": "monarch-money-it-support-engineer-ashby",
       "title": "IT Support Engineer",
       "company": "Monarch Money",
@@ -4914,6 +5082,47 @@
       "fingerprint": "concentrix|technical support advisor english speakers|egypt",
       "firstSeenAt": "2026-12-14T03:59:09.649Z",
       "lastSeenAt": "2026-12-14T03:59:09.649Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "abu-shakra-junior-it-technical-support-officer-linkedin",
+      "title": "Junior IT Technical Support Officer",
+      "company": "Abu Shakra Trading Company",
+      "location": "Amman",
+      "country": "Jordan",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495480984/",
+      "postedDate": "2026-12-03",
+      "discoveredAt": "2026-12-15T08:28:40.929Z",
+      "experience": "1-2 years",
+      "requirements": [
+        "Diploma/Bachelor IT or CS",
+        "1-2 years IT support",
+        "Windows, hardware, basic networking",
+        "Must own a car and valid driving licence"
+      ],
+      "description": "Install/configure/troubleshoot PCs, networks/Wi-Fi/routers/switches, printers/POS, Microsoft 365, antivirus/user accounts, CCTV, on-site support across retail branches.",
+      "matchScore": 56,
+      "matchReasons": [
+        "Windows/AD, Linux, CCNA networking, hardware troubleshooting from IT Support CV profile",
+        "Entry level, Arab country, relocation willing"
+      ],
+      "gaps": [
+        "Must own car/licence for branch travel - not confirmed in profile, major practical gap",
+        "Posted 2026-12-03, outside 3-day window but newly discovered and untracked",
+        "Retail POS/CCTV experience limited; visa/relocation not stated"
+      ],
+      "coverLetter": "Dear Abu Shakra Trading Company hiring team, I am applying for the Junior IT Technical Support Officer role in Amman. I am a fresh cybersecurity graduate of Arab Open University (June 2026) based in Cairo, holding CEH, CCNA, HCIA-Security and related training, with a dedicated IT Support CV profile alongside my SOC Analyst profile. My hands-on work covers Windows and Active Directory user support, Linux, TCP/IP and DNS, routing and switching, Wi-Fi and firewall basics with FortiGate and pfSense, and systematic hardware and software troubleshooting and documentation. Supporting head-office and retail-branch users, keeping PCs, printers and network connectivity running, and assisting with Microsoft 365, antivirus and user accounts are tasks I can approach methodically, escalating clearly when needed. I am honest that my experience is training and lab based, and that branch travel requiring my own car and driving licence is a practical point I would need to discuss openly with you. I am fully willing to relocate from Egypt to Jordan and could join after a reasonable notice and travel period. I would welcome an interview to explain how my networking and security background would help keep your branches supported and secure. Kind regards, Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "abu shakra trading|junior it technical support officer|jordan",
+      "firstSeenAt": "2026-12-15T08:28:40.929Z",
+      "lastSeenAt": "2026-12-15T08:28:40.929Z",
       "timesSeen": 1
     },
     {
