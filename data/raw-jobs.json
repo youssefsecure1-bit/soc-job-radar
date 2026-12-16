@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-16T06:27:50.574Z",
-  "sweep_id": "sweep-2026-12-16T06-26-44-723Z",
-  "total_count": 124,
+  "updated_at": "2026-12-16T09:30:26.567Z",
+  "sweep_id": "sweep-2026-12-16T08-25-51-445Z",
+  "total_count": 126,
   "jobs": [
+    {
+      "id": "nextech-soc-analyst-l1-abu-dhabi-qureos-raw",
+      "title": "SOC Analyst L1 - Private 5G SOC",
+      "company": "NexTech",
+      "location": "Abu Dhabi, UAE",
+      "source": "Qureos",
+      "url": "https://app.qureos.com/jobs/soc-analyst-l1-1770496724595",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-01-19",
+      "discoveredAt": "2026-12-16T08:28:45.748Z",
+      "snippet": "AED 12,000-12,500/month, 24/7 rotational, only immediate joiners currently in UAE; mandatory 4G/5G + RAN experience, profiles without it not considered. Splunk/Sentinel mentioned. Flagged raw due mandatory telecom gap and immediate in-country start."
+    },
+    {
+      "id": "iconnect-junior-penetration-tester-dubai-jobsboard-raw",
+      "title": "Junior Penetration Tester (Web, Mobile & Cloud) - Immediate Joiner",
+      "company": "iConnect IT Business Solutions DMCC",
+      "location": "Dubai, UAE",
+      "source": "JobsBoard.ai",
+      "url": "https://jobsboard.ai/job-listings/junior-penetration-tester-web-mobile-cloud-immediate-joiner--92f36d81-8044-470f-97fe-12795d5e87de",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-08",
+      "discoveredAt": "2026-12-16T08:28:45.748Z",
+      "snippet": "Junior, 1+yr pentest/lab/CTF, CEH advantage; immediate joiner based in UAE required, so relocation timing is a blocker. Unverified direct apply route."
+    },
     {
       "id": "supabase-secops-engineer-remotive-raw",
       "title": "SecOps Engineer",

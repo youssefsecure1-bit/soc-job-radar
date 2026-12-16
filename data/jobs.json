@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T06:27:50.574Z",
+  "lastUpdated": "2026-12-16T09:30:26.567Z",
   "runSummary": {
-    "totalJobs": 137,
-    "newAddedToday": 19,
+    "totalJobs": 140,
+    "newAddedToday": 22,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -458,9 +458,15 @@
       "GRC search",
       "LinkedIn Egypt/Arab",
       "EU Remote Jobs / EMEA boards",
-      "RemoteAfrica / AfroRemote"
+      "RemoteAfrica / AfroRemote",
+      "GulfTalent/Naukrigulf Saudi",
+      "Bayt/GulfTalent UAE",
+      "Arabic portals",
+      "Sabbar/Jadarat",
+      "Naukrigulf Egypt",
+      "Arabic TanQeeb/Naukrigulf"
     ],
-    "notes": "Rotation group: Global remote boards (Egypt-eligible only), after fast Egypt/Arab SOC L1 core check. NEW discoveries: 0 verified, 3 raw hits - Supabase SecOps Engineer (Remote, posted 2026-12-14, Egypt eligibility conflicting/unconfirmed), Commerce Security GRC Analyst I (Remote, 2026-12-14, country eligibility unstated), TensorPass Support Specialist (Remote global, 2026-12-14, Africa eligibility unconfirmed, closes 2026-12-28). No fully verified Egypt-eligible worldwide/EMEA/Africa junior SOC role was found in the last 3 days; most fresh remote SOC postings were USA-only/citizenship, EU-country-restricted, Tier 2/3, senior or 3+ years and were excluded. Duplicates skipped as previously tracked (approx. 12): Al Ahly Momkn, TIS L1, IBM Middle East Tier 1, ZainTech Tier 1, IT-Security C&T L1, Premier Services Maadi, Cyber Force Level I, DGE Trading Junior SOC, Owens & Minor Junior SOC, AltoVita InfoSec, Chainguard GRC EMEA, Alpaca Cyber/AI Risk. Nothing was blocked outright; Arc.dev returned profile pages rather than vacancies."
+    "notes": "Rotation: Egypt & Arab job portals. NEW discoveries first: 3 verified + 2 raw. Verified: Stark Technology IT Technical Support Engineer (L1), Cairo/Alexandria, Egypt, onsite, 0-1yr fresh grads; Circlys SOC Analyst, Riyadh Saudi Arabia, onsite, 2yrs; Giza Systems EG L1 SOC Analyst, Riyadh Saudi Arabia, workplace unspecified, 1-2yrs entry (Saudi residence/nationality preferred - flagged). Raw: NexTech SOC Analyst L1 Abu Dhabi (mandatory 4G/5G RAN, immediate UAE joiner) and iConnect Junior Penetration Tester Dubai (immediate, UAE-based). Duplicates skipped as previously tracked: Al Ahly Momkn, TIS, MedNet, IBM Riyadh, ZainTech, IT-Security C&T, Al Futtaim, Reach Abu Dhabi, Talentmate/TalentIn Dubai, MTS Jr Info Sec, La Poire Wuzzuf, Synapsify, Orange L1, MigrationIT, Fixed Solutions, ABA, STC Tier1, NextEra, Chalhoub, TaskUs and others (~25). Excluded senior/L2/L3/3+yr and nationals-only (ICRC Jordan, Emirati/Saudi-national roles, Money Fellows GIU-only). Blocked/empty: Forasna no results, Shaghalni/Jobzella/Careerjet/Sabbar/Jadarat/Mihnati no direct eligible listings via search."
   },
   "jobs": [
     {
@@ -2610,6 +2616,49 @@
       "fingerprint": "hikma pharmaceuticals plc|information technology help desk|egypt",
       "firstSeenAt": "2026-12-16T03:59:00.501Z",
       "lastSeenAt": "2026-12-16T03:59:00.501Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "stark-technology-it-technical-support-l1-careers",
+      "title": "IT Technical Support Engineer (L1)",
+      "company": "Stark Technology",
+      "location": "Cairo or Alexandria",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "fresh-grad",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Stark Technology careers",
+      "applyUrl": "https://starktechnology.net/careers/it-technical-support-l1/",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T08:28:45.748Z",
+      "experience": "0 to 1 year. Fresh graduates are welcome.",
+      "requirements": [
+        "Degree in Computer Science, Engineering, IT or related, or equivalent",
+        "Windows 10/11 troubleshooting and hardware basics",
+        "Basic networking: IP, DHCP, DNS, Wi-Fi",
+        "Microsoft 365 and Active Directory user administration familiarity",
+        "Clear Arabic and English communication",
+        "Advantage: A+/Network+/Microsoft cert, ticketing/Intune"
+      ],
+      "description": "First-line IT support for Egyptian client businesses: laptops, printers, email, Wi-Fi and accounts; Microsoft 365 user admin, device setup, patching/endpoint protection, ticket escalation with clear write-ups, asset register.",
+      "matchScore": 78,
+      "matchReasons": [
+        "Egypt onsite, 0-1yr fresh-grad fit",
+        "Windows/AD, networking DNS/TCP-IP and CCNA align",
+        "Ticketing/escalation mirrors TheHive SOC workflow"
+      ],
+      "gaps": [
+        "IT support track, not SOC L1 primary",
+        "Microsoft 365/Intune depth not in profile; A+ not held"
+      ],
+      "coverLetter": "Dear Stark Technology team,\n\nI am applying for the IT Technical Support Engineer (L1) role in Cairo or Alexandria. I am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate of Arab Open University (June 2026) based in Cairo, and I am looking for a first-line role where careful troubleshooting, clear ticket notes and calm user communication matter every day.\n\nMy training covers Windows and Linux administration, Active Directory concepts, TCP/IP, DNS, routing and switching through CCNA, and hands-on labs with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM. Through DEPI incident response training, Microsoft Student SOC foundations and all fifteen SANS SEC450 Cyber Dojo exercises, I practised alert triage, log analysis, escalation with context, and documenting investigations so the next engineer can act without chasing details. That discipline transfers directly to resolving support tickets within service levels, setting up new joiners, recovering access for leavers, and keeping asset and ticket records accurate.\n\nI also hold CEH, CBTP, CTIGA, CNSP and HCIA-Security, which help me apply patches, keep endpoint protection healthy, and spot security issues while fixing everyday Wi-Fi, printer, mailbox and account problems. I communicate clearly in Arabic and English and would welcome Stark's structured learning track and vendor certification path.\n\nThank you for considering my application. I would be glad to discuss how I can support your clients reliably from day one.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "stark|it technical support engineer|egypt",
+      "firstSeenAt": "2026-12-16T08:28:45.748Z",
+      "lastSeenAt": "2026-12-16T08:28:45.748Z",
       "timesSeen": 1
     },
     {
@@ -5192,6 +5241,49 @@
       "timesSeen": 1
     },
     {
+      "id": "circlys-soc-analyst-riyadh-qureos",
+      "title": "Security Operations Center Analyst",
+      "company": "Circlys",
+      "location": "Riyadh, Alsahafa District",
+      "country": "Saudi Arabia",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Qureos",
+      "applyUrl": "https://app.qureos.com/jobs/security-operations-center-analyst-1761906347591",
+      "postedDate": "2025-10-26",
+      "discoveredAt": "2026-12-16T08:28:45.748Z",
+      "experience": "2 years of SOC or IT security monitoring experience",
+      "requirements": [
+        "Bachelor's in Computer Science, IT, Cybersecurity or related",
+        "2 years SOC/IT security monitoring",
+        "Security+, CySA+, GCIH, CEH preferred",
+        "SIEM and EDR familiarity",
+        "Networking, incident handling, detection frameworks"
+      ],
+      "description": "SOC Analyst as first line of defence at Saudi fintech Circlys: continuous SIEM/EDR monitoring, alert triage and investigation, response coordination, detection rule/playbook improvement, proactive threat analysis and reporting.",
+      "matchScore": 68,
+      "matchReasons": [
+        "SOC first-line SIEM/EDR triage matches primary track",
+        "CEH held; Splunk/QRadar/Wazuh/Sentinel/Elastic, MITRE, TheHive/MISP labs",
+        "Arab-country onsite eligible, willing to relocate"
+      ],
+      "gaps": [
+        "Asks 2 years SOC experience; candidate is fresh graduate with labs/training, not 2yr employment",
+        "Listing date shown 2025-10-26, freshness unconfirmed",
+        "Relocation from Egypt needs reasonable joining period; no visa/relocation stated"
+      ],
+      "coverLetter": "Dear Circlys security team,\n\nI am applying for the Security Operations Center Analyst role in Riyadh. I am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate of Arab Open University (June 2026) based in Cairo, Egypt. I am fully willing to relocate to Saudi Arabia for this role and can join after a reasonable notice and travel period to arrange relocation from Egypt.\n\nMy preparation is centred on SOC work: hands-on labs with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, KQL query building, TheHive ticketing, MISP threat intelligence and MITRE ATT&CK mapping. I completed DEPI incident response training, Microsoft Student SOC foundations, and all fifteen SANS SEC450 Cyber Dojo chapter exercises, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project. That work taught me to monitor SIEM and EDR alerts, separate true incidents from noise, document evidence clearly, escalate with context, and follow playbooks under SLA pressure.\n\nI hold CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, with Linux, Windows/Active Directory, TCP/IP, DNS, firewalls and Wireshark in my stack. Protecting a fintech platform trusted by millions, where security is central, is exactly where I want to build disciplined detection and response habits.\n\nThank you for your consideration. I would welcome the chance to discuss my fit.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "circlys|security operations center analyst|saudi arabia",
+      "firstSeenAt": "2026-12-16T08:28:45.748Z",
+      "lastSeenAt": "2026-12-16T08:28:45.748Z",
+      "timesSeen": 1
+    },
+    {
       "id": "deloitte-associate-tech-assurance-gulftalent",
       "title": "Associate - Tech Assurance",
       "company": "Deloitte & Touche (M.E.)",
@@ -5993,6 +6085,49 @@
       "fingerprint": "ntt ntt data|service desk coordinator|united arab emirates",
       "firstSeenAt": "2026-12-16T00:02:20.321Z",
       "lastSeenAt": "2026-12-16T00:02:20.321Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "giza-systems-l1-soc-analyst-riyadh-qureos",
+      "title": "L1 SOC Analyst",
+      "company": "Giza Systems EG",
+      "location": "Riyadh",
+      "country": "Saudi Arabia",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-junior",
+      "roleTrack": "soc-l1",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Qureos",
+      "applyUrl": "https://app.qureos.com/jobs/l1-soc-analyst-1766580468527",
+      "postedDate": "2025-12-18",
+      "discoveredAt": "2026-12-16T08:28:45.748Z",
+      "experience": "Entry Level, Min 1 Max 2 years",
+      "requirements": [
+        "SIEM hands-on: QRadar, Splunk, LogRhythm, Elastic SIEM",
+        "Windows/Linux, networking protocols",
+        "Bachelor's Cybersecurity/CS/Engineering or equivalent",
+        "Security+/GSEC/CEH plus",
+        "Scripting, firewalls/IDS-IPS, IR/forensics exposure"
+      ],
+      "description": "L1 SOC Analyst first line of defence: monitor/triage/escalate alerts per procedures and SLAs, initial investigation, incident logging, log-ingestion health, SOC reporting, playbooks.",
+      "matchScore": 62,
+      "matchReasons": [
+        "Exact L1 SOC triage/escalation role",
+        "QRadar/Splunk/Elastic and CEH directly match",
+        "Entry level 1-2yrs, Arab-country eligible"
+      ],
+      "gaps": [
+        "Preferred candidate lists Saudi residence/nationality - candidate is Egyptian in Cairo, may be screened out",
+        "Listing date shown 2025-12-18, freshness unconfirmed",
+        "Scripting depth and sysadmin employment not evidenced; relocation needs reasonable joining period, no visa stated"
+      ],
+      "coverLetter": "Dear Giza Systems team,\n\nI am applying for the L1 SOC Analyst role in Riyadh. I am Yousef Mohamed Abdelaziz Elewa, a fresh Cybersecurity graduate of Arab Open University (June 2026) based in Cairo, Egypt. I am fully willing to relocate to Saudi Arabia and can join after a reasonable notice and travel period to arrange relocation from Egypt.\n\nThis role matches my training closely. I have hands-on lab experience with IBM QRadar, Splunk, Wazuh, Microsoft Sentinel and Elastic SIEM, plus KQL query building, TheHive incident ticketing, MISP threat intelligence and MITRE ATT&CK. Through DEPI incident response training, Microsoft Student SOC foundations and all fifteen SANS SEC450 Cyber Dojo exercises, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project, I practised monitoring and triaging alerts, contextual analysis before escalation, accurate incident logging for higher tiers, and following playbooks and SLAs.\n\nI hold CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, and my stack includes Linux, Windows and Active Directory, TCP/IP, DNS, routing and switching, FortiGate, pfSense and Palo Alto firewalls, IDS/IPS and Wireshark. I understand data-quality and log-ingestion visibility matter as much as the alert itself, and I document findings concisely in English.\n\nThank you for considering my application. I would be glad to discuss how I can contribute to your SOC.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "giza eg|l1 soc analyst|saudi arabia",
+      "firstSeenAt": "2026-12-16T08:28:45.748Z",
+      "lastSeenAt": "2026-12-16T08:28:45.748Z",
       "timesSeen": 1
     },
     {
