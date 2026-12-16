@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T00:02:26.093Z",
+  "lastUpdated": "2026-12-16T01:59:21.322Z",
   "runSummary": {
-    "totalJobs": 128,
-    "newAddedToday": 10,
+    "totalJobs": 131,
+    "newAddedToday": 13,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -431,9 +431,27 @@
       "Capgemini Egypt/Middle East",
       "Avanade",
       "Vodafone Egypt/Business",
-      "Graduate/intern programs Egypt-Arab"
+      "Graduate/intern programs Egypt-Arab",
+      "Saudi SOC search (fast core)",
+      "UAE SOC search (fast core)",
+      "Egypt SOC intern search (fresh recap)",
+      "Remote junior cyber search (fresh recap)",
+      "Gulf SOC search (fresh recap)",
+      "Jordan SOC search (fresh recap)",
+      "Morocco SOC search (fresh recap)",
+      "Egypt IT help desk search (fresh recap)",
+      "Egypt network security search (fresh recap)",
+      "Saudi cyber intern search (fresh recap)",
+      "PwC Morocco check (fresh recap)",
+      "Link Datacenter check (fresh recap)",
+      "Wuzzuf Egypt check (fresh recap)",
+      "GulfTalent/Naukrigulf check (fresh recap)",
+      "Levant/North Africa SOC (fresh recap)",
+      "Egypt NOC search (fresh recap)",
+      "Egypt GRC search (fresh recap)",
+      "LinkedIn Alignerr pages (verify)"
     ],
-    "notes": "Rotation group: Consulting, IT services & graduate programs, after fast Egypt/Arab SOC L1 core check. NEW discoveries first: 11 verified + 4 raw. Top new: PwC Managed Services Cloud Security Associate, Riyadh, Saudi Arabia, workplace unspecified, posted 2026-12-11, visa sponsorship explicitly Yes, Sentinel/Defender monitoring; NTT Service Desk Coordinator, Dubai, UAE, onsite, posted 2026-12-15; Capgemini Associate Service Desk Analyst (German Speaking), Cairo, Egypt, hybrid, posted 2026-12-13 (German fluency required - major gap); PwC ETIC SAP Security Associate, Cairo, posted 2026-12-11; PwC ETIC OT Security Graduate Program, Cairo, intern/trainee; Deloitte Associate IT Audit, Kuwait, 0-2 years; PwC Risk IT Audit Associate, Beirut; DXC Backup & Storage Associate Fresh Graduate, Riyadh. No new SOC L1-titled role at consulting firms this cycle; fast core found 0 new eligible SOC L1. Duplicates skipped as previously tracked: ~60 re-encountered incl Al Ahly Momkn, TIS, MedNet, Fixed Solutions, IBM SOC Tier1, ZainTech, Accenture SOC L1, NTT SOC L1 Riyadh, DXC Cybersecurity Associate, PwC ETIC cloud/GRC/business-continuity family, Capgemini generic/French service desk, Vodafone Discover, Orange L1. Excluded restricted/senior: GIU-only MoneyFellows, Emirati-only Talents Tide/CyberGate, Saudi-nationality roles, KPMG UAE Nationals, Orange 5+yr, Accenture CTI Saudi-only. No source blocked; some aggregator pages had mismatched/ambiguous copy flagged in gaps."
+    "notes": "Rotation group: Freshest-postings recap across all groups (fresh-sweep-recap), after fast Egypt/Arab SOC L1 check. NEW discoveries first: 3 verified + 2 raw. Verified: Alignerr Threat Intelligence Analyst (Cairo, Egypt, remote, hourly contract); Alignerr Network & Infrastructure Security Analyst (Cairo, Egypt, remote); Alignerr Governance, Risk & Compliance (GRC) Analyst (Cairo, Egypt, remote) - all AI-training contract roles asking 2+ years, scored down for that gap. Raw: Cyber Boss Consulting Cybersecurity Analyst entry-level remote (Egypt eligibility unconfirmed, posted 2026-12-14); Link Datacenter Vulnerability Assessment Analyst Cairo (posted 2026-12-02, workplace/experience not shown, outside 3-day window so raw only). Duplicates skipped as previously tracked (approx 25 re-encounters): Al Ahly Momkn, TIS SOC L1, Fixed Solutions, IBM Middle East SOC Tier 1, STC Tier 1, NextEra SOC, TalentIn Dubai junior cyber, Orange L1 Network Security, MigrationIT SOC, Henkel Cyber Defense, Marcyrl, Premier Services, MedNet Egypt, PwC ETIC GRC/Risk, RATPDev Jr GRC, ZainTECH, IT-Security C&T, SITA Amman, Talentmate Abu Dhabi/Dubai, Misr Jr Info Sec, Telecommunicate/CXperts/Cartona help desk, Qsource/Premier NOC. Excluded: senior/L2/L3/3+yr roles; Saudi/Emirati/Jordanian-national-only and Tamheer roles; STS Riyadh disability-designated role; Money Fellows GIU-student internship; Eye Security Netherlands/Germany hybrid; PwC Morocco final-year-student intern (Oct). No blocked sources; LinkedIn/Bayt pages readable via search/open."
   },
   "jobs": [
     {
@@ -5211,6 +5229,50 @@
       "timesSeen": 1
     },
     {
+      "id": "alignerr-threat-intelligence-analyst-cairo-linkedin",
+      "title": "Threat Intelligence Analyst",
+      "company": "Alignerr",
+      "location": "Cairo, Egypt",
+      "country": "Egypt",
+      "workplaceType": "remote",
+      "seniority": "fresh-junior",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/jobs/view/threat-intelligence-analyst-at-alignerr-4501913436",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T01:59:14.831Z",
+      "experience": "2+ years threat intelligence, SOC analysis, or security research (listing)",
+      "requirements": [
+        "2+ years threat intelligence, SOC analysis, or security research",
+        "MITRE ATT&CK, OSINT collection, or CTI workflows",
+        "Critically evaluate threat reports and attack narratives",
+        "Strong analytical and written communication",
+        "Independent async work"
+      ],
+      "description": "Hourly contract, fully remote, 10-40 hrs/week, listed for Cairo. Analyze/classify threat reports, adversary campaigns and attacker behavior for AI training; evaluate IOCs, TTPs and attack narratives; review AI-generated cybersecurity outputs. Page crawled 2026-12-15; no explicit posted date shown on opened page.",
+      "matchScore": 66,
+      "matchReasons": [
+        "MISP threat intelligence, MITRE ATT&CK, TheHive and SOC lab triage directly match CTI/TTP evaluation",
+        "CEH/CTIGA/CNSP plus SANS SEC450 attack scenarios and five-alert SOC project",
+        "Remote role listed for Cairo, Egypt - eligible while based in Egypt",
+        "Entry-level seniority label on LinkedIn despite 2+ year ask"
+      ],
+      "gaps": [
+        "Listing asks 2+ years; candidate experience is training/lab-based, not 2 years in a production CTI team",
+        "Hourly AI-training contract, not a traditional SOC L1 seat",
+        "No explicit posted date on opened page"
+      ],
+      "coverLetter": "Dear Alignerr team, I am applying for the Threat Intelligence Analyst (AI Training) role, listed for Cairo with fully remote, hourly contract work. I am Yousef Mohamed Abdelaziz Elewa, a June 2026 cybersecurity graduate of Arab Open University based in Cairo, Egypt, with CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA training. My SOC preparation includes DEPI incident response, Microsoft Student SOC foundations and all fifteen SANS SEC450 Cyber Dojo chapter exercises, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project. Hands-on labs across Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM taught me alert triage, log analysis, KQL and query building, escalation and clear incident documentation. I also use MISP threat intelligence, TheHive ticketing and MITRE ATT&CK mapping to connect indicators, adversary TTPs and attack narratives, which fits evaluating threat reports, IOCs and AI-generated cybersecurity outputs for accuracy and plausibility. I understand the listing asks for two or more years of threat intelligence, SOC or research experience; my experience is primarily training and lab based rather than two years in a production CTI team, and I would bring that honestly alongside strong analytical writing and independent async work. I would welcome the chance to discuss how my blue-team foundation could contribute. Kind regards, Yousef",
+      "salary": "$35.00/hr - $60.00/hr",
+      "status": "new",
+      "fingerprint": "alignerr|threat intelligence analyst|egypt",
+      "firstSeenAt": "2026-12-16T01:59:14.831Z",
+      "lastSeenAt": "2026-12-16T01:59:14.831Z",
+      "timesSeen": 1
+    },
+    {
       "id": "engineering-tracks-technical-support-specialist-cairo-linkedin",
       "title": "Technical Support Specialist",
       "company": "Engineering Tracks",
@@ -5463,6 +5525,49 @@
       "timesSeen": 1
     },
     {
+      "id": "alignerr-network-infrastructure-security-analyst-cairo-linkedin",
+      "title": "Network & Infrastructure Security Analyst",
+      "company": "Alignerr",
+      "location": "Cairo, Egypt",
+      "country": "Egypt",
+      "workplaceType": "remote",
+      "seniority": "fresh-junior",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/jobs/view/network-infrastructure-security-analyst-at-alignerr-4497887714",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T01:59:14.831Z",
+      "experience": "2+ years network/infrastructure security or endpoint protection (listing)",
+      "requirements": [
+        "2+ years hands-on network/infrastructure security or endpoint protection",
+        "Firewalls, EDR, email security, IAM, SIEMs and enterprise tooling",
+        "Break down complex security scenarios clearly",
+        "Detail-oriented written communication"
+      ],
+      "description": "Hourly contract, fully remote, 10-40 hrs/week, listed for Cairo. Analyze network, endpoint and email security scenarios; review firewall configurations and EDR telemetry; classify incidents, misconfigurations and control failures for AI training datasets. Page crawled 2026-12-13; no explicit posted date shown.",
+      "matchScore": 64,
+      "matchReasons": [
+        "CCNA, HCIA-Security, FortiGate/pfSense/Palo Alto, IDS/IPS, Wireshark and TCP/IP/DNS foundations",
+        "SIEM labs (Splunk/QRadar/Wazuh/Sentinel/Elastic) and incident triage match scenario analysis",
+        "Remote role listed for Cairo, Egypt",
+        "Linux, Windows/Active Directory and VMware systems background"
+      ],
+      "gaps": [
+        "Listing asks 2+ years hands-on; candidate is a fresh graduate with lab/training experience",
+        "Hourly AI-training contract, not a traditional junior network security seat",
+        "No explicit posted date on opened page"
+      ],
+      "coverLetter": "Dear Alignerr team, I am applying for the Network and Infrastructure Security Analyst (AI Training) role, listed for Cairo with fully remote, hourly contract work. I am Yousef Mohamed Abdelaziz Elewa, a June 2026 cybersecurity graduate of Arab Open University based in Cairo, Egypt. My training includes CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA, DEPI incident response, Microsoft Student SOC foundations and all fifteen SANS SEC450 Cyber Dojo chapter exercises, including two end-to-end attack scenarios. In hands-on labs I have worked with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM for log analysis, alert triage and escalation, alongside Linux, Windows and Active Directory, VMware, TCP/IP and DNS, routing and switching, FortiGate, pfSense and Palo Alto firewalls, IDS/IPS and Wireshark. That background fits reviewing firewall configurations, endpoint telemetry and infrastructure cases, classifying misconfigurations and control failures, and documenting root causes, attack paths and business impact in structured form. I understand the listing asks for two or more years of hands-on network or infrastructure security experience; as a fresh graduate my experience is training and lab based, and I would be transparent about that while bringing careful analysis, clear writing and reliable independent async work. I would welcome the opportunity to discuss my fit. Kind regards, Yousef",
+      "salary": "$35.00/hr - $60.00/hr",
+      "status": "new",
+      "fingerprint": "alignerr|network infrastructure security analyst|egypt",
+      "firstSeenAt": "2026-12-16T01:59:14.831Z",
+      "lastSeenAt": "2026-12-16T01:59:14.831Z",
+      "timesSeen": 1
+    },
+    {
       "id": "monarch-money-it-support-engineer-ashby",
       "title": "IT Support Engineer",
       "company": "Monarch Money",
@@ -5630,6 +5735,49 @@
       "fingerprint": "ntt ntt data|service desk coordinator|united arab emirates",
       "firstSeenAt": "2026-12-16T00:02:20.321Z",
       "lastSeenAt": "2026-12-16T00:02:20.321Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "alignerr-grc-analyst-cairo-linkedin",
+      "title": "Governance, Risk & Compliance (GRC) Analyst",
+      "company": "Alignerr",
+      "location": "Cairo, Egypt",
+      "country": "Egypt",
+      "workplaceType": "remote",
+      "seniority": "fresh-junior",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "LinkedIn",
+      "applyUrl": "https://www.linkedin.com/jobs/view/governance-risk-compliance-grc-analyst-at-alignerr-4497899185",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T01:59:14.831Z",
+      "experience": "2+ years GRC, compliance, risk management, or information security (listing)",
+      "requirements": [
+        "2+ years GRC, compliance, risk management, or information security",
+        "SOC 2, ISO 27001, NIST CSF, PCI-DSS or similar frameworks",
+        "Critique policy and audit-style documentation",
+        "Structured written reasoning"
+      ],
+      "description": "Hourly contract, fully remote, 10-40 hrs/week, listed for Cairo. Review security policies/controls, classify compliance scenarios across SOC 2, ISO 27001 and NIST, assess risk statements and audit documentation for AI training/evaluation. Page crawled 2026-12-14; no explicit posted date shown.",
+      "matchScore": 60,
+      "matchReasons": [
+        "ISO 27001/GRC fundamentals, IT risk and compliance training",
+        "SOC documentation, incident reporting and playbook/escalation experience from labs",
+        "Remote role listed for Cairo, Egypt",
+        "CEH/CNSP/HCIA-Security provide security-control context for policy review"
+      ],
+      "gaps": [
+        "Listing asks 2+ years GRC experience; candidate has fundamentals, not production GRC tenure",
+        "Hourly AI-training contract, lower priority than soc-l1 track",
+        "No explicit posted date on opened page"
+      ],
+      "coverLetter": "Dear Alignerr team, I am applying for the Governance, Risk and Compliance (GRC) Analyst (AI Training) role, listed for Cairo with fully remote, hourly contract work. I am Yousef Mohamed Abdelaziz Elewa, a June 2026 cybersecurity graduate of Arab Open University based in Cairo, Egypt, with CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA training. Alongside my blue-team preparation in Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, TheHive ticketing, MISP and MITRE ATT&CK, I have studied ISO 27001, IT risk and compliance fundamentals, and completed DEPI incident response training, Microsoft Student SOC foundations and all fifteen SANS SEC450 Cyber Dojo chapter exercises. That combination helps me read security policies and controls in operational context, map them to frameworks such as ISO 27001 and NIST, and assess risk statements and audit-style documentation with structured, precise writing. My SOC lab work also required clear incident reports, evidence handling and escalation notes, which transfers to generating and validating GRC training and evaluation data. I understand the listing asks for two or more years of GRC or information security experience; as a fresh graduate my GRC experience is foundational rather than production based, and I would bring that honestly with detail-oriented, independent async work. I would welcome the chance to discuss my fit. Kind regards, Yousef",
+      "salary": "$30.00/hr - $55.00/hr",
+      "status": "new",
+      "fingerprint": "alignerr|governance risk compliance analyst|egypt",
+      "firstSeenAt": "2026-12-16T01:59:14.831Z",
+      "lastSeenAt": "2026-12-16T01:59:14.831Z",
       "timesSeen": 1
     },
     {

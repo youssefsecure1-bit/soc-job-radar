@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-16T00:02:26.093Z",
-  "sweep_id": "sweep-2026-12-15T23-56-20-880Z",
-  "total_count": 117,
+  "updated_at": "2026-12-16T01:59:21.322Z",
+  "sweep_id": "sweep-2026-12-16T01-55-37-485Z",
+  "total_count": 119,
   "jobs": [
+    {
+      "id": "cyber-boss-consulting-cybersecurity-analyst-remote-workpivot-raw",
+      "title": "Cybersecurity Analyst (Entry-Level | Remote | Paid Training Included)",
+      "company": "Cyber Boss Consulting LLC",
+      "location": "Remote (country eligibility not stated)",
+      "source": "WorkPivot",
+      "url": "https://workpivot.online/remote-jobs/cybersecurity-analyst-entry-level-remote-paid-training-included",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-14",
+      "discoveredAt": "2026-12-16T01:59:14.831Z",
+      "snippet": "Entry-level contract, remote, $49,920-$78,855/yr. Monitor alerts/logs, vulnerability reviews, NIST 800-53/ISO 27001 compliance support, Defender/Sentinel familiarity helpful. Egypt-based eligibility NOT confirmed on page, so raw only - verify before applying."
+    },
+    {
+      "id": "link-datacenter-vulnerability-assessment-analyst-cairo-applyedge-raw",
+      "title": "Vulnerability Assessment Analyst",
+      "company": "Link Datacenter",
+      "location": "Cairo, Egypt",
+      "source": "ApplyEdge",
+      "url": "https://apply-edge.com/job-listings/job/vulnerability-assessment-analyst-cmx6hti6k01vqib1wnyd54bx2",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-02",
+      "discoveredAt": "2026-12-16T01:59:14.831Z",
+      "snippet": "Vulnerability scanning/prioritization, patching cycles, remediation tracking, ISO 27001/PCI-DSS alignment; basic cybersecurity/networking, CVSS, Windows/Linux. Workplace type and years of experience not shown; posted 2026-12-02, outside 3-day window, so raw only."
+    },
     {
       "id": "ey-mena-early-careers-opportunities-accaglobal-raw",
       "title": "EY MENA - Early Careers Opportunities",
