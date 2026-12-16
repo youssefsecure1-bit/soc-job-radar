@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-16T01:59:21.322Z",
-  "sweep_id": "sweep-2026-12-16T01-55-37-485Z",
-  "total_count": 119,
+  "updated_at": "2026-12-16T03:59:07.536Z",
+  "sweep_id": "sweep-2026-12-16T03-55-20-654Z",
+  "total_count": 121,
   "jobs": [
+    {
+      "id": "orion-technical-support-specialist-rotational-wuzzuf-raw",
+      "title": "Technical Support Specialist - Rotational Shifts",
+      "company": "Orion",
+      "location": "Madinaty, Cairo, Egypt",
+      "source": "Wuzzuf",
+      "url": "https://wuzzuf.net/jobs/p/cnkt4nlkjlbp-technical-support-specialist-rotational-shifts-orion-cairo-egypt",
+      "roleTrack": "it-support",
+      "postedDate": "2026-12-06",
+      "discoveredAt": "2026-12-16T03:59:00.501Z",
+      "snippet": "First-line technical support across Rehab/Madinaty/Celia/Sahel/Noor; bachelor's preferred, proven IT support experience; posted 2026-12-06, outside 3-day window, unverified in full."
+    },
+    {
+      "id": "mts-software-technical-support-specialist-cairo-linkedin-raw",
+      "title": "Software Technical Support Specialist",
+      "company": "Modern Technical Systems Of Technology - MTS",
+      "location": "Abbasiya, Cairo, Egypt",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/posts/modern-technical-systems-of-technology-mts_mts-hiring-technicalsupport-activity-7536342263061327872-Yl7U",
+      "roleTrack": "it-support",
+      "postedDate": "2026-12-09",
+      "discoveredAt": "2026-12-16T03:59:00.501Z",
+      "snippet": "Fresh graduates welcome, no experience required, training provided; Abbasiya Cairo, 9-6; LinkedIn post only, apply via jobs@mts-soft.com per post."
+    },
     {
       "id": "cyber-boss-consulting-cybersecurity-analyst-remote-workpivot-raw",
       "title": "Cybersecurity Analyst (Entry-Level | Remote | Paid Training Included)",

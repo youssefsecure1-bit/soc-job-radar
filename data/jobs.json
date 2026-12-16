@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T01:59:21.322Z",
+  "lastUpdated": "2026-12-16T03:59:07.536Z",
   "runSummary": {
-    "totalJobs": 131,
-    "newAddedToday": 13,
+    "totalJobs": 137,
+    "newAddedToday": 19,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -449,9 +449,15 @@
       "Levant/North Africa SOC (fresh recap)",
       "Egypt NOC search (fresh recap)",
       "Egypt GRC search (fresh recap)",
-      "LinkedIn Alignerr pages (verify)"
+      "LinkedIn Alignerr pages (verify)",
+      "Jobzella/Shaghalni",
+      "Arabic search TanQeeb/Naukrigulf",
+      "Bayt IT Support",
+      "GulfTalent IT Support",
+      "NOC search",
+      "GRC search"
     ],
-    "notes": "Rotation group: Freshest-postings recap across all groups (fresh-sweep-recap), after fast Egypt/Arab SOC L1 check. NEW discoveries first: 3 verified + 2 raw. Verified: Alignerr Threat Intelligence Analyst (Cairo, Egypt, remote, hourly contract); Alignerr Network & Infrastructure Security Analyst (Cairo, Egypt, remote); Alignerr Governance, Risk & Compliance (GRC) Analyst (Cairo, Egypt, remote) - all AI-training contract roles asking 2+ years, scored down for that gap. Raw: Cyber Boss Consulting Cybersecurity Analyst entry-level remote (Egypt eligibility unconfirmed, posted 2026-12-14); Link Datacenter Vulnerability Assessment Analyst Cairo (posted 2026-12-02, workplace/experience not shown, outside 3-day window so raw only). Duplicates skipped as previously tracked (approx 25 re-encounters): Al Ahly Momkn, TIS SOC L1, Fixed Solutions, IBM Middle East SOC Tier 1, STC Tier 1, NextEra SOC, TalentIn Dubai junior cyber, Orange L1 Network Security, MigrationIT SOC, Henkel Cyber Defense, Marcyrl, Premier Services, MedNet Egypt, PwC ETIC GRC/Risk, RATPDev Jr GRC, ZainTECH, IT-Security C&T, SITA Amman, Talentmate Abu Dhabi/Dubai, Misr Jr Info Sec, Telecommunicate/CXperts/Cartona help desk, Qsource/Premier NOC. Excluded: senior/L2/L3/3+yr roles; Saudi/Emirati/Jordanian-national-only and Tamheer roles; STS Riyadh disability-designated role; Money Fellows GIU-student internship; Eye Security Netherlands/Germany hybrid; PwC Morocco final-year-student intern (Oct). No blocked sources; LinkedIn/Bayt pages readable via search/open."
+    "notes": "Rotation: Egypt & Arab job portals (deep) after fast Egypt/Arab SOC L1 check. NEW discoveries first: 6 verified, all it-support track as no new eligible SOC L1 was found this cycle — Hikma Pharmaceuticals Information Technology Help Desk, Badr City Cairo, Egypt, onsite/unspecified mode, 1-2y; Synapsify IT Support Engineer/Help Desk, Dubai UAE, onsite, fresher-1y, posted 2026-12-14; Worley Junior Site IT Support, Turaif Saudi Arabia, junior, posted 2026-12-11; Four Junior IT and Office Services Assistant, Dubai UAE, onsite, up to 1y; Stark Technology IT Support Internship, Cairo/Alexandria Egypt, onsite internship; Deloitte & Touche (M.E.) IT Helpdesk Engineer Associate, Abu Dhabi UAE, full-time. Plus 2 raw hits (Orion/Wuzzuf, MTS LinkedIn). Duplicates skipped as previously tracked: Fixed Solutions, Al Ahly Momkn, TIS, MedNet, MigrationIT, Premier, IBM, ZainTech, IT-Security C&T, STC Tier1, SITA Amman, Henkel, RATP GRC, PwC ETIC, La Poire, Chalhoub, Telecommunicate, CXperts, Concentrix, Engineering Tracks, Arrow, Qsource, Jari and others (~35 re-encounters). Excluded: senior/L2/L3/lead/manager and 3+yr roles (Corvit L1 3-4y Doha, DTS 3+y, Orange L2/L3, NexTech Abu Dhabi mandatory 4G/5G RAN + immediate UAE joining, Money Fellows GIU-only intern, ICRC Jordanian-nationals-only, Saudi/UAE-national-only roles). Blocked: none hard-blocked; several portals only returned aggregator snippets via search."
   },
   "jobs": [
     {
@@ -2007,6 +2013,47 @@
       "timesSeen": 1
     },
     {
+      "id": "stark-technology-it-support-internship-cairo",
+      "title": "IT Support Internship Program",
+      "company": "Stark Technology",
+      "location": "Cairo or Alexandria",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "internship",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Stark Technology careers",
+      "applyUrl": "https://starktechnology.net/careers/it-support-internship-program/",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T03:59:00.501Z",
+      "experience": "Final-year student or fresh graduate",
+      "requirements": [
+        "Final-year student or fresh graduate in CS/Engineering/IT",
+        "Basic Windows, hardware and networking",
+        "Arabic and English communication",
+        "Available full time for 3 months"
+      ],
+      "description": "3-month full-time onsite IT support internship in Cairo or Alexandria: real first-line tickets, laptop/account set-up, Microsoft 365 admin, inventory, how-to notes; priority for IT Technical Support L1 roles.",
+      "matchScore": 80,
+      "matchReasons": [
+        "Fresh graduates explicitly eligible, Egypt onsite",
+        "Direct path to IT Technical Support L1",
+        "Windows/networking/Microsoft 365 overlap"
+      ],
+      "gaps": [
+        "Internship rather than permanent role; pay not stated",
+        "No posted date shown"
+      ],
+      "coverLetter": "Dear Stark Technology team, I am applying for the IT Support Internship Program in Cairo. I am a fresh cybersecurity graduate of Arab Open University (June 2026) based in Cairo, available full time, and keen to build strong first-line support experience with a managed IT services company. My training covers Windows and Active Directory, Linux, TCP/IP and DNS, routing and switching, and structured ticketing and documentation through SOC labs. I hold CCNA, CEH, HCIA-Security and Microsoft Student SOC foundations, and I have practised account, password and access workflows in lab environments. I would value working on real tickets for real users: setting up laptops and Microsoft 365 accounts, helping with Wi-Fi and printer issues, supporting new joiners, labelling assets accurately and writing clear how-to notes for repeat problems. I communicate clearly in Arabic and English and I take documentation and follow-through seriously. The structured learning course, final mini-project and priority consideration for IT Technical Support L1 roles make this programme especially attractive as a step into professional IT operations. Thank you for considering my application; I would welcome an interview. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "stark|it support internship program|egypt",
+      "firstSeenAt": "2026-12-16T03:59:00.501Z",
+      "lastSeenAt": "2026-12-16T03:59:00.501Z",
+      "timesSeen": 1
+    },
+    {
       "id": "al-futtaim-information-security-analyst-gulftalent",
       "title": "Information Security Analyst",
       "company": "Al Futtaim Group",
@@ -2520,6 +2567,49 @@
       "timesSeen": 1
     },
     {
+      "id": "hikma-it-help-desk-badr-city-sap",
+      "title": "Information Technology Help Desk",
+      "company": "Hikma Pharmaceuticals PLC",
+      "location": "Badr City, Cairo",
+      "country": "Egypt",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Hikma careers (SAP)",
+      "applyUrl": "https://hikma12.jobs.hr.cloud.sap/job/Giza-Information-Technology-Help-Desk-Giza/1466215733/",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T03:59:00.501Z",
+      "experience": "1-2 years IT support/service desk",
+      "requirements": [
+        "1-2 years IT support or service desk",
+        "Windows 10/11, macOS, Microsoft Office",
+        "TCP/IP, DNS, DHCP networking principles",
+        "Active Directory and Office 365",
+        "ITIL/A+/Microsoft 365 preferred"
+      ],
+      "description": "First point of contact for hardware/software/network issues; log and resolve service desk tickets; Windows/macOS, Office, Active Directory, Office 365, onboarding, patching and asset tracking in Badr City, Cairo.",
+      "matchScore": 78,
+      "matchReasons": [
+        "Egypt onsite role matching IT Support CV",
+        "Windows/AD, TCP/IP/DNS and ticketing overlap with candidate stack",
+        "Experience band 1-2 years fits 0-2 year profile with labs/training"
+      ],
+      "gaps": [
+        "No posted date shown on page",
+        "ITIL/A+ preferred, not held; candidate brings CCNA/security certs instead",
+        "Badr City commute from Cairo"
+      ],
+      "coverLetter": "Dear Hikma Pharmaceuticals hiring team, I am applying for the Information Technology Help Desk role in Badr City, Cairo. I am a fresh cybersecurity graduate of Arab Open University (June 2026) based in Cairo, with hands-on training across Windows and Active Directory, Linux, TCP/IP and DNS, routing and switching, and structured incident ticketing through TheHive in SOC labs. That background maps directly to your first-line support work: logging, categorising and prioritising tickets, troubleshooting laptops, printers and connectivity, supporting Office and email, and escalating clearly when an issue needs a specialist team. My certifications include CCNA, CEH, HCIA-Security and Microsoft Student SOC foundations, and my DEPI incident-response training strengthened my documentation and SLA awareness. I have practised account, permission and password-reset workflows in lab environments and understand why accurate knowledge-base notes matter for repeat issues. I am comfortable supporting new-joiner set-up, asset tracking and patching routines, and I communicate patiently with non-technical users in Arabic and English. I would welcome the chance to bring a security-aware, service-focused approach to Hikma's IT team and to grow within your service desk. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "hikma pharmaceuticals plc|information technology help desk|egypt",
+      "firstSeenAt": "2026-12-16T03:59:00.501Z",
+      "lastSeenAt": "2026-12-16T03:59:00.501Z",
+      "timesSeen": 1
+    },
+    {
       "id": "encryptedge-labs-junior-soc-analyst-internship-builtin",
       "title": "Junior SOC Analyst Internship",
       "company": "EncryptEdge Labs",
@@ -2864,6 +2954,47 @@
       "timesSeen": 1
     },
     {
+      "id": "synapsify-it-support-engineer-dubai-firsthire",
+      "title": "IT Support Engineer / IT Help Desk Technician / IT Administrator",
+      "company": "Synapsify",
+      "location": "Dubai",
+      "country": "United Arab Emirates",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "FirstHire via LinkedIn",
+      "applyUrl": "https://getfirsthire.com/jobs/it-support-engineer-it-help-desk-technician-it-administrator-synapsify-dubai-520b1c68bbd7676bdd40df712937379bbe63c7506f11591a39ffc91e28d41d76",
+      "postedDate": "2026-12-14",
+      "discoveredAt": "2026-12-16T03:59:00.501Z",
+      "experience": "Fresher to 1 year",
+      "requirements": [
+        "Diploma or bachelor's in IT/CS preferred",
+        "Hardware, OS and networking fundamentals",
+        "Windows and Microsoft 365 preferred",
+        "Troubleshooting and communication skills"
+      ],
+      "description": "On-site Dubai IT support: hardware/software/network troubleshooting, help desk requests, installs, user accounts, inventory and basic security checks. Open to freshers up to 1 year.",
+      "matchScore": 76,
+      "matchReasons": [
+        "Freshers explicitly welcome, posted 2026-12-14",
+        "Networking, Windows and security-check overlap",
+        "Arab-country onsite role candidate will relocate for"
+      ],
+      "gaps": [
+        "Aggregator page; apply link goes to LinkedIn, verify employer before sharing documents",
+        "No visa/relocation stated; needs reasonable joining period to relocate from Egypt"
+      ],
+      "coverLetter": "Dear Synapsify hiring team, I am applying for the IT Support Engineer / IT Help Desk Technician role in Dubai. I am a fresh cybersecurity graduate of Arab Open University (June 2026), currently based in Cairo, Egypt, and I am fully willing to relocate to the UAE for this opportunity, joining after a reasonable notice and travel period. My training covers Windows and Active Directory, Linux, TCP/IP, DNS, routing and switching, and firewall fundamentals, supported by CCNA, CEH, HCIA-Security and Microsoft Student SOC foundations. In hands-on labs I have handled structured ticketing, user-account and access tasks, connectivity troubleshooting and clear escalation notes, which fits your mix of help desk requests, device set-up, printer and network diagnosis, inventory records and basic security checks. I am organised, customer-focused and comfortable explaining technical steps in Arabic and English. Although my primary track is security operations, I value strong IT support foundations and would bring a security-aware approach to account management, updates and documentation at Synapsify. I would be grateful for an interview to discuss how I can contribute from day one while continuing to develop. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "synapsify|it support engineer it help desk technician it administrator|united arab emirates",
+      "firstSeenAt": "2026-12-16T03:59:00.501Z",
+      "lastSeenAt": "2026-12-16T03:59:00.501Z",
+      "timesSeen": 1
+    },
+    {
       "id": "flagship-fintech-cyber-grc-associate-cairo-tanqeeb",
       "title": "Cyber GRC Associate",
       "company": "Flagship Fintech",
@@ -2903,6 +3034,47 @@
       "fingerprint": "flagship fintech|cyber grc associate|egypt",
       "firstSeenAt": "2026-12-15T01:58:45.903Z",
       "lastSeenAt": "2026-12-15T01:58:45.903Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "deloitte-it-helpdesk-engineer-associate-abu-dhabi-gulftalent",
+      "title": "Information Technology | IT HelpDesk Engineer | Associate",
+      "company": "Deloitte & Touche (M.E.)",
+      "location": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/uae/jobs/information-technology-it-helpdesk-engineer-associate-365479",
+      "postedDate": "2026-12-03",
+      "discoveredAt": "2026-12-16T03:59:00.501Z",
+      "experience": "Previous helpdesk experience advantageous",
+      "requirements": [
+        "Bachelor's in CS/IS/engineering/business or equivalent",
+        "Previous helpdesk experience advantageous",
+        "Microsoft technologies and Cisco network understanding",
+        "Customer service and multitasking"
+      ],
+      "description": "Abu Dhabi full-time IT Helpdesk Engineer Associate: first/second level end-user support, SLA adherence, network housekeeping, deploying PCs/laptops/software/peripherals. Any nationality.",
+      "matchScore": 75,
+      "matchReasons": [
+        "Associate level, any nationality, Abu Dhabi",
+        "Microsoft/Cisco networking overlap with CCNA and Windows/AD training",
+        "Candidate willing to relocate from Egypt"
+      ],
+      "gaps": [
+        "Listing date from aggregator 2026-12-03, outside 3-day window but newly discovered",
+        "No visa/relocation stated; needs reasonable joining period"
+      ],
+      "coverLetter": "Dear Deloitte & Touche (M.E.) hiring team, I am applying for the IT Helpdesk Engineer Associate role in Abu Dhabi. I am a fresh cybersecurity graduate of Arab Open University (June 2026), based in Cairo, Egypt, and I am fully willing to relocate to the UAE, joining after a reasonable notice and travel period. My background includes Windows and Active Directory, Linux, TCP/IP and DNS, routing and switching, and structured incident ticketing and escalation from SOC labs. I hold CCNA, which supports the Cisco networking understanding you seek, alongside CEH, HCIA-Security and Microsoft Student SOC foundations. I am comfortable providing first-line end-user support, deploying laptops and peripherals, keeping records accurate, working to SLAs and escalating issues clearly within the team. My DEPI incident-response training strengthened my documentation, prioritisation and calm problem-solving under pressure. I communicate professionally in Arabic and English and I value the courteous, patient service Deloitte expects from its internal IT team. I would welcome the opportunity to contribute to your Abu Dhabi office while developing within a leading professional services firm. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "deloitte touche m e|information technology it helpdesk engineer associate|united arab emirates",
+      "firstSeenAt": "2026-12-16T03:59:00.501Z",
+      "lastSeenAt": "2026-12-16T03:59:00.501Z",
       "timesSeen": 1
     },
     {
@@ -3381,6 +3553,46 @@
       "fingerprint": "pwc|etic cybersecurity ethical hacking associate|egypt",
       "firstSeenAt": "2026-12-16T00:02:20.321Z",
       "lastSeenAt": "2026-12-16T00:02:20.321Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "worley-junior-site-it-support-turaif-drjobpro",
+      "title": "Junior Site IT Support",
+      "company": "Worley",
+      "location": "Turaif",
+      "country": "Saudi Arabia",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "DrJobPro",
+      "applyUrl": "https://www.drjobpro.com/saudi-arabia/jobs/junior-site-it-support-turaif-worley-MXJMFC2H03VHLDE",
+      "postedDate": "2026-12-11",
+      "discoveredAt": "2026-12-16T03:59:00.501Z",
+      "experience": "Junior",
+      "requirements": [
+        "Diploma or degree in IT/CS or equivalent",
+        "Windows OS, Microsoft Office, networking fundamentals",
+        "Problem-solving and communication skills"
+      ],
+      "description": "First-level support for desktops, laptops, printers and mobile devices in Turaif; troubleshoot hardware/software/network, install systems, assist inventory and documentation.",
+      "matchScore": 74,
+      "matchReasons": [
+        "Explicitly junior role in Saudi Arabia",
+        "Windows/networking fundamentals match candidate stack",
+        "Candidate willing to relocate from Egypt"
+      ],
+      "gaps": [
+        "Posted 2026-12-11, slightly outside 3-day window but newly discovered",
+        "Remote site location Turaif; no visa/relocation stated, needs reasonable joining period"
+      ],
+      "coverLetter": "Dear Worley hiring team, I am applying for the Junior Site IT Support role in Turaif, Saudi Arabia. I am a fresh cybersecurity graduate of Arab Open University (June 2026), based in Cairo, Egypt, and I am fully willing to relocate to Saudi Arabia, joining after a reasonable notice and travel period. My background includes Windows and Active Directory, Linux, TCP/IP and DNS, routing and switching, and structured support ticketing from SOC and IT labs. I hold CCNA alongside CEH, HCIA-Security and Microsoft Student SOC foundations, which give me a solid base in networking fundamentals, Microsoft Office environments and security-aware troubleshooting. I am comfortable providing first-level support for desktops, laptops, printers and mobile devices, installing and configuring systems, keeping asset and inventory records accurate, and escalating unresolved issues with clear documentation. Working independently on a site while staying connected to a wider IT team suits my organised, service-focused approach, and I communicate clearly in Arabic and English. I would welcome the opportunity to support Worley's project teams in Turaif and to grow my IT operations skills within a global engineering organisation. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "worley|junior it support|saudi arabia",
+      "firstSeenAt": "2026-12-16T03:59:00.501Z",
+      "lastSeenAt": "2026-12-16T03:59:00.501Z",
       "timesSeen": 1
     },
     {
@@ -4158,6 +4370,49 @@
       "fingerprint": "pwc|etic cybersecurity risk assurance associate|egypt",
       "firstSeenAt": "2026-12-16T00:02:20.321Z",
       "lastSeenAt": "2026-12-16T00:02:20.321Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "four-junior-it-office-services-dubai-talentin",
+      "title": "Junior IT and Office Services Assistant",
+      "company": "Four",
+      "location": "Dubai",
+      "country": "United Arab Emirates",
+      "workplaceType": "onsite",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "TalentIn",
+      "applyUrl": "https://ae.talentin.com/job-56154186413?source=1",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T03:59:00.501Z",
+      "experience": "Entry level to 1 year",
+      "requirements": [
+        "Relevant IT qualification or equivalent",
+        "End-user tech, workplace apps, Windows/macOS",
+        "Microsoft 365/SharePoint/Teams exposure useful",
+        "Arabic spoken/written useful",
+        "Up to 1 year relevant experience"
+      ],
+      "description": "Dubai office-based junior IT support for MENA/global colleagues: first contact for incidents, helpdesk records, devices/accounts, meeting-room tech, joiner/leaver and asset support; travel to Abu Dhabi/Riyadh as required.",
+      "matchScore": 72,
+      "matchReasons": [
+        "Entry-level to 1 year, Arabic valued",
+        "Helpdesk, accounts, devices and documentation overlap",
+        "Arab-country role candidate will relocate for"
+      ],
+      "gaps": [
+        "Aggregator listing with mixed Sharjah/Dubai metadata; verify employer and location",
+        "Office-admin component beyond pure IT",
+        "No visa/relocation stated; needs reasonable joining period"
+      ],
+      "coverLetter": "Dear Four hiring team, I am applying for the Junior IT and Office Services Assistant role based in Dubai. I am a fresh cybersecurity graduate of Arab Open University (June 2026), currently based in Cairo, Egypt, and I am fully willing to relocate to the UAE, joining after a reasonable notice and travel period. My training spans Windows and Active Directory, Linux, TCP/IP and DNS, routing and switching, and structured ticketing and documentation from SOC labs using TheHive. I hold CCNA, CEH, HCIA-Security and Microsoft Student SOC foundations. That experience fits your first-point-of-contact work: logging incidents accurately, supporting devices, workplace applications and user accounts, helping with joiner and leaver set-up, maintaining asset records, and escalating network or security matters appropriately. I am organised, discreet with confidential information, and communicate patiently in Arabic and English. I also understand the value of clear procedures, knowledge articles and reliable follow-through in a role that blends IT support with office coordination across MENA locations. I would welcome an interview to discuss how I can support your Dubai and regional teams. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "AED 67,000-100,000 per year",
+      "status": "new",
+      "fingerprint": "four|junior it office services assistant|united arab emirates",
+      "firstSeenAt": "2026-12-16T03:59:00.501Z",
+      "lastSeenAt": "2026-12-16T03:59:00.501Z",
       "timesSeen": 1
     },
     {
