@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-16T03:59:07.536Z",
-  "sweep_id": "sweep-2026-12-16T03-55-20-654Z",
-  "total_count": 121,
+  "updated_at": "2026-12-16T06:27:50.574Z",
+  "sweep_id": "sweep-2026-12-16T06-26-44-723Z",
+  "total_count": 124,
   "jobs": [
+    {
+      "id": "supabase-secops-engineer-remotive-raw",
+      "title": "SecOps Engineer",
+      "company": "Supabase",
+      "location": "Remote - listing says anywhere in the world, but a mirrored application-form summary lists APAC countries only; Egypt eligibility unconfirmed",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote/jobs/all-others/secops-engineer-6908511",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-14",
+      "discoveredAt": "2026-12-16T06:27:45.832Z",
+      "snippet": "Entry-level Product Security SecOps role: first responder for security alerts, triage/escalation, customer security inbox, Tier 1 IT/SSO/MDM. Prior technical support, IT helpdesk or junior SOC experience. Remotive says work from anywhere/hire globally, but follow-the-sun slots are NZ/Australia, Sri Lanka and US Eastern and another mirror lists 16 APAC countries, so verify Egypt eligibility on the application form before applying."
+    },
+    {
+      "id": "commerce-grc-analyst-i-remoteglide-raw",
+      "title": "Security Governance Risk & Compliance Analyst I",
+      "company": "Commerce (BigCommerce parent)",
+      "location": "Remote - country eligibility not stated on opened page",
+      "source": "RemoteGlide",
+      "url": "https://remoteglide.online/remote-jobs/security-governance-risk-compliance-analyst-i-5",
+      "roleTrack": "grc-infosec",
+      "postedDate": "2026-12-14",
+      "discoveredAt": "2026-12-16T06:27:45.832Z",
+      "snippet": "Early-career GRC Analyst I, 0-2 years (internships count): third-party risk questionnaires, vendor register, SOC 2/ISO 27001/PCI-DSS evidence and audit support. Salary $49,729-$73,130 described as a national range and no eligible-country list was shown, so Egypt-based eligibility is unconfirmed."
+    },
+    {
+      "id": "tensorpass-support-specialist-afroremote-raw",
+      "title": "Support Specialist",
+      "company": "TensorPass",
+      "location": "Remote (global team; no country rule stated) - Egypt/Africa eligibility unconfirmed",
+      "source": "AfroRemote / RemoteAfrica boards",
+      "url": "https://www.afroremote.com/jobs/support-specialist-tensorpass-8e8fc4c1.html",
+      "roleTrack": "it-support",
+      "postedDate": "2026-12-14",
+      "discoveredAt": "2026-12-16T06:27:45.832Z",
+      "snippet": "Full-time junior (1-3 years) fully remote support specialist: answer users by email, reproduce bugs, keep help pages current; Arabic/French listed as a plus; equity mentioned, cash salary not stated; closes 2026-12-28. Board flags that Africa eligibility is not confirmed outright - check application form."
+    },
     {
       "id": "orion-technical-support-specialist-rotational-wuzzuf-raw",
       "title": "Technical Support Specialist - Rotational Shifts",

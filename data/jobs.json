@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T03:59:07.536Z",
+  "lastUpdated": "2026-12-16T06:27:50.574Z",
   "runSummary": {
     "totalJobs": 137,
     "newAddedToday": 19,
@@ -455,9 +455,12 @@
       "Bayt IT Support",
       "GulfTalent IT Support",
       "NOC search",
-      "GRC search"
+      "GRC search",
+      "LinkedIn Egypt/Arab",
+      "EU Remote Jobs / EMEA boards",
+      "RemoteAfrica / AfroRemote"
     ],
-    "notes": "Rotation: Egypt & Arab job portals (deep) after fast Egypt/Arab SOC L1 check. NEW discoveries first: 6 verified, all it-support track as no new eligible SOC L1 was found this cycle — Hikma Pharmaceuticals Information Technology Help Desk, Badr City Cairo, Egypt, onsite/unspecified mode, 1-2y; Synapsify IT Support Engineer/Help Desk, Dubai UAE, onsite, fresher-1y, posted 2026-12-14; Worley Junior Site IT Support, Turaif Saudi Arabia, junior, posted 2026-12-11; Four Junior IT and Office Services Assistant, Dubai UAE, onsite, up to 1y; Stark Technology IT Support Internship, Cairo/Alexandria Egypt, onsite internship; Deloitte & Touche (M.E.) IT Helpdesk Engineer Associate, Abu Dhabi UAE, full-time. Plus 2 raw hits (Orion/Wuzzuf, MTS LinkedIn). Duplicates skipped as previously tracked: Fixed Solutions, Al Ahly Momkn, TIS, MedNet, MigrationIT, Premier, IBM, ZainTech, IT-Security C&T, STC Tier1, SITA Amman, Henkel, RATP GRC, PwC ETIC, La Poire, Chalhoub, Telecommunicate, CXperts, Concentrix, Engineering Tracks, Arrow, Qsource, Jari and others (~35 re-encounters). Excluded: senior/L2/L3/lead/manager and 3+yr roles (Corvit L1 3-4y Doha, DTS 3+y, Orange L2/L3, NexTech Abu Dhabi mandatory 4G/5G RAN + immediate UAE joining, Money Fellows GIU-only intern, ICRC Jordanian-nationals-only, Saudi/UAE-national-only roles). Blocked: none hard-blocked; several portals only returned aggregator snippets via search."
+    "notes": "Rotation group: Global remote boards (Egypt-eligible only), after fast Egypt/Arab SOC L1 core check. NEW discoveries: 0 verified, 3 raw hits - Supabase SecOps Engineer (Remote, posted 2026-12-14, Egypt eligibility conflicting/unconfirmed), Commerce Security GRC Analyst I (Remote, 2026-12-14, country eligibility unstated), TensorPass Support Specialist (Remote global, 2026-12-14, Africa eligibility unconfirmed, closes 2026-12-28). No fully verified Egypt-eligible worldwide/EMEA/Africa junior SOC role was found in the last 3 days; most fresh remote SOC postings were USA-only/citizenship, EU-country-restricted, Tier 2/3, senior or 3+ years and were excluded. Duplicates skipped as previously tracked (approx. 12): Al Ahly Momkn, TIS L1, IBM Middle East Tier 1, ZainTech Tier 1, IT-Security C&T L1, Premier Services Maadi, Cyber Force Level I, DGE Trading Junior SOC, Owens & Minor Junior SOC, AltoVita InfoSec, Chainguard GRC EMEA, Alpaca Cyber/AI Risk. Nothing was blocked outright; Arc.dev returned profile pages rather than vacancies."
   },
   "jobs": [
     {
