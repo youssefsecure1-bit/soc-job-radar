@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-16T10:51:51.823Z",
-  "sweep_id": "sweep-2026-12-16T10-28-31-445Z",
-  "total_count": 128,
+  "updated_at": "2026-12-16T15:00:46.863Z",
+  "sweep_id": "sweep-2026-12-16T14-57-09-348Z",
+  "total_count": 133,
   "jobs": [
+    {
+      "id": "sirar-stc-soc-analyst-specialist-l1-qureos-raw",
+      "title": "SOC Analyst/Specialist - L1",
+      "company": "sirar by stc",
+      "location": "Not stated on page",
+      "source": "Qureos",
+      "url": "https://app.qureos.com/jobs/soc-analystspecialist-l1-1761388826348",
+      "roleTrack": "soc-l1",
+      "postedDate": "2025-10-16",
+      "discoveredAt": "2026-12-16T15:00:15.512Z",
+      "snippet": "MSOC 1st response: monitor/analyse/respond to customer security events, categorise/prioritise/investigate/report alerts via ticketing/email, IoC checks, false-positive resolution, escalate to 2nd level. Bachelor's cybersecurity/CS/IT, CCNA Security/CompTIA/Security+, 0-1 year. Location/workplace not shown; may overlap previously tracked sirar Jeddah L1 role - verify before applying."
+    },
+    {
+      "id": "telecom-egypt-junior-noc-engineer-linkedin-raw",
+      "title": "Junior NOC Engineer",
+      "company": "Telecom Egypt (WE)",
+      "location": "New Cairo / El Shorouk / Badr City area, Egypt",
+      "source": "LinkedIn post",
+      "url": "https://www.linkedin.com/posts/mahmoud-taha-salama_barqsystems-nocengineer-networkingjobs-activity-7529906592901644289-NEqk",
+      "roleTrack": "networking-noc",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T15:00:15.512Z",
+      "snippet": "Via LinkedIn repost: 0-2y networking/telecom, Bachelor's communications/electronics/computer engineering, CCNA required, TCP/IP/OSI/VLAN/subnetting, OSPF/BGP basics, NMS/ticketing, Cisco/Juniper CLI, 24/7 shifts. Strict residence screening (New Cairo/Shorouk/Badr/near New Administrative Capital, National ID address) and CV by email per post - eligibility depends on candidate residence; verify official channel."
+    },
+    {
+      "id": "fixed-solutions-cyber-security-consultant-l1-hirebase-raw",
+      "title": "Cyber Security Consultant L1",
+      "company": "Fixed Solutions",
+      "location": "Cairo, Egypt",
+      "source": "Hirebase",
+      "url": "https://www.hirebase.org/company/fixed-solutions/jobs/cyber-security-consultant-l1-d4ddc1be",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-02",
+      "discoveredAt": "2026-12-16T13:03:31.099Z",
+      "snippet": "Entry-level L1 consultant, Cairo, in-person/full-time, penetration testing and vulnerability assessment (web/network/mobile), findings reports; 0-2 years; OWASP Top 10/ASVS, MITRE ATT&CK. Raw: aggregator page only, no direct employer apply URL verified; posted 2026-12-02 outside 3-day window."
+    },
+    {
+      "id": "help-ag-cyber-automation-intern-dubai-talentmate-raw",
+      "title": "Cyber Automation Intern",
+      "company": "Help AG",
+      "location": "Dubai, United Arab Emirates",
+      "source": "Talentmate",
+      "url": "https://www.talentmate.com/jobs/uae/dubai/cyber-automation-intern/2607-4682-90",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T13:03:31.099Z",
+      "snippet": "Managed Security Services cyber-automation/SOAR intern: FortiSOAR, Python, AI/ML models and APIs; CS/IS/AI degree, Python/ML familiarity. Raw: no posted date, workplace mode, duration, nationality restriction or direct employer apply route shown."
+    },
+    {
+      "id": "fortinet-systems-engineer-riyadh-linkedin-raw",
+      "title": "Systems Engineer - Riyadh (KSA)",
+      "company": "Fortinet",
+      "location": "Riyadh, Saudi Arabia",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/systems-engineer-riyadh-ksa-at-fortinet-4496742893",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T13:03:31.099Z",
+      "snippet": "Search snippet: Fortinet Riyadh, entry level, full-time, computer/network security, ~11 days old. Raw/caution: opened page stripped description/requirements, years unverified; comparable Fortinet SecOps Systems Engineer roles require 5+ years — verify before applying."
+    },
     {
       "id": "world-business-lenders-cyber-security-analyst-remote-sponsorapply-raw",
       "title": "Cyber Security Analyst",
