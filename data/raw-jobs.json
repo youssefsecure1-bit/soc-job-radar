@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-16T09:30:26.567Z",
-  "sweep_id": "sweep-2026-12-16T08-25-51-445Z",
-  "total_count": 126,
+  "updated_at": "2026-12-16T10:51:51.823Z",
+  "sweep_id": "sweep-2026-12-16T10-28-31-445Z",
+  "total_count": 128,
   "jobs": [
+    {
+      "id": "world-business-lenders-cyber-security-analyst-remote-sponsorapply-raw",
+      "title": "Cyber Security Analyst",
+      "company": "World Business Lenders",
+      "location": "Remote, multinational workforce, U.S. Eastern hours; Egypt eligibility not explicit",
+      "source": "SponsorApply / Himalayas",
+      "url": "https://sponsorapply.com/remote-work/job/a854da2cca61/cyber-security-analyst-world-business-lenders",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-16T10:30:56.446Z",
+      "snippet": "Entry-level, prior professional experience not required. Monitor alerts/logs, incident response support, vuln scans, endpoint/email/identity controls. Preferred Defender/Sentinel/Entra, SIEM. Fully remote, 9-6 Eastern. Confirm Egypt-based eligibility before applying."
+    },
+    {
+      "id": "lee-enterprises-junior-grc-analyst-remotenex-raw",
+      "title": "Junior Governance, Risk & Compliance Analyst",
+      "company": "Lee Enterprises",
+      "location": "Remote, country eligibility not stated",
+      "source": "RemoteNex",
+      "url": "https://remotenex.us/remote-jobs/junior-governance-risk-compliance-analyst-5",
+      "roleTrack": "grc-infosec",
+      "postedDate": "2026-12-12",
+      "discoveredAt": "2026-12-16T10:30:56.446Z",
+      "snippet": "Part-time developmental Junior GRC Analyst, internship/academic experience welcome, possible full-time after 90-day review. Egypt eligibility unconfirmed."
+    },
     {
       "id": "nextech-soc-analyst-l1-abu-dhabi-qureos-raw",
       "title": "SOC Analyst L1 - Private 5G SOC",

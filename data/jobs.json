@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T09:30:26.567Z",
+  "lastUpdated": "2026-12-16T10:51:51.823Z",
   "runSummary": {
-    "totalJobs": 140,
-    "newAddedToday": 22,
+    "totalJobs": 141,
+    "newAddedToday": 23,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -464,9 +464,12 @@
       "Arabic portals",
       "Sabbar/Jadarat",
       "Naukrigulf Egypt",
-      "Arabic TanQeeb/Naukrigulf"
+      "Arabic TanQeeb/Naukrigulf",
+      "Wuzzuf / Egypt intern (fast core)",
+      "LinkedIn / Arab SOC (fast core)",
+      "Dynamite Jobs / SkipTheDrive / EU Remote Jobs"
     ],
-    "notes": "Rotation: Egypt & Arab job portals. NEW discoveries first: 3 verified + 2 raw. Verified: Stark Technology IT Technical Support Engineer (L1), Cairo/Alexandria, Egypt, onsite, 0-1yr fresh grads; Circlys SOC Analyst, Riyadh Saudi Arabia, onsite, 2yrs; Giza Systems EG L1 SOC Analyst, Riyadh Saudi Arabia, workplace unspecified, 1-2yrs entry (Saudi residence/nationality preferred - flagged). Raw: NexTech SOC Analyst L1 Abu Dhabi (mandatory 4G/5G RAN, immediate UAE joiner) and iConnect Junior Penetration Tester Dubai (immediate, UAE-based). Duplicates skipped as previously tracked: Al Ahly Momkn, TIS, MedNet, IBM Riyadh, ZainTech, IT-Security C&T, Al Futtaim, Reach Abu Dhabi, Talentmate/TalentIn Dubai, MTS Jr Info Sec, La Poire Wuzzuf, Synapsify, Orange L1, MigrationIT, Fixed Solutions, ABA, STC Tier1, NextEra, Chalhoub, TaskUs and others (~25). Excluded senior/L2/L3/3+yr and nationals-only (ICRC Jordan, Emirati/Saudi-national roles, Money Fellows GIU-only). Blocked/empty: Forasna no results, Shaghalni/Jobzella/Careerjet/Sabbar/Jadarat/Mihnati no direct eligible listings via search."
+    "notes": "Rotation: Global remote boards (Egypt-eligible only) after fast Egypt/Arab SOC L1 check. NEW discoveries first: 1 verified - Parlex Security / GRC Intern, Cairo Egypt, hybrid/onsite listed, paid 3-6 months (older Aug listing still open, confirm). 2 raw unverified - World Business Lenders Cyber Security Analyst remote (entry-level, multinational fully remote, Eastern hours; Egypt eligibility not explicit) and Lee Enterprises Junior GRC Analyst remote part-time (eligibility unconfirmed). Duplicates skipped as previously tracked: Al Ahly Momkn, TIS, MedNet, IBM Riyadh, Supabase SecOps, Owens & Minor, DGE Trading, Alignerr, Remote Writer/Remote Chat variants, Chainguard/Commerce GRC, NextEra, Metax Qatar and others (~25). Excluded US-only/clearance, EU-permit, India/LATAM/Philippines/Romania-restricted, senior/L2/L3/3+yr roles; Money Fellows GIU-only ineligible. No new Egypt/Arab SOC L1 in window."
   },
   "jobs": [
     {
@@ -3645,6 +3648,51 @@
       "fingerprint": "worley|junior it support|saudi arabia",
       "firstSeenAt": "2026-12-16T03:59:00.501Z",
       "lastSeenAt": "2026-12-16T03:59:00.501Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "parlex-security-grc-intern-cairo-careers",
+      "title": "Security / GRC Intern",
+      "company": "Parlex",
+      "location": "Cairo",
+      "country": "Egypt",
+      "workplaceType": "hybrid",
+      "seniority": "internship",
+      "roleTrack": "grc-infosec",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "Parlex careers",
+      "applyUrl": "https://parlex.ai/careers/intern-security-grc",
+      "postedDate": "2026-08-03",
+      "discoveredAt": "2026-12-16T10:30:56.446Z",
+      "experience": "Currently studying or recently finished related field",
+      "requirements": [
+        "Recently finished security/IT/CS/information systems or related",
+        "Careful detail checking dates/versions/environments",
+        "Read standards closely",
+        "Clear English documentation, writing sample",
+        "Discretion with access lists/findings",
+        "Nice: hands-on security, ticketing tool, Arabic+English"
+      ],
+      "description": "Paid 3-6 month Cairo internship on PCI-DSS and SOC 2 readiness: collect/file control evidence, chase owners, track vulnerabilities, write runbooks, draft security questionnaire answers, maintain asset/access/third-party registers. Page lists On-site in header and hybrid working from Cairo office in benefits.",
+      "matchScore": 74,
+      "matchReasons": [
+        "Cairo Egypt eligible, recent graduate explicitly accepted",
+        "ISO 27001/GRC fundamentals, CEH and SOC labs align with evidence/vuln tracking",
+        "TheHive ticketing, log analysis and documentation from SOC projects",
+        "Arabic and English"
+      ],
+      "gaps": [
+        "Listing published 2026-08-03, outside 3-day window; confirm still open before applying",
+        "PCI-DSS/SOC 2 depth not in profile; ISO 27001 is adjacent",
+        "Header says on-site, benefits say hybrid - confirm pattern"
+      ],
+      "coverLetter": "Dear Parlex Security and Compliance team, I am applying for the Security / GRC Intern role in Cairo. I am a fresh cybersecurity graduate from Arab Open University (June 2026) based in Cairo, with CEH, CBTP, CTIGA, CNSP, HCIA-Security and CCNA training, plus DEPI incident response and Microsoft Student SOC foundations. My hands-on work has centred on evidence-led security operations: triaging alerts in Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, documenting investigations in TheHive, enriching findings with MISP and MITRE ATT&CK, and completing all fifteen SANS SEC450 Cyber Dojo chapters, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project. That habit of checking that a log, screenshot or finding actually answers the question asked is exactly what I would bring to collecting PCI-DSS and SOC 2 control evidence, tracking vulnerabilities to verified remediation, and maintaining asset and access registers. I also have ISO 27001 and GRC fundamentals, Linux and Windows/Active Directory experience, and I write clear English documentation alongside Arabic. I would welcome the chance to take one control area from scattered evidence to audit-ready under your lead, and to produce runbooks the next collection round can follow without rework. Thank you for your consideration. Yousef Mohamed Abdelaziz Elewa",
+      "salary": "Paid internship (amount not stated)",
+      "status": "new",
+      "fingerprint": "parlex|security grc intern|egypt",
+      "firstSeenAt": "2026-12-16T10:30:56.446Z",
+      "lastSeenAt": "2026-12-16T10:30:56.446Z",
       "timesSeen": 1
     },
     {

@@ -1,7 +1,202 @@
 {
-  "lastUpdated": "2026-12-16T09:30:26.567Z",
+  "lastUpdated": "2026-12-16T10:51:51.823Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-16T10-28-31-445Z",
+      "startedAt": "2026-12-16T10:28:31.476Z",
+      "finishedAt": "2026-12-16T10:30:56.446Z",
+      "windowDays": 3,
+      "newVerified": 1,
+      "newRaw": 2,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "global-remote-boards",
+      "notes": "Rotation: Global remote boards (Egypt-eligible only) after fast Egypt/Arab SOC L1 check. NEW discoveries first: 1 verified - Parlex Security / GRC Intern, Cairo Egypt, hybrid/onsite listed, paid 3-6 months (older Aug listing still open, confirm). 2 raw unverified - World Business Lenders Cyber Security Analyst remote (entry-level, multinational fully remote, Eastern hours; Egypt eligibility not explicit) and Lee Enterprises Junior GRC Analyst remote part-time (eligibility unconfirmed). Duplicates skipped as previously tracked: Al Ahly Momkn, TIS, MedNet, IBM Riyadh, Supabase SecOps, Owens & Minor, DGE Trading, Alignerr, Remote Writer/Remote Chat variants, Chainguard/Commerce GRC, NextEra, Metax Qatar and others (~25). Excluded US-only/clearance, EU-permit, India/LATAM/Philippines/Romania-restricted, senior/L2/L3/3+yr roles; Money Fellows GIU-only ineligible. No new Egypt/Arab SOC L1 in window.",
+      "githubStatus": "Pending GitHub sync after save; exportData then push data/*.json to main.",
+      "sources": [
+        {
+          "source": "Bayt Egypt SOC (fast core)",
+          "method": "search",
+          "urlOrQuery": "SOC analyst L1 junior Egypt December 2026 Wuzzuf Bayt LinkedIn",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 20,
+          "eligibleFound": 0,
+          "notes": "Al Ahly Momkn, TIS, MedNet duplicates; Money Fellows GIU-only ineligible; Bayzat 3+yr excluded."
+        },
+        {
+          "source": "Wuzzuf / Egypt intern (fast core)",
+          "method": "search",
+          "urlOrQuery": "Wuzzuf SOC analyst cybersecurity intern Cairo December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "Parlex Security/GRC Intern Cairo found and verified on careers page; MTS duplicate."
+        },
+        {
+          "source": "LinkedIn / Arab SOC (fast core)",
+          "method": "search",
+          "urlOrQuery": "\"SOC Analyst\" Riyadh Dubai Doha junior December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 13,
+          "eligibleFound": 0,
+          "notes": "IBM, Metax, Qatar SOC duplicates; Emirati-only, L2/L3 excluded."
+        },
+        {
+          "source": "GulfTalent/Naukrigulf (fast core)",
+          "method": "search",
+          "urlOrQuery": "SOC analyst Saudi UAE Qatar junior GulfTalent Naukrigulf; site:gulftalent.com SOC analyst",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 25,
+          "eligibleFound": 0,
+          "notes": "Mostly L2/L3/senior/3+yr or known IBM/ZainTech/NextEra."
+        },
+        {
+          "source": "Wellfound",
+          "method": "search",
+          "urlOrQuery": "junior SOC analyst remote worldwide Wellfound; site:wellfound.com cybersecurity analyst junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 18,
+          "eligibleFound": 0,
+          "notes": "DGE duplicate EU-timezone; others US clearance/senior."
+        },
+        {
+          "source": "Remote OK",
+          "method": "search",
+          "urlOrQuery": "site:remoteok.com security analyst SOC junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Senior/manager/US-only; expired cyber support."
+        },
+        {
+          "source": "We Work Remotely",
+          "method": "search",
+          "urlOrQuery": "site:weworkremotely.com security analyst junior remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Principal/staff/lead/3+yr/US roles only."
+        },
+        {
+          "source": "Remotive",
+          "method": "search",
+          "urlOrQuery": "security analyst junior remote Remotive; site:remotive.com junior security analyst worldwide",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 20,
+          "eligibleFound": 0,
+          "notes": "Supabase duplicate; Dunhill/ASM/Opentello/Antigen US-only clearance."
+        },
+        {
+          "source": "Himalayas",
+          "method": "search",
+          "urlOrQuery": "site:himalayas.app junior SOC security analyst remote December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 1,
+          "notes": "WBL via Himalayas/SponsorApply raw; Owens India, Venon LATAM, Treantly Philippines, AMS UK excluded."
+        },
+        {
+          "source": "Working Nomads",
+          "method": "search",
+          "urlOrQuery": "site:workingnomads.com cybersecurity analyst junior remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "USA/Romania-restricted, staff/principal/L2."
+        },
+        {
+          "source": "Jobspresso",
+          "method": "search",
+          "urlOrQuery": "site:jobspresso.co security analyst SOC remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Australia/US/Canada restricted or senior/lead; AI Digital worldwide but Nov and proven experience."
+        },
+        {
+          "source": "Remote.co / FlexJobs",
+          "method": "search",
+          "urlOrQuery": "\"IT support\" junior remote worldwide Egypt FlexJobs Remote.co",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Remote Writer/Remote Chat variants duplicates/spam-like; MSM gov help desk eligibility unclear."
+        },
+        {
+          "source": "Arc.dev",
+          "method": "search",
+          "urlOrQuery": "site:arc.dev security analyst SOC junior remote",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Principal/senior developer roles, no junior SOC."
+        },
+        {
+          "source": "Dynamite Jobs / SkipTheDrive / EU Remote Jobs",
+          "method": "search",
+          "urlOrQuery": "Dynamite Jobs SkipTheDrive EU Remote Jobs cybersecurity analyst junior",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 7,
+          "eligibleFound": 0,
+          "notes": "ION EU work permit/Italy, Eurofins Romania, hybrid EU roles excluded."
+        },
+        {
+          "source": "RemoteAfrica / Africa boards",
+          "method": "search",
+          "urlOrQuery": "RemoteAfrica Africa remote cybersecurity SOC analyst junior Egypt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Agile Defense Tier 2 excluded; Odyssey/Fixed duplicates; 3-5yr junior excluded."
+        },
+        {
+          "source": "Global remote Egypt-eligible web",
+          "method": "search",
+          "urlOrQuery": "\"SOC Analyst\" remote worldwide Egypt eligible; \"security operations analyst\" entry level remote worldwide",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 20,
+          "eligibleFound": 0,
+          "notes": "Tether 3+yr, Alignerr duplicates, Neovera Reston US, XOR US citizenship."
+        },
+        {
+          "source": "Remote GRC EMEA",
+          "method": "search",
+          "urlOrQuery": "\"GRC analyst\" junior remote worldwide EMEA December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 1,
+          "notes": "Lee Enterprises raw; Chainguard/Commerce/RemoteNex duplicates."
+        },
+        {
+          "source": "GitHub repo dedupe",
+          "method": "browser",
+          "urlOrQuery": "https://raw.githubusercontent.com/youssefsecure1-bit/soc-job-radar/main/data/jobs.json",
+          "status": "ok",
+          "httpStatus": 200,
+          "itemsScanned": 137,
+          "eligibleFound": 0,
+          "notes": "Checked repo jobs.json lastUpdated 2026-12-16; known ids/URLs/fingerprints skipped."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-16T08-25-51-445Z",
       "startedAt": "2026-12-16T08:25:51.463Z",
