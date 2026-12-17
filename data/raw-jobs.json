@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-17T08:41:47.170Z",
-  "sweep_id": "sweep-2026-12-17T08-25-51-435Z",
-  "total_count": 151,
+  "updated_at": "2026-12-17T11:30:07.379Z",
+  "sweep_id": "sweep-2026-12-17T10-28-31-343Z",
+  "total_count": 155,
   "jobs": [
+    {
+      "id": "mutual-of-omaha-mortgage-jr-security-operations-analyst-workpivot-raw",
+      "title": "Jr. Security Operations Analyst: Entry Level, Full Time (Remote)",
+      "company": "Mutual of Omaha Mortgage",
+      "location": "Remote, country eligibility not stated on page",
+      "source": "WorkPivot",
+      "url": "https://workpivot.online/remote-jobs/jr-security-operations-analyst-entry-level-full-time-remote-4",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-17",
+      "discoveredAt": "2026-12-17T10:30:18.648Z",
+      "snippet": "True entry-level Jr SecOps: triage Microsoft Defender alerts, phishing/SOC escalations, threat hunting, vulnerability management. Little/no prior cyber experience expected. $62k-$75k. US benefits listed; Egypt eligibility unconfirmed - verify before applying."
+    },
+    {
+      "id": "pycs-associate-security-analyst-nairobi-wehireafricans-raw",
+      "title": "Associate Security Analyst",
+      "company": "pycs",
+      "location": "Nairobi, Kenya, workplace type not stated",
+      "source": "WeHireAfricans",
+      "url": "https://www.wehireafricans.com/jobs/29787-associate-security-analyst-pycs",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-10",
+      "discoveredAt": "2026-12-17T10:30:18.648Z",
+      "snippet": "Early-career SOC monitoring with Wazuh/ESET/Splunk/Elastic, incident investigation, vulnerability management. 1-2 years SOC/IT/NOC, internships/labs considered. Nairobi listed, remote/Egypt eligibility unconfirmed."
+    },
+    {
+      "id": "versana-junior-grc-analyst-grcanalystjobs-raw",
+      "title": "Junior GRC Analyst",
+      "company": "Versana",
+      "location": "Location/workplace not stated on page",
+      "source": "GRC Analyst Jobs",
+      "url": "https://grcanalystjobs.com/jobs/junior-grc-analyst",
+      "roleTrack": "grc-infosec",
+      "postedDate": "2026-12-09",
+      "discoveredAt": "2026-12-17T10:30:18.648Z",
+      "snippet": "Early-career GRC: due diligence questionnaires, SOC 2 audit evidence, policies/controls. 0-4 years, no prior GRC required. $80k-$130k. Country eligibility unconfirmed."
+    },
+    {
+      "id": "hostpapa-it-support-analyst-remotive-raw",
+      "title": "IT Support Analyst",
+      "company": "HostPapa",
+      "location": "Remote worldwide",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote/jobs/information-technology/it-support-analyst-6785448",
+      "roleTrack": "it-support",
+      "postedDate": "2026-12-02",
+      "discoveredAt": "2026-12-17T10:30:18.648Z",
+      "snippet": "Remotive marks Worldwide. Internal IT support, onboarding/offboarding, hardware/software troubleshooting across countries. Experience level not stated in snippet; older than 3-day window, verify still open."
+    },
     {
       "id": "flojics-it-support-technician-level-1-remote-egypt-bayt-raw",
       "title": "IT Support Technician (Level 1)",

@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T08:41:47.170Z",
+  "lastUpdated": "2026-12-17T11:30:07.379Z",
   "runSummary": {
-    "totalJobs": 163,
-    "newAddedToday": 12,
+    "totalJobs": 164,
+    "newAddedToday": 13,
     "sourcesChecked": [
       "Wuzzuf",
       "Forasna",
@@ -584,9 +584,13 @@
       "Naukrigulf job page",
       "Global remote boards (cross-board)",
       "Arab/Egypt fresh check",
-      "Bayt Egypt IT support fresh"
+      "Bayt Egypt IT support fresh",
+      "LinkedIn (via search)",
+      "EU Remote Jobs / EMEA search",
+      "RemoteAfrica / WeHireAfricans",
+      "Global remote boards - IT support/GRC/NOC"
     ],
-    "notes": "Rotation: Egypt & Arab job portals. NEW discoveries: 1 verified + 1 raw. Verified: Vodafone — Office IT Tech Specialist, Giza, Egypt, onsite, posted 2026-12-15/16, 1-2 years Microsoft systems. Raw: Flojics — IT Support Technician (Level 1), remote Egypt (Bayt listing marked Yesterday; official careers page confirms role/remote, experience details not on opened page). Duplicates previously tracked skipped: Al Ahly Momkn SOC, TIS SOC L1, MedNet Junior Cyber, IBM SOC Tier 1, ZainTech, IT-Security C&T, Henkel Cyber Defense, MTS Jr Info Sec, La Poire/Orion/Egyptian Cosmetics Wuzzuf support, Chalhoub, TaskUs, Accenture Security Transformation, NextEra SOC, STC Tier 1, Alignerr, plus many senior/L2/L3/3+yr and Saudi/UAE-national-only exclusions (Money Fellows GIU-only, Parsons Tamheer Saudi-only, CENSUS UAE-only, Talents Tide Emirati-only). Forasna/Shaghalni/Careerjet searches returned no eligible results; Mihnati/Jobzella returned stale/non-job pages."
+    "notes": "Rotation: Global remote boards (Egypt-eligible only) after fast Egypt/Arab SOC L1 check. NEW discoveries: 1 verified + 4 raw. Top new: Remote Writer Global — IT User Support Specialist, Remote worldwide (US preferred), remote, posted 2026-12-16; raw Mutual of Omaha Mortgage Jr Security Operations Analyst (remote, eligibility unconfirmed, 2026-12-17), pycs Associate Security Analyst Nairobi (workplace unstated), Versana Junior GRC Analyst (location unstated), HostPapa IT Support Analyst worldwide. Duplicates skipped as previously tracked: Al Ahly Momkn, TIS, MedNet, Fixed Solutions, MigrationIT, IBM GulfTalent, ZainTech, DGE Trading, Owens & Minor, Remote Writer Global junior/IT support variants, Remote Chat Global, MSM help desk, Chainguard/Nasuni/NextCISO GRC and others (~18). Most global SOC listings excluded as US-only, EU/Romania/India/LATAM residency, senior/Tier2-3 or 3+ years. No blocked sources; FlexJobs/Arc largely paywalled/candidate pages."
   },
   "jobs": [
     {
@@ -7333,6 +7337,50 @@
       "fingerprint": "naia developments|junior application support engineer|egypt",
       "firstSeenAt": "2026-12-17T03:57:25.053Z",
       "lastSeenAt": "2026-12-17T03:57:25.053Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "remote-writer-global-it-user-support-specialist-remote",
+      "title": "IT User Support Specialist",
+      "company": "Remote Writer Global",
+      "location": "Remote work worldwide (United States preferred)",
+      "country": "Remote worldwide",
+      "workplaceType": "remote",
+      "seniority": "fresh-junior",
+      "roleTrack": "it-support",
+      "geoRegion": "international-remote",
+      "visaRelocation": false,
+      "source": "Remote Writer Global",
+      "applyUrl": "https://www.remotewriterglobal.com/it-user-support-specialist-remote-no-experience-necessary/",
+      "postedDate": "2026-12-16",
+      "discoveredAt": "2026-12-17T10:30:18.648Z",
+      "experience": "No prior experience required; full training provided",
+      "requirements": [
+        "No prior experience required",
+        "Comfort with computer and common office software",
+        "Patient helpful attitude and clear communication",
+        "Organized, follows instructions, confidentiality"
+      ],
+      "description": "Beginner-level remote IT user support: watch support queue, set up/maintain laptops desktops printers, install software, help with email/Office/shared files, keep device records and write guides. Temporary with potential longer-term role. Location stated remote worldwide, US preferred.",
+      "matchScore": 58,
+      "matchReasons": [
+        "Explicitly remote worldwide so Egypt-based work is eligible, US only preferred not required",
+        "Entry-level with training fits fresh graduate",
+        "Windows, Active Directory, Linux, networking and device support background exceeds basic requirements",
+        "Fresh posting 2026-12-16"
+      ],
+      "gaps": [
+        "IT support track, not primary SOC L1",
+        "Temporary contract and pay not disclosed",
+        "US preferred may reduce competitiveness",
+        "Employer detail is thin; verify legitimacy before sharing documents"
+      ],
+      "coverLetter": "Dear Remote Writer Global team,\n\nI am applying for the IT User Support Specialist role because it matches both my technical foundation and my interest in helping users solve everyday technology problems clearly and patiently. I am a fresh Cybersecurity graduate from Arab Open University based in Cairo, Egypt, and the worldwide remote format would allow me to work reliably from Egypt.\n\nMy training covers Windows and Linux systems, Active Directory, TCP/IP, DNS, routing and switching, and structured troubleshooting through hands-on labs. I also hold certifications and training including CEH, CCNA, HCIA-Security and Microsoft Student SOC foundations. That background helps me approach support requests methodically: confirm the symptoms, check accounts, connectivity and device configuration, apply a safe fix, document what was done, and escalate with useful evidence when needed.\n\nI am comfortable supporting laptops, desktops, printers, email and common office tools, keeping accurate device and software records, and writing short step-by-step guides that non-technical users can follow. My SOC lab work has also strengthened my attention to confidentiality, ticket quality and clear written communication.\n\nI would welcome the opportunity to bring a calm, organized and security-aware approach to your support queue and to grow with your remote team.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "Competitive entry-level pay, details on application",
+      "status": "new",
+      "fingerprint": "remote writer global|it user support specialist|remote worldwide",
+      "firstSeenAt": "2026-12-17T10:30:18.648Z",
+      "lastSeenAt": "2026-12-17T10:30:18.648Z",
       "timesSeen": 1
     },
     {

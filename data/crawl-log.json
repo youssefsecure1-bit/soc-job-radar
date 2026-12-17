@@ -1,7 +1,222 @@
 {
-  "lastUpdated": "2026-12-17T08:41:47.170Z",
+  "lastUpdated": "2026-12-17T11:30:07.379Z",
   "retentionDays": 5,
   "runs": [
+    {
+      "id": "sweep-2026-12-17T10-28-31-343Z",
+      "startedAt": "2026-12-17T10:28:31.364Z",
+      "finishedAt": "2026-12-17T10:30:18.648Z",
+      "windowDays": 3,
+      "newVerified": 1,
+      "newRaw": 4,
+      "duplicatesSkipped": 0,
+      "excludedSkipped": 0,
+      "sourceGroup": "global-remote-boards",
+      "notes": "Rotation: Global remote boards (Egypt-eligible only) after fast Egypt/Arab SOC L1 check. NEW discoveries: 1 verified + 4 raw. Top new: Remote Writer Global — IT User Support Specialist, Remote worldwide (US preferred), remote, posted 2026-12-16; raw Mutual of Omaha Mortgage Jr Security Operations Analyst (remote, eligibility unconfirmed, 2026-12-17), pycs Associate Security Analyst Nairobi (workplace unstated), Versana Junior GRC Analyst (location unstated), HostPapa IT Support Analyst worldwide. Duplicates skipped as previously tracked: Al Ahly Momkn, TIS, MedNet, Fixed Solutions, MigrationIT, IBM GulfTalent, ZainTech, DGE Trading, Owens & Minor, Remote Writer Global junior/IT support variants, Remote Chat Global, MSM help desk, Chainguard/Nasuni/NextCISO GRC and others (~18). Most global SOC listings excluded as US-only, EU/Romania/India/LATAM residency, senior/Tier2-3 or 3+ years. No blocked sources; FlexJobs/Arc largely paywalled/candidate pages.",
+      "githubStatus": "FAILED sweep-2026-12-17T06-26-53-577Z: saveSweepResults saved 0 verified/3 raw/20 sources and exportData returned jobs=162 raw=150 runs=47 (superset of repo 146/133/41, no repo ids missing). GitHub push-files to youssefsecure1-bit/soc-job-radar main attempted 3 times; each attempt ended with 'service restarted while it was running' and verification showed no new commit (latest still ca950a238cd5d261022e87b04b5767e92faceb80) and sweep absent from raw data/raw-jobs.json. Staged files kept at ~/workspace/soc-stage/data/*.json for retry.",
+      "sources": [
+        {
+          "source": "Wuzzuf",
+          "method": "search",
+          "urlOrQuery": "site:wuzzuf.net SOC analyst Egypt December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 13,
+          "eligibleFound": 0,
+          "notes": "Fast core: no fresh SOC L1; help-desk hits known/older."
+        },
+        {
+          "source": "Bayt",
+          "method": "search",
+          "urlOrQuery": "site:bayt.com SOC analyst Egypt Saudi UAE junior 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Al Ahly Momkn, TIS, MedNet duplicates previously tracked."
+        },
+        {
+          "source": "LinkedIn (via search)",
+          "method": "search",
+          "urlOrQuery": "\"junior SOC analyst\" OR \"SOC analyst L1\" Cairo Egypt hiring December 2026 LinkedIn",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Cyber Force/Fixed/MigrationIT known; no new Egypt/Arab SOC L1."
+        },
+        {
+          "source": "GulfTalent",
+          "method": "search",
+          "urlOrQuery": "site:gulftalent.com SOC analyst tier 1 junior December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 12,
+          "eligibleFound": 0,
+          "notes": "IBM known; rest senior/Tier2-3/3+ years."
+        },
+        {
+          "source": "Naukrigulf",
+          "method": "search",
+          "urlOrQuery": "site:naukrigulf.com SOC analyst junior Saudi UAE Egypt",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "ZainTech/IT-Security C&T known; rest L2/L3/senior/3+."
+        },
+        {
+          "source": "Wellfound",
+          "method": "search",
+          "urlOrQuery": "site:wellfound.com junior SOC analyst remote December 2026",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "DGE known EU-timezone; others US/senior/3+."
+        },
+        {
+          "source": "Remote OK",
+          "method": "search",
+          "urlOrQuery": "site:remoteok.com SOC analyst security analyst remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 6,
+          "eligibleFound": 0,
+          "notes": "US-only, staff/senior/manager, 3+ years."
+        },
+        {
+          "source": "We Work Remotely",
+          "method": "search",
+          "urlOrQuery": "site:weworkremotely.com security analyst SOC remote job",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Dragos AUS 3+, senior/lead/US roles excluded."
+        },
+        {
+          "source": "Remotive",
+          "method": "search",
+          "urlOrQuery": "site:remotive.com SOC analyst junior security remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Junior SOC roles USA/India/Philippines only, Tier2 excluded."
+        },
+        {
+          "source": "Himalayas",
+          "method": "search",
+          "urlOrQuery": "site:himalayas.app junior SOC analyst remote worldwide",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Owens known India; others US/Philippines/LATAM/Poland/Ukraine."
+        },
+        {
+          "source": "Working Nomads",
+          "method": "search",
+          "urlOrQuery": "site:workingnomads.com security analyst SOC remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Senior/L2/principal, Romania/US/Colombia restrictions."
+        },
+        {
+          "source": "Jobspresso",
+          "method": "search",
+          "urlOrQuery": "site:jobspresso.co security analyst remote SOC",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 0,
+          "notes": "Sophos Threat Analyst 1 Europe/Romania residency; senior/US others."
+        },
+        {
+          "source": "Remote.co",
+          "method": "search",
+          "urlOrQuery": "site:remote.co junior cybersecurity analyst remote",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 11,
+          "eligibleFound": 0,
+          "notes": "Guides/company pages, hybrid US role only."
+        },
+        {
+          "source": "FlexJobs",
+          "method": "search",
+          "urlOrQuery": "site:flexjobs.com SOC analyst security analyst remote entry",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 5,
+          "eligibleFound": 0,
+          "notes": "Peraton US clearance 5y; listings paywalled snippets."
+        },
+        {
+          "source": "Arc.dev",
+          "method": "search",
+          "urlOrQuery": "site:arc.dev remote security analyst cybersecurity junior",
+          "status": "empty",
+          "httpStatus": null,
+          "itemsScanned": 6,
+          "eligibleFound": 0,
+          "notes": "Candidate marketplace pages, no eligible vacancy."
+        },
+        {
+          "source": "Dynamite Jobs",
+          "method": "search",
+          "urlOrQuery": "site:dynamitejobs.com security analyst SOC remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 8,
+          "eligibleFound": 0,
+          "notes": "Huntress SOC Support Remote US Pacific; senior GRC/SecOps."
+        },
+        {
+          "source": "SkipTheDrive",
+          "method": "search",
+          "urlOrQuery": "site:skipthedrive.com cybersecurity analyst SOC remote",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "Tier2/3, principal/senior, US clearance/residency."
+        },
+        {
+          "source": "EU Remote Jobs / EMEA search",
+          "method": "search",
+          "urlOrQuery": "EU remote jobs junior security analyst SOC EMEA",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 10,
+          "eligibleFound": 0,
+          "notes": "ecosio designated EU countries, Eye NL/DE German/Dutch, Sophos Romania."
+        },
+        {
+          "source": "RemoteAfrica / WeHireAfricans",
+          "method": "search",
+          "urlOrQuery": "RemoteAfrica junior cybersecurity SOC analyst remote Africa",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 9,
+          "eligibleFound": 1,
+          "notes": "pycs Associate raw; Tier2 and 3-5y roles excluded."
+        },
+        {
+          "source": "Global remote boards - IT support/GRC/NOC",
+          "method": "search",
+          "urlOrQuery": "\"IT support\" junior remote worldwide Egypt eligible December 2026; junior GRC/NOC variants",
+          "status": "ok",
+          "httpStatus": null,
+          "itemsScanned": 30,
+          "eligibleFound": 4,
+          "notes": "1 verified Remote Writer Global, raw Versana/HostPapa/Mutual; many Remote Writer variants treated duplicates/spam family, US/EU/LATAM excluded."
+        }
+      ]
+    },
     {
       "id": "sweep-2026-12-17T08-25-51-435Z",
       "startedAt": "2026-12-17T08:25:51.466Z",
