@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-20T22:00:35.069Z",
+  "lastUpdated": "2026-12-21T00:24:44.471Z",
   "runSummary": {
-    "totalJobs": 204,
-    "newAddedToday": 7,
+    "totalJobs": 205,
+    "newAddedToday": 0,
     "sourcesChecked": [
       "Bayt Egypt SOC (fast core)",
       "Wuzzuf Egypt (fast core)",
@@ -658,9 +658,18 @@
       "Indeed Bahrain",
       "Glassdoor Saudi Arabia",
       "Glassdoor Qatar/Kuwait/Jordan",
-      "Glassdoor Morocco"
+      "Glassdoor Morocco",
+      "Naukrigulf/GulfTalent",
+      "Deloitte Egypt Innovation Hub",
+      "KPMG Egypt",
+      "PwC Saudi/Graduate",
+      "Accenture Saudi",
+      "Vodafone Business Egypt",
+      "Graduate/trainee programs",
+      "Fresh graduate sweep",
+      "Dec18-19 fresh postings"
     ],
-    "notes": "Rotation: LinkedIn / Indeed / Glassdoor deep pass (big-boards), after fast Egypt/Arab SOC L1 core check on Wuzzuf/Bayt/LinkedIn/GulfTalent/Naukrigulf. NEW discoveries first: 2 verified + 3 raw. Verified: (1) ABDULLA ALARIF HOLDING — Cyber Security Analyst, Dubai, UAE, onsite, posted 2026-12-20 (Glassdoor; also seen on Indeed dated 2026-11-20, same vacancy). (2) métier – Strategic HR Solutions — Cyber Security Officer, Dubai, UAE, workplace unspecified, ~2026-12-17 unconfirmed (LinkedIn). Raw: Confidential IT Helpdesk Casablanca Morocco (Glassdoor, date ambiguous); Vistas Global SOC Analyst Doha Qatar (Glassdoor list only); unnamed IT Support & Penetration Tester fresh-graduate Bahrain (Indeed list only). Duplicates skipped as previously tracked (approx 25+): Premier Services, Al Ahly Momkn, TIS, MedNet Egypt, Fixed Solutions, IBM Middle East Riyadh, Accenture SOC L1 Riyadh/Kuwait, ZainTech, IT Security C&T, SITA Amman, Dicetek, STC Tier 1, Cyber Force, Alignerr, Henkel, Misr Technology Services, Link Datacenter, Oman SOC L1 Indeed. Excluded fresh hits: Dautom Dubai Junior/SOC Center Analyst (7+ yrs), TP Maadi Information Security Analyst (3+ yrs/SOC III), Orange OCD SOC L2, Siemens Cyber Security Expert (3-5 yrs), DTS Tier 1 Dubai (3+ yrs), Emirati/Saudi-national-only and Qatar-ID/immediate-joining roles. Indeed across 9 Arab countries: 0 fresh verified; Jordan/Morocco Indeed empty. No source hard-blocked; Glassdoor/LinkedIn/Indeed often returned list pages or stale crawls."
+    "notes": "Consulting, IT services & graduate programs rotation. NEW discoveries first: 1 verified - PwC Consultant Graduate Programme (Foundation for the Future, Digital and Cyber rotation; Cairo among base locations, work mode unspecified on listing) plus 3 raw hits: EY Cybersecurity Junior Consultant (location not stated), Associate Infrastructure & Cloud Operations Abu Dhabi (employer unnamed), micro1 Cybersecurity Challenge Expert remote Egypt-eligible. Duplicates previously tracked and skipped (~25): Accenture Security Delivery SOC L1 Riyadh Dec 18 repost, PwC ETIC BC/Resilience Associate, Deloitte IAM/Cyber Engineer Cairo, IBM Threat Intelligence Abu Dhabi, DXC Cybersecurity Associate Riyadh, Capgemini Service Desk Cairo, NTT DATA SOC L1 Riyadh, Vodafone Discover Cyber 2027, Al Ahly Momkn/TIS/MedNet Bayt SOC roles, KPMG COOP/Graduate Saudi, Orange L1 Network Security. Excluded: Saudi/Emirati-national-only SOC trainee roles, Accenture/Orange L2-L3 and senior roles, Ali Bin Ali SOC Engineer 3-6y. No blocked sources; several aggregator pages lacked location/date so went raw."
   },
   "jobs": [
     {
@@ -8319,6 +8328,51 @@
       "fingerprint": "noon|it support engineer|egypt",
       "firstSeenAt": "2026-12-18T22:02:29.303Z",
       "lastSeenAt": "2026-12-18T22:02:29.303Z",
+      "timesSeen": 1
+    },
+    {
+      "id": "pwc-consultant-graduate-programme-gulftalent",
+      "title": "Consultant Graduate Programme",
+      "company": "PwC",
+      "location": "Cairo (also Riyadh, Dubai, Abu Dhabi, Doha, Amman, Muscat)",
+      "country": "Egypt",
+      "workplaceType": "unspecified",
+      "seniority": "fresh-grad",
+      "roleTrack": "junior-cyber",
+      "geoRegion": "arab",
+      "visaRelocation": false,
+      "source": "GulfTalent",
+      "applyUrl": "https://www.gulftalent.com/saudi-arabia/jobs/consultant-graduate-programme-543095",
+      "postedDate": null,
+      "discoveredAt": "2026-12-20T23:59:16.459Z",
+      "experience": "Recent/final-year undergraduate from 1 Jan 2025; GPA 3.5/4 target",
+      "requirements": [
+        "Recent or final-year undergraduate (1 January 2025 or later), STEM or Business preferred",
+        "GPA 3.5/4 or equivalent target",
+        "Fluency in English; Arabic preferred",
+        "Extracurricular activities and/or internships",
+        "Digital curiosity; travel away from base office may be required"
+      ],
+      "description": "PwC Middle East Foundation for the Future graduate programme; Associate rotating across Strategy, Digital and Cyber, Management Consulting and Risk. Base locations include Cairo; programme focuses on hiring nationals within their respective countries, so Cairo fits an Egyptian candidate. Listing says available to join Fall/Autumn 2026 and frequent travel may be required.",
+      "matchScore": 64,
+      "matchReasons": [
+        "Fresh cybersecurity graduate June 2026 within eligibility window",
+        "Digital and Cyber rotation aligns with SOC/SIEM stack: Splunk, QRadar, Wazuh, Sentinel, MITRE ATT&CK",
+        "Cairo base option and Arabic+English",
+        "CEH, CCNA and DEPI incident response training plus SOC labs"
+      ],
+      "gaps": [
+        "GPA requirement 3.5/4 not confirmed from candidate profile",
+        "Listing states Fall/Autumn 2026 joining - cohort timing may already have passed; confirm intake still open",
+        "General consulting rotation, not a dedicated SOC L1 seat; Digital and Cyber placement not guaranteed",
+        "Work mode not stated on listing"
+      ],
+      "coverLetter": "Dear PwC Middle East team,\n\nI am applying for the Consultant Graduate Programme, with particular interest in the Digital and Cyber rotation and a Cairo base. I am a fresh cybersecurity graduate of Arab Open University (June 2026) based in Cairo, and I have built my early career around security operations: hands-on SOC labs and training with Splunk, IBM QRadar, Wazuh, Microsoft Sentinel and Elastic SIEM, alert triage and log analysis mapped to MITRE ATT&CK, and incident ticketing with TheHive and threat intelligence work in MISP.\n\nMy certifications and training include CEH, CCNA, HCIA-Security, CBTP, CTIGA and CNSP, DEPI incident response training, and completion of all fifteen SANS SEC450 Cyber Dojo chapter exercises, including two end-to-end attack scenarios and a five-alert Day in the Life of a SOC Analyst project. That mix of blue-team practice, networking fundamentals across TCP/IP, DNS, routing and switching, and firewall exposure on FortiGate, pfSense and Palo Alto gives me a practical foundation for client work where cyber risk has to be explained clearly as well as investigated technically.\n\nI am fluent in Arabic and English, comfortable learning new platforms quickly, and keen to develop consulting skills alongside technical depth. I would welcome the chance to discuss how I could contribute to PwC's Digital and Cyber teams.\n\nKind regards,\nYousef Mohamed Abdelaziz Elewa",
+      "salary": "",
+      "status": "new",
+      "fingerprint": "pwc|consultant graduate programme|egypt",
+      "firstSeenAt": "2026-12-20T23:59:16.459Z",
+      "lastSeenAt": "2026-12-20T23:59:16.459Z",
       "timesSeen": 1
     },
     {

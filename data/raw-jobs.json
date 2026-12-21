@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-20T22:00:35.069Z",
-  "sweep_id": "sweep-2026-12-20T21-56-17-384Z",
-  "total_count": 234,
+  "updated_at": "2026-12-21T00:24:44.471Z",
+  "sweep_id": "sweep-2026-12-20T23-56-13-376Z",
+  "total_count": 237,
   "jobs": [
+    {
+      "id": "ey-cybersecurity-junior-consultant-jobsdato-raw",
+      "title": "Cybersecurity Junior Consultant",
+      "company": "EY",
+      "location": "Not stated on page",
+      "source": "JobsDato / EY careers mirror",
+      "url": "http://jobsdato.com/job/cybersecurity-junior-consultant-at-ernst-and-young-6b10a1f6a7f344610e568dd1",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-02",
+      "discoveredAt": "2026-12-20T23:59:16.459Z",
+      "snippet": "Fresh graduates or 1-2 years cybersecurity; tracks include Cyber Engineer Red/Blue Team, Managed Services, Threat Modelling, Identity Management. Location and work type not stated on opened page, so Egypt/Arab eligibility unconfirmed."
+    },
+    {
+      "id": "associate-infrastructure-cloud-operations-abu-dhabi-talentin-raw",
+      "title": "Associate Infrastructure & Cloud Operations",
+      "company": "",
+      "location": "Abu Dhabi, UAE",
+      "source": "TalentIn",
+      "url": "https://ae.talentin.com/job-56005696314?source=1",
+      "roleTrack": "networking-noc",
+      "postedDate": null,
+      "discoveredAt": "2026-12-20T23:59:16.459Z",
+      "snippet": "Entry-level fresh-graduate infrastructure/cloud operations in Abu Dhabi: monitoring dashboards, tickets, Windows/Linux, networking, VMware/Azure awareness. Employer unnamed on page; nationality/relocation terms not stated."
+    },
+    {
+      "id": "micro1-cybersecurity-challenge-expert-remote-raw",
+      "title": "Cybersecurity Challenge Expert (TryHackMe)",
+      "company": "micro1",
+      "location": "Remote, Egypt listed eligible",
+      "source": "HumansWanted / micro1",
+      "url": "https://humanswanted.io/jobs/cybersecurity-challenge-expert-tryhackme-at-micro1-e0c776307093",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-18",
+      "discoveredAt": "2026-12-20T23:59:16.459Z",
+      "snippet": "Remote contractor AI-training project, Egypt among 58 eligible countries, listed Dec 18 2026. Requires demonstrated TryHackMe/CTF experience; not a SOC role and experience bar unverified, so raw only."
+    },
     {
       "id": "confidential-it-helpdesk-casablanca-glassdoor-raw",
       "title": "IT Helpdesk",
