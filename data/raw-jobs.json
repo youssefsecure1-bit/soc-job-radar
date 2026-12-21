@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-21T00:24:44.471Z",
-  "sweep_id": "sweep-2026-12-20T23-56-13-376Z",
-  "total_count": 237,
+  "updated_at": "2026-12-21T04:37:44.465Z",
+  "sweep_id": "sweep-2026-12-21T03-55-29-426Z",
+  "total_count": 240,
   "jobs": [
+    {
+      "id": "dubizzle-it-support-engineer-dubai-dec15-raw",
+      "title": "IT Support Engineer",
+      "company": "",
+      "location": "Dubai, UAE",
+      "source": "Dubizzle UAE",
+      "url": "https://uae.dubizzle.com/jobs/information-technology/system-administration/2026/12/15/it-support-engineer-2-936---a2d7bf8588b54924b0f79e5b0b3054d8/",
+      "roleTrack": "it-support",
+      "postedDate": "2026-12-15",
+      "discoveredAt": "2026-12-21T03:58:16.718Z",
+      "snippet": "Unnamed Dubai company (11-50 staff), any nationality, AED 4500-5000, 3-6 months experience preferable, troubleshooting, MFA/firewall/vulnerability tasks. Immediate joining demanded - flag for relocation timing. Company name and workplace type not shown, so unverified."
+    },
+    {
+      "id": "injazat-g42-soc-tier-1-monitoring-analyst-abu-dhabi-fresherjobss-raw",
+      "title": "Cloud & Cybersecurity SOC Tier-1 Monitoring Analyst (Abu Dhabi)",
+      "company": "Injazat / G42 Cloud",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "source": "FresherJobss",
+      "url": "https://fresherjobss.com/job/3083/cloud-cybersecurity-soc-tier-1-monitoring-analyst-abu-dhabi",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-19",
+      "discoveredAt": "2026-12-21T01:59:17.423Z",
+      "snippet": "On-site Abu Dhabi rotational-shift SIEM monitoring (Splunk/Sentinel), phishing triage, EDR/firewall log inspection. Aggregator page only; text says eligible UAE-based or qualified candidates and visa terms confirmed during recruitment, so eligibility and direct employer apply path unverified."
+    },
+    {
+      "id": "grifols-egypt-it-technical-support-associate-new-cairo-glam4-raw",
+      "title": "IT Technical Support Associate",
+      "company": "Grifols Egypt for Plasma Derivatives",
+      "location": "New Cairo, Egypt",
+      "source": "Glam4",
+      "url": "https://glam4.com/job/glam-it-technical-support-associate-new-cairo-city-grifols-egypt-for-plasma-derivatives-631039385188958288-egypt/",
+      "roleTrack": "it-support",
+      "postedDate": "2026-12-20",
+      "discoveredAt": "2026-12-21T01:59:17.423Z",
+      "snippet": "Service Desk escalation point for on-site issues; Office/Windows 10 and proprietary software troubleshooting via ticketing. Opened page truncated before requirements/experience and work mode, so not fully verified."
+    },
     {
       "id": "ey-cybersecurity-junior-consultant-jobsdato-raw",
       "title": "Cybersecurity Junior Consultant",
