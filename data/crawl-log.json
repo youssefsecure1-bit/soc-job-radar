@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T16:07:11.169Z",
+  "lastUpdated": "2026-12-24T16:39:18.348Z",
   "retentionDays": 5,
   "runs": [
     {
@@ -14,7 +14,7 @@
       "appliedSkipped": 0,
       "sourceGroup": "banks-fintech-telecom",
       "notes": "banks-fintech-telecom: 2 verified, 10 unverified, dup 8, applied 3, closed dropped 4. Email-only.\nEgyptian Banks—Network/Security Sr Eng|New Cairo|5+y|2026-08-30|CCNP+NSE4|sponsorship n/s|https://apply.workable.com/egyptian-banks-company-4/j/77160E3AB4\nEgyptian Banks—Asst Mgr IT Risk|New Cairo|10+y|2026-04-19|mgr bar|sponsorship n/s|https://apply.workable.com/egyptian-banks-company-4/j/71ED614ED6\nEnvision—SOC Manager|Cairo|7-10y|2026-12-03|mgr,unverified|sponsorship n/s|https://builtin.com/job/soc-manager/12766253\nEgyptian Banks—Team Leader CTI|New Cairo onsite|yrs n/s|2026-11-25|lead,unverified|https://radarak.online/job/team-leader-cyber-threat-intelligence-at-egyptian-banks-company-81996036a91c/\nsirar—AppSec L2/L3|Riyadh|5+y|2026-12-24|unverified|sponsorship n/s|https://apply-edge.com/job-listings/job/application-security-l2-l3-cmy1cjzph077gnfkakk99oavl\nsirar—Network Security L3|Riyadh|5+y|2026-12-24|unverified|sponsorship n/s|https://apply-edge.com/job-listings/job/network-security-l3-cmy1j1q6f0ag3nfkax9lieudl\nsirar—Cyber Ops Lead|Riyadh|6+y|2026-12-24|unverified|sponsorship n/s|https://apply-edge.com/job-listings/job/cybersecurity-operations-lead-cmy1j1q6p0ag4nfkabxhh0ac4\nTabby—InfoSec Specialist GRC|Riyadh onsite|1-3y|2026-10-17|relocation stated,unverified|https://hirenudge.ai/jobs/information-security-tabby-riyadh-85e18566a52a0d53/\nEmirates NBD—Mgr Forensics/IR|UAE|5+/7-10y|2025-10-27|mgr,unverified|sponsorship n/s|https://app.qureos.com/jobs/manager-forensics-incident-response-1761902361949\nCIB—Vuln Mgmt Officer/Sr|Giza onsite|3-7y|2025-11-26|unverified|sponsorship n/s|https://app.qureos.com/jobs/vulnerability-management-officersenior-officer-1764333329991\nBanque Misr—InfoSec Policy Sr Officer|Cairo|3-6y|date n/s|unverified|sponsorship n/s|https://www.linkedin.com/jobs/view/4487499076/\ndu—Network/Security Eng UAEN|Dubai hybrid|4+y|2026-11-27|UAE nationals only,unverified|https://ae.talentin.com/job-56326266747?source=1",
-      "githubStatus": "GitHub sync pending after save; export and push to follow.",
+      "githubStatus": "GitHub push NOT completed for sweep-2026-12-24T12-58-53-520Z: push-files attempts were interrupted by service restarts and the retry sat in pending_user_confirmation (write approval not granted in this unattended run); repo verified unchanged (crawl-log still 2026-12-22). Merged export staged at ~/workspace/soc-stage (398 jobs, 333 raw, 56 crawl runs, no applied list) ready to push on approval.",
       "sources": [
         {
           "source": "Egypt/Arab SOC fast check",
