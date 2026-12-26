@@ -1,8 +1,548 @@
 {
-  "updated_at": "2026-12-24T16:39:18.348Z",
-  "sweep_id": "sweep-2026-12-24T14-57-09-456Z",
-  "total_count": 342,
+  "updated_at": "2026-12-26T03:10:22.964Z",
+  "sweep_id": "sweep-2026-12-26T01-55-45-535Z",
+  "total_count": 378,
   "jobs": [
+    {
+      "id": "stefanini-cyber-junior-soc-analyst-brazil",
+      "title": "Junior SOC Analyst",
+      "company": "Stefanini Cyber",
+      "location": "Brazil (remote)",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote/jobs/all-others/junior-soc-analyst-6960934",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-22",
+      "discoveredAt": "2026-12-26T02:00:38.545Z",
+      "snippet": "Monitor SOC alerts, triage/escalate N2/N3, ticket queue/SLAs; SIEM/EDR/IPS/firewall.",
+      "missingVerification": "Employer/ATS posting not found; only Remotive aggregator opened with live Apply route. Missing Stefanini Cyber careers/ATS URL.",
+      "eligibilityNote": "Brazil-based, Portuguese posting; sponsorship not stated.",
+      "postingAgeDays": 4
+    },
+    {
+      "id": "diconium-senior-soc-analyst-all-genders",
+      "title": "Senior SOC Analyst (All Genders)",
+      "company": "diconium",
+      "location": "Romania; first 3 months Abu Dhabi, UAE",
+      "source": "Cybersecurity Jobs List",
+      "url": "https://cybersecurityjobslist.com/companies/diconium/jobs/senior-soc-analyst-all-genders",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-11",
+      "discoveredAt": "2026-12-26T02:00:38.545Z",
+      "snippet": "SOC L2/L3 banking environment, SIEM/EDR tuning, MITRE ATT&CK, KQL/SPL/Sigma.",
+      "missingVerification": "Employer Workday posting JR101987 not opened directly; only aggregator copy opened. Missing verified diconium careers/Workday URL.",
+      "eligibilityNote": "Senior 3+ years; Abu Dhabi assignment; sponsorship not stated.",
+      "postingAgeDays": 15
+    },
+    {
+      "id": "capgemini-cloud-identity-security-engineer-cairo-raw",
+      "title": "Cloud & Identity Security Engineer",
+      "company": "Capgemini",
+      "location": "Cairo, Egypt",
+      "source": "DrJobPro",
+      "url": "https://www.drjobpro.com/egypt/jobs/cloud-identity-security-engineer-cairo-capgemini-MXDWL43W27U66GI",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-07",
+      "discoveredAt": "2026-12-26T00:04:27.800Z",
+      "snippet": "PKI/Entra ID Cairo",
+      "missingVerification": "No employer/ATS posting found; only aggregators ref 429233.",
+      "eligibilityNote": "3-5y; sponsorship not stated",
+      "postingAgeDays": 19
+    },
+    {
+      "id": "deloitte-senior-cybersecurity-engineer-cairo-raw",
+      "title": "Senior Cybersecurity Engineer",
+      "company": "Deloitte & Touche (M.E.)",
+      "location": "Cairo, Egypt",
+      "source": "GulfTalent",
+      "url": "https://WWW.GULFTALENT.COM/egypt/jobs/senior-cybersecurity-engineer-653922",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-11-28",
+      "discoveredAt": "2026-12-26T00:04:27.800Z",
+      "snippet": "DIH Cairo security",
+      "missingVerification": "No employer/ATS posting found; only aggregators.",
+      "eligibilityNote": "Senior 3+y; sponsorship not stated",
+      "postingAgeDays": 28
+    },
+    {
+      "id": "avanade-cybersecurity-operations-analyst-threat-protection-dlp-madrid-raw",
+      "title": "Cybersecurity Operations Analyst – Threat Protection & DLP",
+      "company": "Avanade",
+      "location": "Getafe, Madrid, Spain",
+      "source": "InfoSec Jobs",
+      "url": "https://infosec-jobs.net/jobs/cmy0egeeg00eyo50wa1w7yki6",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-22",
+      "discoveredAt": "2026-12-26T00:04:27.800Z",
+      "snippet": "DLP/Defender/Purview",
+      "missingVerification": "No employer/ATS posting opened; Workday R00369804 referenced by aggregator.",
+      "eligibilityNote": "Onsite Madrid; sponsorship not stated",
+      "postingAgeDays": 4
+    },
+    {
+      "id": "cegeka-soc-analyst-athens",
+      "title": "SOC Analyst",
+      "company": "Cegeka",
+      "location": "Athens, Greece",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/soc-analyst-at-cegeka-4500394955",
+      "roleTrack": "soc-l1",
+      "postedDate": null,
+      "discoveredAt": "2026-12-25T22:02:36.304Z",
+      "snippet": "Modern SOC monitoring.",
+      "missingVerification": "Employer/ATS posting not found; only LinkedIn copy",
+      "eligibilityNote": "1+yr; sponsorship not stated",
+      "postingAgeDays": null
+    },
+    {
+      "id": "secuinfra-junior-cyber-defense-analyst",
+      "title": "Junior Cyber Defense Analyst",
+      "company": "SECUINFRA",
+      "location": "Berlin/Frankfurt, Germany",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote/jobs/all-others/junior-cyber-defense-analyst-6943325",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-18",
+      "discoveredAt": "2026-12-25T22:02:36.304Z",
+      "snippet": "L1 SIEM/XDR.",
+      "missingVerification": "Employer/ATS posting not found; only aggregator apply route",
+      "eligibilityNote": "German+clearance; sponsorship not stated",
+      "postingAgeDays": 8
+    },
+    {
+      "id": "secuinfra-cyber-defense-analyst",
+      "title": "Cyber Defense Analyst",
+      "company": "SECUINFRA",
+      "location": "Berlin/Frankfurt, Germany",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote/jobs/all-others/cyber-defense-analyst-6943326",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-18",
+      "discoveredAt": "2026-12-25T22:02:36.304Z",
+      "snippet": "Defender/Sentinel hunting.",
+      "missingVerification": "Employer/ATS posting not found; only aggregator apply route",
+      "eligibilityNote": "German+clearance; sponsorship not stated",
+      "postingAgeDays": 8
+    },
+    {
+      "id": "arab-solutions-cybersecurity-technical-analyst-qatar",
+      "title": "Cybersecurity Technical Analyst / Specialist",
+      "company": "Arab Solutions",
+      "location": "Qatar",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/cybersecurity-technical-analyst-specialist-at-arab-solutions-4501212760",
+      "roleTrack": "soc-l1",
+      "postedDate": null,
+      "discoveredAt": "2026-12-25T22:02:36.304Z",
+      "snippet": "SIEM/firewall operation.",
+      "missingVerification": "Employer/ATS posting not found; only LinkedIn copy",
+      "eligibilityNote": "5-7yr; sponsorship not stated",
+      "postingAgeDays": null
+    },
+    {
+      "id": "signcom-egypt-isec-senior-soc-analyst-l2",
+      "title": "Senior SOC Analyst - L2",
+      "company": "SignCom Egypt (iSec)",
+      "location": "Cairo, Egypt",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/senior-soc-analyst-%E2%80%93-l2-at-signcom-egypt-4490907014",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-11-16",
+      "discoveredAt": "2026-12-25T22:02:36.304Z",
+      "snippet": "IR and QRadar admin.",
+      "missingVerification": "Employer/ATS posting not found; only LinkedIn copy",
+      "eligibilityNote": "Senior QRadar; sponsorship not stated",
+      "postingAgeDays": 40
+    },
+    {
+      "id": "monks-senior-security-operations-analyst",
+      "title": "Senior Security Operations Analyst",
+      "company": "Monks",
+      "location": "Remote UK/Ireland/Poland",
+      "source": "Glassdoor",
+      "url": "https://www.glassdoor.co.uk/job-listing/senior-security-operations-analyst-monks-JV_IC2671300_KO0,34_KE35,40.htm?jl=1010322385247",
+      "roleTrack": "soc-l1",
+      "postedDate": null,
+      "discoveredAt": "2026-12-25T22:02:36.304Z",
+      "snippet": "EMEA responder CrowdStrike.",
+      "missingVerification": "Exact employer vacancy not located; Glassdoor copy only",
+      "eligibilityNote": "UK/IE/PL only; sponsorship not stated",
+      "postingAgeDays": null
+    },
+    {
+      "id": "adcb-soc-analyst-cyber-defense-centre",
+      "title": "SOC Analyst – Cyber Defense Centre",
+      "company": "Abu Dhabi Commercial Bank (ADCB)",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "source": "aimgulf aggregator",
+      "url": "https://aimgulf.com/soc-analyst-cyber-defense-centre-required-in-abu-dhabi-uae/",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-10-20",
+      "discoveredAt": "2026-12-25T15:02:25.325Z",
+      "snippet": "SIEM/SOAR monitoring, triage, phishing/DLP, incident management.",
+      "missingVerification": "Employer/ATS posting not found; only aggregator copy opened, ADCB posting/date/years/sponsorship unconfirmed.",
+      "eligibilityNote": "Unverified; any nationality, sponsorship not stated.",
+      "postingAgeDays": 67
+    },
+    {
+      "id": "cib-egypt-information-security-senior-analyst",
+      "title": "Information Security Senior Analyst",
+      "company": "CIB Egypt",
+      "location": "Smart Village, Giza, Egypt",
+      "source": "Qureos aggregator",
+      "url": "https://app.qureos.com/jobs/information-security-senior-analyst-1773468153656",
+      "roleTrack": "grc-infosec",
+      "postedDate": "2026-03-04",
+      "discoveredAt": "2026-12-25T15:02:25.325Z",
+      "snippet": "ISO 27001/PCI/NIST/OWASP/SWIFT CSP; CEH recommended.",
+      "missingVerification": "Employer/ATS posting not found; only Qureos copy opened, CIB posting/date/mode unconfirmed.",
+      "eligibilityNote": "Unverified; senior bar, sponsorship/work mode not stated.",
+      "postingAgeDays": 297
+    },
+    {
+      "id": "e-and-egypt-e-payment-information-security-senior-analyst",
+      "title": "E payment Information Security Senior Analyst",
+      "company": "e& Egypt (Etisalat Misr)",
+      "location": "Cairo, Egypt",
+      "source": "TanQeeb aggregator",
+      "url": "https://egypt.tanqeeb.com/jobs-in-egypt/all/jobs/021477912.html",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-11-29",
+      "discoveredAt": "2026-12-25T15:02:25.325Z",
+      "snippet": "InfoSec programme, pentest/audit, IR lead, appsec; job 250001IA.",
+      "missingVerification": "Employer/ATS posting not found; only TanQeeb copy opened, e& posting/mode unconfirmed.",
+      "eligibilityNote": "Unverified; senior, Arabic+English, CISSP/CISA essential, sponsorship not stated.",
+      "postingAgeDays": 27
+    },
+    {
+      "id": "palo-alto-networks-mdr-shift-analyst-unit-42",
+      "title": "MDR Shift Analyst (Unit 42) - WEST COAST - REMOTE",
+      "company": "Palo Alto Networks",
+      "location": "Remote, California, United States",
+      "source": "thejob.tech aggregator",
+      "url": "https://thejob.tech/jobs/mdr-shift-analyst-unit-42-west-coast-rem-united-states-8099938572424353224",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-02",
+      "discoveredAt": "2026-12-25T13:02:12.729Z",
+      "snippet": "Overnight/weekend MDR with Cortex XDR.",
+      "missingVerification": "Employer posting JR-021892 not opened; aggregator copy only.",
+      "eligibilityNote": "West Coast PST residence, 3+y, no sponsorship.",
+      "postingAgeDays": 24
+    },
+    {
+      "id": "etisalat-e-expert-engineer-soc-dubai",
+      "title": "Expert Engineer/Security Operation Centre",
+      "company": "Etisalat e&",
+      "location": "Dubai, United Arab Emirates",
+      "source": "UpliftGCC aggregator",
+      "url": "https://www.upliftgcc.com/jobs/expert-engineersecurity-operation-centre-dubai-united-arab-emirates-f6af34",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-09-07",
+      "discoveredAt": "2026-12-25T13:02:12.729Z",
+      "snippet": "SOC SME, detection, KQL/SPL, SOAR.",
+      "missingVerification": "No e& employer/ATS posting found; work mode not stated.",
+      "eligibilityNote": "Expert/team-lead 8-10y, 109d old; sponsorship not stated.",
+      "postingAgeDays": 110
+    },
+    {
+      "id": "emdad-by-elm-senior-network-security-operations-engineer-riyadh",
+      "title": "Senior Network & Security Operations Engineer",
+      "company": "Emdad by Elm",
+      "location": "Riyadh, Saudi Arabia",
+      "source": "LinkedIn aggregator",
+      "url": "https://www.linkedin.com/jobs/view/senior-network-security-operations-engineer-at-emdad-by-elm-4503669507",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-25T13:02:12.729Z",
+      "snippet": "Palo Alto, FortiGate, Cisco ACI, F5 resident engineer.",
+      "missingVerification": "No Elm/Emdad employer/ATS posting found; work mode/date not stated.",
+      "eligibilityNote": "Senior 6+y, PCNSE/NSE/CCNP preferred; sponsorship not stated.",
+      "postingAgeDays": null
+    },
+    {
+      "id": "ibm-xforce-red-junior-analyst-cairo",
+      "title": "Graduate Program - XForce Red Junior Analyst",
+      "company": "IBM Middle East",
+      "location": "Cairo, Egypt",
+      "source": "GulfTalent",
+      "url": "https://www.gulftalent.com/egypt/jobs/ibm-graduate-program-xforce-red-junior-analyst-284314",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-25T08:35:08.989Z",
+      "snippet": "",
+      "missingVerification": "GulfTalent aggregator only; IBM employer posting Req 257327BR not found",
+      "eligibilityNote": "Fresh-grad fit; sponsorship not stated; date not stated",
+      "postingAgeDays": null
+    },
+    {
+      "id": "pragmatike-security-operation-analyst-cyber-defense",
+      "title": "Security Operation Analyst (Cyber Defense Operation)",
+      "company": "Pragmatike",
+      "location": "Remote LATAM",
+      "source": "Remotive; Ashby opened",
+      "url": "https://jobs.ashbyhq.com/pragmatike/c4277b0d-9744-47b9-88e8-9d355ee70254/application",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-02",
+      "discoveredAt": "2026-12-25T06:30:03.220Z",
+      "snippet": "24/7 SOC, Sentinel/Splunk/QRadar/ELK.",
+      "missingVerification": "Only Ashby posting found; Ashby not named ATS, no employer/named-ATS posting located; live apply opened 2026-12-25.",
+      "eligibilityNote": "LATAM only, fluent English; sponsorship not stated.",
+      "postingAgeDays": 24
+    },
+    {
+      "id": "patrianna-soc-analyst-malta",
+      "title": "SOC Analyst",
+      "company": "Patrianna",
+      "location": "Remote, Sliema, Malta",
+      "source": "Remotive; Ashby opened",
+      "url": "https://jobs.ashbyhq.com/patrianna/7a291d7f-6800-41ad-944d-db2cc271c128/application",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-11-30",
+      "discoveredAt": "2026-12-25T06:30:03.220Z",
+      "snippet": "Sumo/Splunk SIEM, CrowdStrike, IR, ISO27001.",
+      "missingVerification": "Only Ashby posting found; Ashby not named ATS, no employer/named-ATS posting located; live apply opened 2026-12-25.",
+      "eligibilityNote": "Experienced bar; sponsorship not stated.",
+      "postingAgeDays": 26
+    },
+    {
+      "id": "docplanner-senior-detection-response-engineer-secops-spain",
+      "title": "Senior Detection & Response Engineer (SecOps) (100% Remote within Spain)",
+      "company": "Docplanner",
+      "location": "Remote Spain, Barcelona",
+      "source": "Working Nomads; Ashby opened",
+      "url": "https://jobs.ashbyhq.com/docplanner/0b9235f4-9786-47a8-9186-1e4f22f147c7",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-23",
+      "discoveredAt": "2026-12-25T06:30:03.220Z",
+      "snippet": "Detections-as-code, SIEM/SOAR, KQL/SPL.",
+      "missingVerification": "Only Ashby posting found; Ashby not named ATS, no employer/named-ATS posting located; live apply opened 2026-12-25.",
+      "eligibilityNote": "Senior; Spain only; sponsorship not stated.",
+      "postingAgeDays": 3
+    },
+    {
+      "id": "al-ittihad-club-cyber-security-manager-jeddah-sabbar",
+      "title": "Cyber Security Manager",
+      "company": "Al-Ittihad Club",
+      "location": "Jeddah, Saudi Arabia",
+      "source": "Sabbar",
+      "url": "https://d2yrlpptcabm3o.cloudfront.net/en/jobs/c-jeddah-r-cyber-security-manager/id-22dd5a0b-0a08-4dcf-81d1-bbfa83af77c5",
+      "roleTrack": "grc-infosec",
+      "postedDate": "2026-12-19",
+      "discoveredAt": "2026-12-25T04:01:51.051Z",
+      "snippet": "Lead cybersecurity programme, GRC, incident readiness in Jeddah.",
+      "missingVerification": "Employer/ATS posting not found; only Sabbar aggregator page opened",
+      "eligibilityNote": "Manager bar 5-10y, CISM/CISSP/CEH-type cert; sponsorship not stated",
+      "postingAgeDays": 7
+    },
+    {
+      "id": "sab-detection-engineering-manager-riyadh-cvera",
+      "title": "Detection Engineering Manager",
+      "company": "SAB",
+      "location": "Riyadh, Saudi Arabia",
+      "source": "CVERA/TanQeeb discovery",
+      "url": "https://www.cv-era.com/jobs/en/detection-engineering-manager-at-sab-bc70af98",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-22",
+      "discoveredAt": "2026-12-25T04:01:51.051Z",
+      "snippet": "Splunk detection engineering, MITRE coverage, SOAR playbooks.",
+      "missingVerification": "SAB employer/ATS posting not found; aggregator page with apply link opened",
+      "eligibilityNote": "Manager bar 5y, Splunk SPL; sponsorship not stated",
+      "postingAgeDays": 4
+    },
+    {
+      "id": "sab-monitoring-threat-detection-manager-riyadh-tanqeeb",
+      "title": "Monitoring and Threat Detection Manager",
+      "company": "SAB",
+      "location": "Riyadh, Saudi Arabia",
+      "source": "TanQeeb",
+      "url": "https://saudi.tanqeeb.com/jobs-in-middle-east/all/jobs/021464642.html",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-11-26",
+      "discoveredAt": "2026-12-25T04:01:51.051Z",
+      "snippet": "Lead SOC monitoring, SAMA reporting, detection strategy.",
+      "missingVerification": "SAB employer/ATS posting not found; only TanQeeb aggregator page opened",
+      "eligibilityNote": "Manager/L3 bar 5-10y; sponsorship not stated",
+      "postingAgeDays": 30
+    },
+    {
+      "id": "bayut-dubizzle-infosec-engineer-dubai-startupjobs",
+      "title": "InfoSec Engineer",
+      "company": "Bayut | dubizzle",
+      "location": "Dubai, UAE",
+      "source": "Dubizzle/startup.jobs discovery",
+      "url": "https://startup.jobs/infosec-engineer-bayut-dubizzle-6712913",
+      "roleTrack": "junior-cyber",
+      "postedDate": null,
+      "discoveredAt": "2026-12-25T04:01:51.051Z",
+      "snippet": "Security controls, pen testing, ISO 27001/NIST, incident response.",
+      "missingVerification": "Dubizzle Group Workable posting for this exact role not located; aggregator page opened, posted date not stated",
+      "eligibilityNote": "3-5y bar; sponsorship not stated; posted date not stated",
+      "postingAgeDays": null
+    },
+    {
+      "id": "amideast-cybersecurity-data-protection-officer-amman-akhtaboot",
+      "title": "Cybersecurity and Data Protection Officer",
+      "company": "Amideast",
+      "location": "Amman, Jordan",
+      "source": "Akhtaboot",
+      "url": "https://www.akhtaboot.com/en/jordan/jobs/amman/167484",
+      "roleTrack": "grc-infosec",
+      "postedDate": "2026-09-27",
+      "discoveredAt": "2026-12-25T04:01:51.051Z",
+      "snippet": "Policies, ISO/NIST compliance, incident response, data protection; hybrid Amman or onsite Egypt.",
+      "missingVerification": "Amideast employer/ATS posting not found; only Akhtaboot aggregator page opened, vacancy closes when filled",
+      "eligibilityNote": "5y+ bar, CEH/GIAC/CISSP-type cert, Arabic+English; sponsorship not stated; 89d old",
+      "postingAgeDays": 90
+    },
+    {
+      "id": "smartcyber-senior-security-analyst-riyadh-linkedin",
+      "title": "Senior Security Analyst",
+      "company": "SmartCyber",
+      "location": "Riyadh, Saudi Arabia",
+      "source": "LinkedIn Gulf",
+      "url": "https://www.linkedin.com/posts/smart-security-solutions-ltd_hiring-cybersecurity-soc-activity-7540313810910408704-xuOX",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-20",
+      "discoveredAt": "2026-12-25T04:01:51.051Z",
+      "snippet": "SOC monitoring IT/OT/ICS, pen tests, SIEM/XDR, rotating shifts.",
+      "missingVerification": "Employer/ATS posting not found; LinkedIn post with email apply route opened",
+      "eligibilityNote": "Senior 3y+, GPEN/OSCP-type cert, Saudi nationality required; sponsorship not stated",
+      "postingAgeDays": 6
+    },
+    {
+      "id": "cyberstone-msoc-cybersecurity-defense-analyst-riyadh",
+      "title": "MSOC Cybersecurity Defense Analyst",
+      "company": "CyberStone",
+      "location": "Riyadh, Saudi Arabia",
+      "source": "Arabic portal/LinkedIn discovery",
+      "url": "https://bawabatjobs.com/job/32840359",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-01",
+      "discoveredAt": "2026-12-25T04:01:51.051Z",
+      "snippet": "MSOC monitoring, threat hunting, SIEM/EDR/NDR, NCA/SCyWF.",
+      "missingVerification": "CyberStone employer/ATS posting not found; aggregator page opened",
+      "eligibilityNote": "4y+ bar, Saudi national only; sponsorship not stated",
+      "postingAgeDays": 25
+    },
+    {
+      "id": "its-soc-analyst-l2-cairo",
+      "title": "SOC Analyst L2",
+      "company": "ITS Information Technology Solutions",
+      "location": "Cairo, Egypt",
+      "source": "Jobzella/Careerjet discovery",
+      "url": "https://cybersecurityjobslist.com/companies/its-information-technology-solutions/jobs/soc-analyst-l2-65e9800297dd",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-10-09",
+      "discoveredAt": "2026-12-25T04:01:51.051Z",
+      "snippet": "Advanced SOC investigation, Linux/Windows, log analysis, Cairo.",
+      "missingVerification": "ITS employer/ATS posting not found; aggregator page opened",
+      "eligibilityNote": "L2 bar 2y+; sponsorship not stated; 77d old",
+      "postingAgeDays": 78
+    },
+    {
+      "id": "la-verde-development-it-helpdesk-specialist-cairo",
+      "title": "IT Helpdesk Specialist",
+      "company": "La Verde Development",
+      "location": "Sheraton-Airport, Cairo, Egypt",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/posts/yussef-elkholy-a08331235_hiring-it-helpdesk-la-verde-development-activity-7537185079312277506-0H47",
+      "roleTrack": "it-support",
+      "postedDate": "2026-12-11",
+      "discoveredAt": "2026-12-25T01:59:52.353Z",
+      "snippet": "Windows/Office365, LAN/Wi-Fi, printers, assets.",
+      "missingVerification": "LinkedIn email-apply only; employer careers/ATS posting not found",
+      "eligibilityNote": "1 year bar; sponsorship not stated",
+      "postingAgeDays": 15
+    },
+    {
+      "id": "pwc-etic-cybersecurity-bcm-associate-cairo-raw",
+      "title": "ETIC, Cybersecurity - BCM - Associate",
+      "company": "PwC",
+      "location": "Cairo, Egypt",
+      "source": "Cybersecurity Jobs List",
+      "url": "https://cybersecurityjobslist.com/companies/pricewaterhousecoopers-llp/jobs/etic-cybersecurity---bcm---associate",
+      "roleTrack": "grc-infosec",
+      "postedDate": "2026-11-12",
+      "discoveredAt": "2026-12-25T00:02:04.190Z",
+      "snippet": "BCM",
+      "missingVerification": "Workday posting not located; aggregator opened",
+      "eligibilityNote": "Sponsorship No; unverified",
+      "postingAgeDays": 44
+    },
+    {
+      "id": "avanade-threat-protection-data-protection-analyst-madrid-raw",
+      "title": "Threat Protection & Data Protection Analyst",
+      "company": "Avanade",
+      "location": "Madrid, Spain",
+      "source": "Collective.work",
+      "url": "https://www.collective.work/jobs/en/threat-protection-and-data-protection-analyst-cmxhn59em3dq301dt20e586uu-6tgi",
+      "roleTrack": "junior-cyber",
+      "postedDate": "2026-12-10",
+      "discoveredAt": "2026-12-25T00:02:04.190Z",
+      "snippet": "Data protection analyst",
+      "missingVerification": "Employer posting not located; aggregator opened",
+      "eligibilityNote": "Sponsorship not stated; unverified",
+      "postingAgeDays": 16
+    },
+    {
+      "id": "eye-security-senior-soc-analyst-ashby",
+      "title": "Senior SOC Analyst",
+      "company": "Eye Security",
+      "location": "Netherlands; Germany",
+      "source": "Eye Security Ashby careers via Glassdoor discovery",
+      "url": "https://jobs.ashbyhq.com/eye-security/8bebcae1-faf9-433a-a56c-c312dc770e29/application",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-10-19",
+      "discoveredAt": "2026-12-24T21:59:37.099Z",
+      "snippet": "Senior SOC escalation ownership, complex alert investigation, mentoring, Tier 3 shifts.",
+      "missingVerification": "Unverified — missing: only an aggregator copy found — employer's own careers/ATS posting missing.",
+      "eligibilityNote": "Senior/4+y and Dutch/German bars; posted 66 days ago, still open; sponsorship not stated",
+      "postingAgeDays": 68
+    },
+    {
+      "id": "node4-junior-soc-analyst-linkedin",
+      "title": "Junior SOC Analyst",
+      "company": "Node4",
+      "location": "Derby, United Kingdom",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/junior-soc-analyst-at-node4-4503758871",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-17",
+      "discoveredAt": "2026-12-24T21:59:37.099Z",
+      "snippet": "Triage SOC alerts, improve EDR/SIEM alarms, Sentinel/Defender desirable, hybrid Derby.",
+      "missingVerification": "Employer/ATS posting not found; only LinkedIn aggregator copy opened and confirmed live. Missing Node4 careers or named-ATS posting.",
+      "eligibilityNote": "1y IT bar; sponsorship not stated; unverified aggregator-only",
+      "postingAgeDays": 9
+    },
+    {
+      "id": "interactive-cyber-defence-analyst-linkedin",
+      "title": "Cyber Defence Analyst | Entry Level | Part-Time",
+      "company": "Interactive",
+      "location": "Perth, Australia",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/cyber-defence-analyst-entry-level-part-time-at-interactive-4503672525",
+      "roleTrack": "soc-l1",
+      "postedDate": "2026-12-20",
+      "discoveredAt": "2026-12-24T21:59:37.099Z",
+      "snippet": "Entry-level Perth SOC, SIEM log analysis, Sentinel/Splunk advantageous, rotating shifts.",
+      "missingVerification": "Employer posting is on Dayforce, not a named ATS in the verified list, and no employer-domain/named-ATS posting was opened; only LinkedIn copy confirmed live.",
+      "eligibilityNote": "Australian citizenship mandatory; part-time 3 days/week; sponsorship not stated",
+      "postingAgeDays": 6
+    },
+    {
+      "id": "al-reem-group-level-1-soc-analyst-talentin",
+      "title": "Level 1 SOC Analyst",
+      "company": "Al Reem Group",
+      "location": "Abu Dhabi, UAE",
+      "source": "TalentIn",
+      "url": "https://ae.talentin.com/job-56312852285?source=1",
+      "roleTrack": "soc-l1",
+      "postedDate": null,
+      "discoveredAt": "2026-12-24T21:59:37.099Z",
+      "snippet": "SIEM monitoring with Splunk/QRadar/Sentinel, triage, playbooks, Abu Dhabi.",
+      "missingVerification": "Employer/ATS posting not found; only TalentIn aggregator copy opened. Missing Al Reem Group careers or named-ATS posting, posted date and work mode.",
+      "eligibilityNote": "2-6y bar; work mode and sponsorship not stated; unverified aggregator-only",
+      "postingAgeDays": null
+    },
     {
       "id": "envision-soc-manager-digital-bank",
       "title": "SOC Manager",
@@ -16,7 +556,7 @@
       "snippet": "Lead digital bank 24/7 SOC.",
       "missingVerification": "Aggregator only; employer digital bank unnamed, no employer/ATS posting found.",
       "eligibilityNote": "Manager 7-10yr bar; sponsorship not stated.",
-      "postingAgeDays": 21
+      "postingAgeDays": 23
     },
     {
       "id": "egyptian-banks-team-leader-cti",
@@ -31,7 +571,7 @@
       "snippet": "CTI, malware/TTP, IR support.",
       "missingVerification": "Aggregator only; exact Workable URL not retrieved.",
       "eligibilityNote": "Lead bar, CTIA preferred; sponsorship not stated.",
-      "postingAgeDays": 29
+      "postingAgeDays": 31
     },
     {
       "id": "sirar-application-security-l2-l3",
@@ -46,7 +586,7 @@
       "snippet": "AppSec SME, DLP/EDR/XDR, SIEM.",
       "missingVerification": "Aggregator only; sirar employer/ATS posting not found.",
       "eligibilityNote": "L2/L3 5+yr bar; sponsorship not stated.",
-      "postingAgeDays": 0
+      "postingAgeDays": 2
     },
     {
       "id": "sirar-network-security-l3",
@@ -61,7 +601,7 @@
       "snippet": "Firewalls IDS/IPS VPN SIEM.",
       "missingVerification": "Aggregator only; sirar employer/ATS posting not found.",
       "eligibilityNote": "L3 5+yr bar; sponsorship not stated.",
-      "postingAgeDays": 0
+      "postingAgeDays": 2
     },
     {
       "id": "sirar-cybersecurity-operations-lead",
@@ -76,7 +616,7 @@
       "snippet": "L3 security operations.",
       "missingVerification": "Aggregator only; sirar employer/ATS posting not found.",
       "eligibilityNote": "Lead 6+yr bar; sponsorship not stated.",
-      "postingAgeDays": 0
+      "postingAgeDays": 2
     },
     {
       "id": "tabby-information-security-specialist-grc",
@@ -91,7 +631,7 @@
       "snippet": "ISO27001/SAMA/PCI-DSS GRC.",
       "missingVerification": "Aggregator only; Tabby employer/ATS posting not retrieved.",
       "eligibilityNote": "1-3yr GRC fit; relocation support stated.",
-      "postingAgeDays": 68
+      "postingAgeDays": 70
     },
     {
       "id": "emirates-nbd-manager-forensics-ir",
@@ -106,7 +646,7 @@
       "snippet": "DFIR CSIRT SOC.",
       "missingVerification": "Aggregator only; employer/ATS posting not found.",
       "eligibilityNote": "Manager bar, old posting; sponsorship not stated.",
-      "postingAgeDays": 423
+      "postingAgeDays": 425
     },
     {
       "id": "cib-vulnerability-management-officer",
@@ -121,7 +661,7 @@
       "snippet": "Vuln scanning remediation.",
       "missingVerification": "Aggregator only; CIB employer/ATS posting not retrieved.",
       "eligibilityNote": "3-7yr bar; sponsorship not stated.",
-      "postingAgeDays": 393
+      "postingAgeDays": 395
     },
     {
       "id": "du-network-security-engineer-uaen",
@@ -136,7 +676,7 @@
       "snippet": "Network/security implementation.",
       "missingVerification": "Aggregator only; du Oracle employer URL not retrieved.",
       "eligibilityNote": "UAE nationals only, 4+yr; sponsorship not stated.",
-      "postingAgeDays": 27
+      "postingAgeDays": 29
     },
     {
       "id": "cipher-senior-penetration-tester-riyadh-raw",
@@ -151,7 +691,7 @@
       "snippet": "",
       "missingVerification": "Employer/ATS posting not found; aggregator copy only",
       "eligibilityNote": "Senior 5+y, OSCP-type, Riyadh commute; sponsorship not stated; ~32d",
-      "postingAgeDays": 32
+      "postingAgeDays": 34
     },
     {
       "id": "cyberknight-solutions-architect-baghdad-raw",
@@ -196,7 +736,7 @@
       "snippet": "",
       "missingVerification": "Employer/ATS posting not found; BuiltIn copy only",
       "eligibilityNote": "2-4y senior-eng, CCNA/CCNP pref; sponsorship not stated; ~47d",
-      "postingAgeDays": 47
+      "postingAgeDays": 49
     },
     {
       "id": "valon-senior-security-analyst-raw",
@@ -211,7 +751,7 @@
       "snippet": "GRC frameworks, audits, risk register.",
       "missingVerification": "Employer/ATS posting not opened; only Jobspresso aggregator verified open.",
       "eligibilityNote": "Senior GRC, US remote; sponsorship not stated.",
-      "postingAgeDays": 8
+      "postingAgeDays": 10
     },
     {
       "id": "leading-edge-junior-cybersecurity-analyst-riyadh",
@@ -226,7 +766,7 @@
       "snippet": "SIEM, NCA, Saudi, 4y",
       "missingVerification": "Aggregator only; employer/ATS not found",
       "eligibilityNote": "Saudi mandatory; sponsorship not stated",
-      "postingAgeDays": 48
+      "postingAgeDays": 50
     },
     {
       "id": "smartcyber-junior-grc-consultant-riyadh",
@@ -241,7 +781,7 @@
       "snippet": "NCA GRC Saudi",
       "missingVerification": "LinkedIn only; employer/ATS not found",
       "eligibilityNote": "Saudi bar; sponsorship not stated",
-      "postingAgeDays": 7
+      "postingAgeDays": 9
     },
     {
       "id": "k-holding-group-it-help-desk-sheikh-zayed",
@@ -256,7 +796,7 @@
       "snippet": "AD M365 ticketing",
       "missingVerification": "LinkedIn only; employer/ATS not found",
       "eligibilityNote": "2+y; sponsorship not stated",
-      "postingAgeDays": 18
+      "postingAgeDays": 20
     },
     {
       "id": "pragmatike-senior-soc-analyst-remotive-raw",
@@ -271,7 +811,7 @@
       "snippet": "24/7 SOC alert triage, SIEM/EDR/Microsoft Sentinel and Defender, cloud security.",
       "missingVerification": "Aggregator-only (Remotive): employer's own careers or named-ATS posting not found; Pragmatike recruiting for unnamed international organisation.",
       "eligibilityNote": "Senior 5+ years, LATAM-only remote; sponsorship not stated.",
-      "postingAgeDays": 14
+      "postingAgeDays": 16
     },
     {
       "id": "rfa-soc-analyst-remotive-raw",
@@ -286,7 +826,7 @@
       "snippet": "SOC monitoring with SIEM/EDR, incident escalation, 9:30AM-6:30PM PHT shift.",
       "missingVerification": "Aggregator-only (Remotive): RFA employer careers or named-ATS posting not found.",
       "eligibilityNote": "Philippines location restriction; SC-200 certification required; sponsorship not stated.",
-      "postingAgeDays": 26
+      "postingAgeDays": 28
     },
     {
       "id": "ruvos-security-operations-analyst-ii-remotive-raw",
@@ -301,7 +841,7 @@
       "snippet": "AWS Security Hub/GuardDuty, CrowdStrike SIEM, Jira remediation tickets, detection tuning.",
       "missingVerification": "Aggregator-only (Remotive): Ruvos employer careers or named-ATS posting not found.",
       "eligibilityNote": "Must reside in United States; 200-level+ AWS certification required; sponsorship not stated.",
-      "postingAgeDays": 21
+      "postingAgeDays": 23
     },
     {
       "id": "graylog-senior-detection-engineer-remoteok-raw",
@@ -316,7 +856,7 @@
       "snippet": "SIEM detection content, MITRE ATT&CK coverage, Sigma/Lucene, detection-as-code.",
       "missingVerification": "Aggregator-only (Remote OK): Graylog employer careers or named-ATS posting not found.",
       "eligibilityNote": "Senior, US-only; sponsorship not stated.",
-      "postingAgeDays": 15
+      "postingAgeDays": 17
     },
     {
       "id": "venon-solutions-soc-analyst-defender-sentinel-himalayas-raw",
@@ -331,7 +871,7 @@
       "snippet": "Defender XDR and Sentinel incident triage, identity threats, KQL.",
       "missingVerification": "Aggregator-only (Himalayas): Venon Solutions employer careers or named-ATS posting not found.",
       "eligibilityNote": "LATAM-only independent contractor, advanced English B2/C1/C2; sponsorship not stated.",
-      "postingAgeDays": 13
+      "postingAgeDays": 15
     },
     {
       "id": "isec-senior-soc-analyst-l2-cairo-referso",
@@ -346,7 +886,7 @@
       "snippet": "QRadar admin hunting vuln mgmt onsite Cairo.",
       "missingVerification": "Aggregator-only Referso; employer own or named ATS not found.",
       "eligibilityNote": "Senior L2 3+y QRadar; sponsorship not stated; 2026-11-17/37d.",
-      "postingAgeDays": 37
+      "postingAgeDays": 39
     },
     {
       "id": "caliberly-l2-security-analyst-dubai",
@@ -361,7 +901,7 @@
       "snippet": "Sentinel KQL CrowdStrike Defender MITRE 24/7.",
       "missingVerification": "careers-page.com is not a named ATS; employer own-domain/named ATS not confirmed.",
       "eligibilityNote": "L2 3-5y Sentinel CrowdStrike; sponsorship not stated; 2026-11-12/42d.",
-      "postingAgeDays": 42
+      "postingAgeDays": 44
     },
     {
       "id": "fixed-solutions-soc-team-lead-talentapply",
@@ -376,7 +916,7 @@
       "snippet": "Lead SOC SIEM SOAR MSSP ISO27001.",
       "missingVerification": "Aggregator-only TalentApply; employer own/named ATS not found.",
       "eligibilityNote": "Lead 7+y; sponsorship not stated; 2026-12-08/16d.",
-      "postingAgeDays": 16
+      "postingAgeDays": 18
     },
     {
       "id": "peznet-support-engineer-egypt-tanqeeb",
@@ -391,7 +931,7 @@
       "snippet": "Remote MSP M365 Entra Intune AD networking.",
       "missingVerification": "Aggregator-only TanQeeb/Wuzzuf; employer own/named ATS not found.",
       "eligibilityNote": "Egypt-based US hours C1/C2 contractor; sponsorship not stated; 2026-12-02/22d.",
-      "postingAgeDays": 22
+      "postingAgeDays": 24
     },
     {
       "id": "ferrometalco-it-section-head-alexandria-wuzzuf",
@@ -406,7 +946,7 @@
       "snippet": "IT ops servers networks firewalls supervision.",
       "missingVerification": "Aggregator-only Wuzzuf; employer own/named ATS not found.",
       "eligibilityNote": "Head 7-10y; sponsorship not stated; 2026-12-16/8d.",
-      "postingAgeDays": 8
+      "postingAgeDays": 10
     },
     {
       "id": "shiny-white-information-technology-director-cairo-wuzzuf",
@@ -421,7 +961,7 @@
       "snippet": "IT strategy infrastructure network security.",
       "missingVerification": "Aggregator-only Wuzzuf; employer own/named ATS not found.",
       "eligibilityNote": "Director extensive leadership; sponsorship not stated; 2026-12-07/17d.",
-      "postingAgeDays": 17
+      "postingAgeDays": 19
     },
     {
       "id": "freshworks-senior-soc-analyst-bengaluru-raw",
@@ -436,7 +976,7 @@
       "snippet": "Senior SOC Analyst, Bengaluru onsite, SIEM/XDR/cloud, 3-5 years, CEH/GCIH/GCIA desirable.",
       "missingVerification": "Employer SmartRecruiters posting URL not located/opened; only aggregator copies (opening.live etc.) opened, so unverified",
       "eligibilityNote": "Senior 3-5y bar; CEH desirable (held); sponsorship not stated; posted 2026-12-23 (1 day)",
-      "postingAgeDays": 1
+      "postingAgeDays": 3
     },
     {
       "id": "extrahop-security-analyst-i-raw",
@@ -451,7 +991,7 @@
       "snippet": "Security Analyst I, remote US, $70-85k, 0-2 years, SIEM/NDR/EDR, MITRE.",
       "missingVerification": "Employer Greenhouse posting URL not located/opened; only aggregator copy opened, so unverified",
       "eligibilityNote": "0-2y SOC fit, Splunk/ELK/MITRE; US remote, sponsorship not stated; posted 2026-12-23 (1 day)",
-      "postingAgeDays": 1
+      "postingAgeDays": 3
     },
     {
       "id": "breadfast-information-technology-help-desk-raw",
@@ -466,7 +1006,7 @@
       "snippet": "IT Help Desk Specialist, Cairo, 0-2 years, hardware/software/network support across offices/branches.",
       "missingVerification": "Employer/Freshteam careers posting not located/opened; only Apply Edge aggregator copy opened, so unverified",
       "eligibilityNote": "Cairo 0-2y fit, networking/firewall knowledge; sponsorship not stated (Egypt role); posted 2026-12-23 (1 day)",
-      "postingAgeDays": 1
+      "postingAgeDays": 3
     },
     {
       "id": "capgemini-soc-imr-analyst-cairo-raw",
@@ -481,7 +1021,7 @@
       "snippet": "Major incident response, SIEM/EDR, Splunk ES/CrowdStrike.",
       "missingVerification": "Capgemini employer/ATS posting not located/opened; only aggregator page opened, deadline 2027-02-25",
       "eligibilityNote": "3 years/certification bar; sponsorship not stated",
-      "postingAgeDays": 27
+      "postingAgeDays": 29
     },
     {
       "id": "ally-soc-1-analyst-charlotte-detroit-raw",
@@ -496,7 +1036,7 @@
       "snippet": "L1 SOC Splunk CrowdStrike Proofpoint 24x7.",
       "missingVerification": "Ally employer/named ATS posting not found/opened; aggregator only.",
       "eligibilityNote": "L1 hybrid US; sponsorship not stated; unverified.",
-      "postingAgeDays": 2
+      "postingAgeDays": 4
     },
     {
       "id": "techmantra-l1-soc-analyst-dubai-raw",
@@ -526,7 +1066,7 @@
       "snippet": "Ensure internal systems follow ENBD Group Security Standards, vulnerability management, encryption/key management, security log review.",
       "missingVerification": "Employer/ATS posting not found: only LinkedIn (and bankygate copy) located; Emirates NBD careers posting for this Egypt role missing",
       "eligibilityNote": "1-3y banking experience bar; sponsorship not stated; aggregator-only lead",
-      "postingAgeDays": 3
+      "postingAgeDays": 5
     },
     {
       "id": "banque-misr-infosec-policy-procedures-senior-officer-raw",
@@ -541,7 +1081,7 @@
       "snippet": "Draft/review InfoSec policies mapped to CBE framework, ISO 27001:2022 and PCI DSS.",
       "missingVerification": "Employer/ATS posting not found: only LinkedIn located; Banque Misr careers posting missing",
       "eligibilityNote": "BAR: senior 3-6y GRC; English and Arabic writing; sponsorship not stated",
-      "postingAgeDays": 22
+      "postingAgeDays": 24
     },
     {
       "id": "banque-misr-infosec-planning-reporting-senior-officer-raw",
@@ -556,7 +1096,7 @@
       "snippet": "Banque Misr InfoSec planning and reporting senior officer, Cairo.",
       "missingVerification": "Employer/ATS posting not found: only LinkedIn located and full requirements not in page text; Banque Misr careers posting missing",
       "eligibilityNote": "BAR: senior officer, mid-senior; sponsorship not stated",
-      "postingAgeDays": 22
+      "postingAgeDays": 24
     },
     {
       "id": "tabby-information-security-engineer-soc-l2-raw",
@@ -571,7 +1111,7 @@
       "snippet": "SIEM/SOAR/EDR monitoring, incident response, detection tuning, CTI in Riyadh fintech SOC.",
       "missingVerification": "Employer/ATS posting not found: only TheJob aggregator copy sourced from Tabby careers; Tabby employer/ATS URL missing",
       "eligibilityNote": "BAR: SOC L2, 2-3y; posted 2026-09-09 (105 days ago); sponsorship not stated",
-      "postingAgeDays": 106
+      "postingAgeDays": 108
     },
     {
       "id": "tabby-senior-specialist-information-security-grc-raw",
@@ -586,7 +1126,7 @@
       "snippet": "Lead GRC across CSF, NCA ECC, ISO 27001, PCI-DSS in UAE fintech environment.",
       "missingVerification": "Employer/ATS posting not found: only TheJob aggregator copy; Tabby employer/ATS URL missing",
       "eligibilityNote": "BAR: senior 3+y; ISO 27001 Lead Implementer required, CRISC/CISM required or in progress; sponsorship not stated",
-      "postingAgeDays": 30
+      "postingAgeDays": 32
     },
     {
       "id": "mobily-infotech-pdpl-compliance-data-privacy-manager-raw",
@@ -601,7 +1141,7 @@
       "snippet": "Build PDPL compliance framework aligned to SDAIA, SAMA, NCA ECC, ISO 27001/27701.",
       "missingVerification": "Employer/ATS posting not found: only LinkedIn located; Mobily careers posting missing",
       "eligibilityNote": "BAR: director/manager PDPL and SAMA compliance; sponsorship not stated",
-      "postingAgeDays": 7
+      "postingAgeDays": 9
     },
     {
       "id": "ooredoo-kuwait-manager-soc-fasttelco-raw",
@@ -646,7 +1186,7 @@
       "snippet": "SIEM/EDR triage, cloud IR, SOAR, Google SecOps detections.",
       "missingVerification": "Employer/Greenhouse ATS posting not located/opened; only Working Nomads aggregator page opened and confirmed live.",
       "eligibilityNote": "Senior, US-only remote tiers, sponsorship not stated.",
-      "postingAgeDays": 7
+      "postingAgeDays": 9
     },
     {
       "id": "bluevoyant-soc-security-analyst-l2",
@@ -676,7 +1216,7 @@
       "snippet": "SIEM monitoring, L1 triage, Splunk/QRadar/Sentinel advantage.",
       "missingVerification": "Employer Keka careers page could not be read/opened to the specific posting; only SecRoles aggregator page opened and confirmed live.",
       "eligibilityNote": "Emirati nationals only, UAE-accredited university, GPA 2.5+, graduated 2024-2026; sponsorship not stated.",
-      "postingAgeDays": 2
+      "postingAgeDays": 4
     },
     {
       "id": "launchdarkly-security-analyst-grc",
@@ -766,7 +1306,7 @@
       "snippet": "Lead KSA cybersecurity GRC function, policies, risk register, NCA ECC/CCC audits and CISO reporting.",
       "missingVerification": "Aggregator-only (Sabbar page opened 2026-12-23); ByteDance own careers posting for KSA Cybersecurity GRC Lead not found, so not verified.",
       "eligibilityNote": "Lead bar: 5-10 years GRC, NCA ECC/CCC compliance; sponsorship not stated; work mode not stated on Sabbar page.",
-      "postingAgeDays": 29
+      "postingAgeDays": 31
     },
     {
       "id": "naguib-selim-internal-audit-senior-specialist-cairo-wuzzuf-raw",
@@ -781,7 +1321,7 @@
       "snippet": "Risk-based internal audits incl. IT areas, IIA Standards, control testing, compliance and governance assurance.",
       "missingVerification": "Aggregator-only (Wuzzuf page opened 2026-12-23, posted 9 days ago); employer's own careers/ATS posting not found, so not verified.",
       "eligibilityNote": "Senior bar: 5+ years audit, Commerce/Accounting degree; CIA/CISA/CPA/ACCA highly preferred; sponsorship not stated; work mode not stated.",
-      "postingAgeDays": 10
+      "postingAgeDays": 12
     },
     {
       "id": "sophos-threat-analyst-1-ashby-raw",
@@ -796,7 +1336,7 @@
       "snippet": "MDR Threat Analyst 1.",
       "missingVerification": "Ashby not named ATS; no employer/named-ATS posting found.",
       "eligibilityNote": "Must reside/authorised Romania; sponsorship not stated; 2026-12-17/6d.",
-      "postingAgeDays": 7
+      "postingAgeDays": 9
     },
     {
       "id": "vultr-senior-compliance-analyst-ashby-raw",
@@ -811,7 +1351,7 @@
       "snippet": "SOC2/ISO27001 GRC.",
       "missingVerification": "Ashby not named ATS; no employer/named-ATS posting found.",
       "eligibilityNote": "Senior US states only; sponsorship not stated; 2026-12-17/6d.",
-      "postingAgeDays": 7
+      "postingAgeDays": 9
     },
     {
       "id": "pragmatike-security-operations-analyst-remotive-raw",
@@ -826,7 +1366,7 @@
       "snippet": "24/7 SOC SIEM/EDR.",
       "missingVerification": "Aggregator-only; unnamed client, no employer/named-ATS posting.",
       "eligibilityNote": "5+ yrs LATAM; sponsorship not stated; 2026-12-02/21d.",
-      "postingAgeDays": 22
+      "postingAgeDays": 24
     },
     {
       "id": "xsolla-incident-security-operations-lead-remoteok-raw",
@@ -841,7 +1381,7 @@
       "snippet": "Incident commander SOC/NOC.",
       "missingVerification": "Aggregator-only; no employer/named-ATS URL found.",
       "eligibilityNote": "Lead Canada only; sponsorship not stated; 2026-12-22/1d.",
-      "postingAgeDays": 2
+      "postingAgeDays": 4
     },
     {
       "id": "talents-tide-soc-analyst-abu-dhabi-raw",
@@ -856,7 +1396,7 @@
       "snippet": "SIEM triage Emirati fresh grads.",
       "missingVerification": "Recruiter/confidential client; no employer/named-ATS posting.",
       "eligibilityNote": "Emirati mandatory; sponsorship not stated; 2026-08-22/123d.",
-      "postingAgeDays": 124
+      "postingAgeDays": 126
     },
     {
       "id": "gcs-recruitment-soc-analysts-junior-to-senior-uae",
@@ -871,7 +1411,7 @@
       "snippet": "Multiple SOC Analysts junior to senior, Microsoft Sentinel/Defender XDR, SIEM/SOAR/EDR, visa sponsorship, relocation 2027.",
       "missingVerification": "Employer is an unnamed international cybersecurity company; no employer careers or named-ATS posting found, only TalentIn aggregator page opened.",
       "eligibilityNote": "Bar: 2-10y, Sentinel/Defender XDR; employment visa sponsorship and relocation stated; workplace type not stated.",
-      "postingAgeDays": 3
+      "postingAgeDays": 5
     },
     {
       "id": "netfence-technologies-l2-soc-analyst-dubai",
@@ -886,7 +1426,7 @@
       "snippet": "Onsite Dubai L2 SOC, SIEM/SOAR/vuln management/DFIR/CTH/CTI, CV by email.",
       "missingVerification": "No employer careers or named-ATS posting found; only LinkedIn company post with email apply route opened.",
       "eligibilityNote": "Bar: L2 experienced; sponsorship not stated; apply by email/DM per post.",
-      "postingAgeDays": 15
+      "postingAgeDays": 17
     },
     {
       "id": "dts-solution-soc-analyst-tier-1-dubai-glassdoor-raw",
@@ -901,7 +1441,7 @@
       "snippet": "HawkEye CSOC Elastic Splunk Wazuh",
       "missingVerification": "No employer/ATS posting found; Glassdoor only, email hr@dts-solution.com stated. Missing employer/ATS URL, mode, sponsorship.",
       "eligibilityNote": "3+y Tier1, sponsorship not stated, unverified",
-      "postingAgeDays": 28
+      "postingAgeDays": 30
     },
     {
       "id": "tridy-soc-analyst-l1-qatar-jobqatar-raw",
@@ -916,7 +1456,7 @@
       "snippet": "Google SecOps SIEM/EDR, apply before 27 Jan 2027.",
       "missingVerification": "No employer/named-ATS posting found; only JobQatar aggregator opened with apply button.",
       "eligibilityNote": "5+yr bar; sponsorship not stated; aggregator only.",
-      "postingAgeDays": 11
+      "postingAgeDays": 13
     },
     {
       "id": "zoho-soc-analyst-l1-riyadh-needajob-raw",
@@ -931,7 +1471,7 @@
       "snippet": "24/7 SIEM/EDR triage Riyadh.",
       "missingVerification": "No Zoho employer/named-ATS posting found; only NeedAJob aggregator opened.",
       "eligibilityNote": "0-2yr L1 fit; sponsorship not stated; aggregator only.",
-      "postingAgeDays": 2
+      "postingAgeDays": 4
     },
     {
       "id": "fawry-soc-senior-manager-raw",
@@ -946,7 +1486,7 @@
       "snippet": "Lead 24/7 SOC, SIEM/SOAR/EDR/TI, CBE/FRA/PCI/ISO.",
       "missingVerification": "No Fawry employer careers or named-ATS posting found; only LinkedIn post opened",
       "eligibilityNote": "Senior manager bar; sponsorship not stated; email apply in post",
-      "postingAgeDays": 30
+      "postingAgeDays": 32
     },
     {
       "id": "banque-misr-enterprise-security-architect-raw",
@@ -976,7 +1516,7 @@
       "snippet": "Entry-level remote Junior SOC Analyst for federal health program.",
       "missingVerification": "Employer own careers posting or named ATS (Workable/Greenhouse/Lever/SmartRecruiters/Workday/Teamtailor/Zoho) not found; only Recruiterflow/Remotive/LinkedIn copies opened",
       "eligibilityNote": "US citizen + Active Secret + Security+/DoD 8140 IAT-II; sponsorship not stated",
-      "postingAgeDays": 38
+      "postingAgeDays": 40
     },
     {
       "id": "antigen-security-soc-analyst-i-remote-raw",
@@ -991,7 +1531,7 @@
       "snippet": "Front-line SOC Analyst I across customer SIEM/EDR/identity environments.",
       "missingVerification": "BambooHR is not a named ATS in the rules and no employer-domain posting was found; missing named-ATS/employer careers verification",
       "eligibilityNote": "US citizenship required, US-based remote; sponsorship not stated",
-      "postingAgeDays": 21
+      "postingAgeDays": 23
     },
     {
       "id": "ali-bin-ali-soc-engineer-doha-bayt-raw",
@@ -1006,7 +1546,7 @@
       "snippet": "MSOC platform engineering: SIEM, SOAR, EDR, MISP, Splunk/QRadar/Sentinel, KQL.",
       "missingVerification": "Aggregator-only Bayt posting opened; employer careers or named ATS posting not found.",
       "eligibilityNote": "3-6 years and Splunk/QRadar/Sentinel certification required; sponsorship not stated; posted 2026-12-17, age 5 days.",
-      "postingAgeDays": 7
+      "postingAgeDays": 9
     },
     {
       "id": "devoteam-morocco-soc-analyst-n1-rabat-tanqeeb-raw",
@@ -1021,7 +1561,7 @@
       "snippet": "SIEM monitoring QRadar/LogRhythm/Splunk, playbooks, MITRE ATT&CK.",
       "missingVerification": "Aggregator-only TanQeeb posting opened; Devoteam employer/ATS posting not found.",
       "eligibilityNote": "French and English fluency required; CEH desired; sponsorship not stated; posted 2026-11-27, age 25 days.",
-      "postingAgeDays": 27
+      "postingAgeDays": 29
     },
     {
       "id": "dicetek-soc-analyst-l2-abu-dhabi-tanqeeb-raw",
@@ -1036,7 +1576,7 @@
       "snippet": "Operational SOC L1/L2/L3 augmentation weighted to L2, Microsoft security.",
       "missingVerification": "Aggregator-only TanQeeb posting opened (employer Dicetek LLC on Naukrigulf list); employer/ATS posting not found.",
       "eligibilityNote": "L2 bar, Sentinel/Defender XDR/KQL; sponsorship not stated; posted 2026-12-06, age 16 days.",
-      "postingAgeDays": 18
+      "postingAgeDays": 20
     },
     {
       "id": "cpx-lead-analyst-soc-monitoring-abu-dhabi-tanqeeb-raw",
@@ -1051,7 +1591,7 @@
       "snippet": "Lead SOC monitoring, incident response, mentoring, SIEM management.",
       "missingVerification": "Aggregator-only TanQeeb posting opened; CPX employer/ATS posting not found.",
       "eligibilityNote": "Lead bar 10+ years, CISSP/CISM/GIAC; sponsorship not stated; posted 2026-11-10, age 42 days, still open.",
-      "postingAgeDays": 44
+      "postingAgeDays": 46
     },
     {
       "id": "mhmarkets-senior-soc-security-analyst-dubai-tanqeeb-raw",
@@ -1066,7 +1606,7 @@
       "snippet": "Threat hunting, Sentinel/Splunk/Elastic, KQL, MITRE ATT&CK.",
       "missingVerification": "Aggregator-only TanQeeb posting opened (employer MHMarkets on Naukrigulf list); employer/ATS posting not found.",
       "eligibilityNote": "Senior bar 5-8+ years; sponsorship not stated; posted 2026-11-23, age 29 days.",
-      "postingAgeDays": 31
+      "postingAgeDays": 33
     },
     {
       "id": "nexttec-soc-analyst-team-leader-cairo-talent-raw",
@@ -1081,7 +1621,7 @@
       "snippet": "Lead L1/L2, FortiSIEM/Splunk/QRadar, threat hunting.",
       "missingVerification": "Aggregator-only Talent.com posting opened; employer/ATS posting not found.",
       "eligibilityNote": "Team-leader bar, English must; sponsorship not stated; posted 2026-12-13, age 9 days.",
-      "postingAgeDays": 11
+      "postingAgeDays": 13
     },
     {
       "id": "kna-senior-penetration-tester-giza-wuzzuf-raw",
@@ -1096,7 +1636,7 @@
       "snippet": "Web/mobile/API penetration testing, OWASP, part time.",
       "missingVerification": "Aggregator-only Wuzzuf posting opened; KNA employer/ATS posting not found.",
       "eligibilityNote": "Senior offensive bar 5+ years, OSCP-type preferred; sponsorship not stated; posted 2026-12-18, age 4 days.",
-      "postingAgeDays": 6
+      "postingAgeDays": 8
     },
     {
       "id": "accenture-ot-soc-analyst-level-2-riyadh-gulftalent-raw",
@@ -1126,7 +1666,7 @@
       "snippet": "SIEM/SOAR/EDR, threat hunting, Splunk/QRadar/Elastic.",
       "missingVerification": "Aggregator-only TanQeeb posting opened; Malomatia employer/ATS posting not found.",
       "eligibilityNote": "L3 bar; CEH and CHFI must-have; sponsorship not stated; posted 2026-12-02, age 20 days.",
-      "postingAgeDays": 22
+      "postingAgeDays": 24
     },
     {
       "id": "boubyan-digital-factory-soc-analyst-l2-new-cairo-linkedin-raw",
@@ -1141,7 +1681,7 @@
       "snippet": "SOC engineering/analysis SIEM/EDR/XDR/NDR, SOAR, MITRE ATT&CK.",
       "missingVerification": "Aggregator-only LinkedIn posting opened; Boubyan employer/ATS posting not found.",
       "eligibilityNote": "L2 bar 3-5 years, distinct from applied Junior SOC Analyst; sponsorship not stated; posted 2026-12-09, age 13 days.",
-      "postingAgeDays": 15
+      "postingAgeDays": 17
     },
     {
       "id": "dragos-associate-ot-security-analyst-aus-raw",
@@ -1156,7 +1696,7 @@
       "snippet": "OT Watch triage Australia.",
       "missingVerification": "Employer/ATS posting not located; aggregator only opened",
       "eligibilityNote": "Australia remote 3+ yrs; sponsorship not stated",
-      "postingAgeDays": 10
+      "postingAgeDays": 12
     },
     {
       "id": "huntress-security-operations-analyst-raw",
@@ -1171,7 +1711,7 @@
       "snippet": "SOC EDR/SIEM Australia.",
       "missingVerification": "Direct Greenhouse/employer URL not located; aggregator only opened",
       "eligibilityNote": "Australia Perth hours 2+ yrs; sponsorship not stated",
-      "postingAgeDays": 16
+      "postingAgeDays": 18
     },
     {
       "id": "tp-information-security-analyst-maadi-raw",
@@ -1186,7 +1726,7 @@
       "snippet": "SOC Threat Hunter / SOC III Analyst: TTP tracking, packet/DNS/proxy/NetFlow forensics, advanced queries and incident response.",
       "missingVerification": "Aggregator-only lead: no TP/Teleperformance employer careers posting or named ATS posting found; employer/ATS verification missing.",
       "eligibilityNote": "SOC III threat-hunter bar: 3+ years, MITRE ATT&CK required, SANS/OffSec certs desired; work mode, nationality and sponsorship not stated.",
-      "postingAgeDays": 8
+      "postingAgeDays": 10
     },
     {
       "id": "beeezcrowd-soc-analyst-level-2-amman-raw",
@@ -1216,7 +1756,7 @@
       "snippet": "Resident onsite rotating 12-hour shifts leading Tier 1 analysts; Elastic, Fortinet, Wireshark, Arkime, MISP nice to have.",
       "missingVerification": "Aggregator/social-post lead only: no Intercom Enterprises employer careers posting or named ATS posting found; employer/ATS verification missing.",
       "eligibilityNote": "Senior Tier 2 shift-lead bar; Egyptian national required; English and Arabic required; sponsorship not stated.",
-      "postingAgeDays": 35
+      "postingAgeDays": 37
     },
     {
       "id": "zoho-soc-analyst-l3-riyadh-raw",
@@ -1231,7 +1771,7 @@
       "snippet": "SOC L3 escalation point: end-to-end IR, threat hunting, malware analysis, SIEM detection use-cases aligned to MITRE ATT&CK.",
       "missingVerification": "Aggregator-only lead: no Zoho employer careers posting or named ATS posting found for this Riyadh role; employer/ATS verification missing.",
       "eligibilityNote": "L3 bar: 5-10 years, incident response leadership and SIEM management; work mode, nationality and sponsorship not stated.",
-      "postingAgeDays": 36
+      "postingAgeDays": 38
     },
     {
       "id": "nexttec-it-support-specialist-cairo-raw",
@@ -1246,7 +1786,7 @@
       "snippet": "Onsite Cairo IT support: hardware/software troubleshooting, AD, VPN, Windows/macOS/Linux, firewall and antivirus management.",
       "missingVerification": "Aggregator-only lead: no Nexttec employer careers posting or named ATS posting found; employer/ATS verification missing.",
       "eligibilityNote": "Mid-level 3+ year bar; A+/Network+/MCITP preferred; nationality and sponsorship not stated.",
-      "postingAgeDays": 7
+      "postingAgeDays": 9
     },
     {
       "id": "global-corporation-l1-l2-technical-support-officer-cairo-raw",
@@ -1276,8 +1816,7 @@
       "snippet": "Entry-level 0-2y Tier 1 SOC, SIEM/EDR, Splunk/Sentinel/QRadar beneficial. Aggregator page with no country/workplace eligibility; Egypt eligibility unconfirmed, verify on official CrowdStrike careers before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "securityhq-level-1-soc-analyst-qureos-raw",
@@ -1292,8 +1831,7 @@
       "snippet": "0-2y L1 SOC, QRadar/Sentinel exposure, CEH preferred, rotating shifts. Location/workplace and Egypt/Arab eligibility not shown on opened page.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 339,
-      "timesSeen": null
+      "postingAgeDays": 341
     },
     {
       "id": "sag-consulting-junior-it-support-cairo-linkedin-raw",
@@ -1308,8 +1846,7 @@
       "snippet": "Junior IT Support & Systems Engineer, Cairo head office, 1-5 years IT support/systems admin, bachelor CS/CE/IT. LinkedIn post only; apply details in post, verify requirements.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 7,
-      "timesSeen": null
+      "postingAgeDays": 9
     },
     {
       "id": "ntt-data-associate-managed-services-info-sec-analyst-linkedin-raw",
@@ -1324,8 +1861,7 @@
       "snippet": "Entry-level Cyber Defense Centre role, 24/7 rotational shifts, SIEM investigations, CEH/CCNA advantageous. Location/country not shown on opened page, so Egypt/Arab eligibility unconfirmed; hybrid.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "ntt-data-associate-cloud-security-engineer-builtin-raw",
@@ -1340,8 +1876,7 @@
       "snippet": "Entry-level Associate Security Platform Engineer: SIEM/log monitoring, incident detection, firewall/IPS/IDS, CEH/CCNA advantageous. Location not shown, eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "pwc-etic-cybersecurity-associate-german-speaker-hiro-raw",
@@ -1356,8 +1891,7 @@
       "snippet": "PwC ETIC Cairo on-site Associate cybersecurity generalist. Mirror listing states German and English fluency essential, a major gap; verify language requirement before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 32,
-      "timesSeen": null
+      "postingAgeDays": 34
     },
     {
       "id": "orange-egypt-soc-analyst-qureos-raw",
@@ -1372,8 +1906,7 @@
       "snippet": "Orange Egypt SOC Analyst, 24x7 monitoring/investigation/escalation, minimum 6 months similar SOC role. Page date is stale and workplace type not stated; verify still open.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 388,
-      "timesSeen": null
+      "postingAgeDays": 390
     },
     {
       "id": "pwc-morocco-cybersecurity-intern-soc-bayt-raw",
@@ -1388,8 +1921,7 @@
       "snippet": "Bayt aggregate summary: PwC Morocco seeking motivated interns for hands-on Pentesting, Identity and Access Management (IAM) and Security Operations Center (SOC) activities. Direct listing URL, city, workplace type, dates and eligibility not shown on aggregate page - unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "wajda-security-analyst-l1-muscat-indeed-raw",
@@ -1404,8 +1936,7 @@
       "snippet": "Indeed Oman company page lists Security Analyst - L1, Muscat, full-time, easily apply (alongside excluded L3/manager roles). Experience, workplace type and posted date not shown in snippet; page crawl is old - unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "esol-junior-soc-analyst-riyadh-linkedin-raw",
@@ -1420,8 +1951,7 @@
       "snippet": "LinkedIn aggregator post: Junior SOC Analyst Riyadh, Saudi nationals preferred (not stated mandatory), 2-3 years, 24x7 SIEM monitoring, alert triage/escalation, Microsoft Sentinel and Securonix, shift SOC. Apply via recruiter email in post; direct employer listing and date unverified, experience at top of candidate range.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "al-manahry-mills-junior-it-help-desk-nasr-city-linkedin-raw",
@@ -1436,8 +1966,7 @@
       "snippet": "LinkedIn post: fresh graduates 0-2 years, onsite Nasr City, full-time Sat-Thu 9-5, IT/computer graduate, Windows knowledge. Apply via company Facebook DM/WhatsApp in post; original posting date and direct apply link unverified (post circulated Nov).",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "sopra-steria-soc-tier-1-analyst-junior-smartrecruiters-raw",
@@ -1452,8 +1981,7 @@
       "snippet": "Junior/entry-level SOC Tier 1 alert analysis, shift/on-call duties. Location, workplace type and Egypt eligibility not shown on opened page, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "erste-digital-soc-automation-analyst-recruitee-raw",
@@ -1468,8 +1996,7 @@
       "snippet": "Published 2026-12-21. SOAR playbooks, SIEM/EDR, MITRE ATT&CK; hands-on SOC experience expected but years not stated. Location/workplace/Egypt eligibility unconfirmed, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 3,
-      "timesSeen": null
+      "postingAgeDays": 5
     },
     {
       "id": "banque-misr-fresh-graduate-open-application-joblyin-raw",
@@ -1484,8 +2011,7 @@
       "snippet": "Generic open-application channel, not a specific SOC vacancy: listing says fresh graduates incl. engineers/IT graduates for technical roles, roles to look for include IT and systems, and to email CV to the bank channel shown on page. Verify current IT/security openings on official Banque Misr channel before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "remoteglide-soc-analyst-level-1-internship-raw",
@@ -1500,8 +2026,7 @@
       "snippet": "Entry-level SOC L1 internship: monitor/investigate alerts in Splunk, Microsoft Sentinel and Elastic, triage, escalate, document; evening/night shifts for 24/7 SOC. Employer unnamed (recruiter says it is not EOR), country/Egypt-remote eligibility and direct employer apply path not stated, so unverified raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 15,
-      "timesSeen": null
+      "postingAgeDays": 17
     },
     {
       "id": "recorded-future-ransomware-research-intern-startupjobs-raw",
@@ -1516,8 +2041,7 @@
       "snippet": "Winter intern with The Record: collect ransomware data with journalists/threat-intel analysts, open-source research and FOIA requests, maintain tracker. #LI-Remote but Egypt eligibility, dates and direct Greenhouse apply link not shown; FOIA wording suggests US focus, so unverified raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "commit-tier-1-soc-analyst-himalayas-raw",
@@ -1532,8 +2056,7 @@
       "snippet": "Tier 1 SOC, 1+ years, SIEM Splunk/Sentinel/QRadar, EDR. Egypt eligibility not explicit; Mexico timezone and East Asia shifts on page, verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 16,
-      "timesSeen": null
+      "postingAgeDays": 18
     },
     {
       "id": "eurofins-associate-information-security-analyst-remotely-raw",
@@ -1548,8 +2071,7 @@
       "snippet": "0-2 years cybersecurity/IT risk/compliance, AD/M365, risk assessments, phishing simulations. Country/workplace eligibility not shown, verify original SmartRecruiters listing.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 9,
-      "timesSeen": null
+      "postingAgeDays": 11
     },
     {
       "id": "dubizzle-it-support-engineer-dubai-dec15-raw",
@@ -1564,8 +2086,7 @@
       "snippet": "Unnamed Dubai company (11-50 staff), any nationality, AED 4500-5000, 3-6 months experience preferable, troubleshooting, MFA/firewall/vulnerability tasks. Immediate joining demanded - flag for relocation timing. Company name and workplace type not shown, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 9,
-      "timesSeen": null
+      "postingAgeDays": 11
     },
     {
       "id": "injazat-g42-soc-tier-1-monitoring-analyst-abu-dhabi-fresherjobss-raw",
@@ -1580,8 +2101,7 @@
       "snippet": "On-site Abu Dhabi rotational-shift SIEM monitoring (Splunk/Sentinel), phishing triage, EDR/firewall log inspection. Aggregator page only; text says eligible UAE-based or qualified candidates and visa terms confirmed during recruitment, so eligibility and direct employer apply path unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 5,
-      "timesSeen": null
+      "postingAgeDays": 7
     },
     {
       "id": "grifols-egypt-it-technical-support-associate-new-cairo-glam4-raw",
@@ -1596,8 +2116,7 @@
       "snippet": "Service Desk escalation point for on-site issues; Office/Windows 10 and proprietary software troubleshooting via ticketing. Opened page truncated before requirements/experience and work mode, so not fully verified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 4,
-      "timesSeen": null
+      "postingAgeDays": 6
     },
     {
       "id": "ey-cybersecurity-junior-consultant-jobsdato-raw",
@@ -1612,8 +2131,7 @@
       "snippet": "Fresh graduates or 1-2 years cybersecurity; tracks include Cyber Engineer Red/Blue Team, Managed Services, Threat Modelling, Identity Management. Location and work type not stated on opened page, so Egypt/Arab eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "associate-infrastructure-cloud-operations-abu-dhabi-talentin-raw",
@@ -1628,8 +2146,7 @@
       "snippet": "Entry-level fresh-graduate infrastructure/cloud operations in Abu Dhabi: monitoring dashboards, tickets, Windows/Linux, networking, VMware/Azure awareness. Employer unnamed on page; nationality/relocation terms not stated.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "micro1-cybersecurity-challenge-expert-remote-raw",
@@ -1644,8 +2161,7 @@
       "snippet": "Remote contractor AI-training project, Egypt among 58 eligible countries, listed Dec 18 2026. Requires demonstrated TryHackMe/CTF experience; not a SOC role and experience bar unverified, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 6,
-      "timesSeen": null
+      "postingAgeDays": 8
     },
     {
       "id": "confidential-it-helpdesk-casablanca-glassdoor-raw",
@@ -1660,8 +2176,7 @@
       "snippet": "Casablanca IT Helpdesk, CDI, Bac+3, recently graduated in cybersecurity or network systems, possibly first experience. Employer confidential, workplace type not stated, and description also says 4 months ago so freshness is ambiguous — raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 4,
-      "timesSeen": null
+      "postingAgeDays": 6
     },
     {
       "id": "vistas-global-soc-analyst-doha-glassdoor-raw",
@@ -1676,8 +2191,7 @@
       "snippet": "SOC Analyst snippet on Glassdoor Qatar IT list: banking security requirements, information-security policies, regulatory compliance, monitoring security events. Individual listing, date, experience, workplace and apply URL could not be verified — raw only, URL is the list page containing the snippet.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "bahrain-it-support-penetration-tester-fresh-graduate-indeed-raw",
@@ -1692,8 +2206,7 @@
       "snippet": "Bahrain, in person, fresh graduates encouraged. Bachelor's in CS/IT/Cybersecurity; IT support (Windows, Microsoft 365, accounts, connectivity) plus assisting VAPT/web/network security testing, Burp Suite/Nmap/Kali an advantage. Company, city, date and direct apply URL unverified (Indeed list page only) — raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "accesa-junior-soc-analyst-smartrecruiters-raw",
@@ -1708,8 +2221,7 @@
       "snippet": "SOC Analyst Level 1, shift-based live operations; nice-to-have 1-4 years, Microsoft Sentinel/Defender XDR, Elastic Security, KQL, MITRE ATT&CK. Location/workplace/Egypt-remote eligibility not shown on opened page, so unverified raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "khazna-it-help-desk-speedinvest-raw",
@@ -1724,8 +2236,7 @@
       "snippet": "Fintech (CBE prepaid card licence) IT Help Desk Agent: first point of contact, hardware/software/network troubleshooting, ticketing/escalation. Bachelor CS/IT preferred, 1+ year help desk/technical support, Windows/macOS/Linux, networking. Location, work mode and posted date not shown on opened page, so unverified/raw.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "etisalat-misr-noc-front-office-specialist-seekless-raw",
@@ -1740,8 +2251,7 @@
       "snippet": "Entry-level IT NOC Surveillance: 24x7 monitoring of IT/technical networks, fault detection, trouble tickets via HPSM, escalation and shift handover. Telecom/Computer Engineering graduate, CCNA and ITIL Foundation listed. First seen Oct 2026 on aggregator and location/date not confirmed on employer page, so raw.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "sis-global-help-desk-engineer-telecom-linkedin-raw",
@@ -1756,8 +2266,7 @@
       "snippet": "Telecom Managed Services Help Desk Engineer, fresh graduates welcome, 0-3 years telecom, monitor network alarms, fault analysis, work orders/trouble tickets, 12-hour shifts, CCNA a plus. Requires Communications Engineering degree (candidate degree is cybersecurity) and post is older than 3-day window, so raw/unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 25,
-      "timesSeen": null
+      "postingAgeDays": 27
     },
     {
       "id": "global-human-capital-junior-cybersecurity-analyst-dubai-talentin-raw",
@@ -1772,8 +2281,7 @@
       "snippet": "On-site Dubai, entry level recent graduates/final-year students, 0-2 yrs: monitor security alerts, track vulnerabilities/remediation, incident records, SIEM familiarity a plus. Healthcare client not named and posting date unclear (Oct 08 shown), so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "accenture-security-internship-riyadh-jooble-raw",
@@ -1788,8 +2296,7 @@
       "snippet": "Jooble listing published 2026-12-18 for Accenture Security Internship in Riyadh; opened page description is generic consulting-internship text with no SOC duties, workplace type or eligibility confirmed, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 6,
-      "timesSeen": null
+      "postingAgeDays": 8
     },
     {
       "id": "careem-cyber-security-operations-engineer-i-startupjobs-raw",
@@ -1804,8 +2311,7 @@
       "snippet": "SOC L1 analyst role, 24/7 shift schedule, AWS/SaaS/on-prem monitoring, MITRE ATT&CK; minimum 2 years preferred. Remote-first 3 days remote in country + 2 days onsite, but country and posting date not shown on opened page, so Egypt/Arab eligibility unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "devoteam-soc-analyst-l1-24x7-tryremotely-raw",
@@ -1820,8 +2326,7 @@
       "snippet": "Monitor SIEM/IDS/IPS/EDR alerts, triage, escalate verified incidents, documentation and initial IR; Google SecOps/Microsoft Sentinel/CrowdStrike mentioned. Country eligibility and experience years not stated, so unverified for Egypt-based remote.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 15,
-      "timesSeen": null
+      "postingAgeDays": 17
     },
     {
       "id": "neovera-security-analyst-i-weightless-raw",
@@ -1836,8 +2341,7 @@
       "snippet": "Entry-level 24/7 SOC analyst: triage Palo Alto XDR/XSIAM, SentinelOne, Splunk and Microsoft Defender alerts, playbooks, MITRE ATT&CK desired. Remote but no country rule stated on opened page, so Egypt eligibility unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 13,
-      "timesSeen": null
+      "postingAgeDays": 15
     },
     {
       "id": "radiant-technologies-technical-support-engineer-cairo-yallashoghl-raw",
@@ -1852,8 +2356,7 @@
       "snippet": "Arabic listing dated 2026-12-19, full-time Cairo, expected salary EGP 6200. Duties: user technical support by phone/email/field visit, documenting issues, testing hardware/software. Skills: networking basics, hardware/software handling. Templated aggregator text, workplace type and exact experience not clearly stated - unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 5,
-      "timesSeen": null
+      "postingAgeDays": 7
     },
     {
       "id": "classic-light-technical-support-officer-cairo-yallashoghl-raw",
@@ -1868,8 +2371,7 @@
       "snippet": "Arabic listing dated 2026-12-17, flexible work Cairo, expected salary EGP 20000. Duties: answering technical queries, diagnosing software/hardware issues, system updates, technical reports. Templated aggregator text, experience level not clearly stated - unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 7,
-      "timesSeen": null
+      "postingAgeDays": 9
     },
     {
       "id": "illtip-technical-support-engineer-remote-emea-egypt-raw",
@@ -1884,8 +2386,7 @@
       "snippet": "NEW raw hit, employer unnamed on page (open-source analytics database company, details behind app): first-line customer technical support, Egypt explicitly eligible, 24x7 rota. Hands-on support/SQL/cloud experience wanted; seniority and direct apply link unverified, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 7,
-      "timesSeen": null
+      "postingAgeDays": 9
     },
     {
       "id": "jobform-automator-cybersecurity-intern-remote-raw",
@@ -1900,8 +2401,7 @@
       "snippet": "NEW raw hit: remote cybersecurity intern, vulnerability scans, config reviews, basic web app testing; foundational cybersecurity/OWASP/networking. Egypt eligibility, pay and direct application route unverified on opened page, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 6,
-      "timesSeen": null
+      "postingAgeDays": 8
     },
     {
       "id": "european-dynamics-junior-it-support-engineer-remote-raw",
@@ -1916,8 +2416,7 @@
       "snippet": "NEW raw hit (page updated recently, published 2026-12-01): remote junior IT support, Service Desk/ServiceNow, minimum 2 years IT experience. EU-institution client context; Egypt eligibility/work authorization unconfirmed, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 23,
-      "timesSeen": null
+      "postingAgeDays": 25
     },
     {
       "id": "kvg-l1-soc-analyst-remote-workpivot-raw",
@@ -1932,8 +2431,7 @@
       "snippet": "Microsoft Sentinel/Defender XDR triage, KQL, runbooks, SC-200 funded; 1+ yr IT support or strong certs/labs. Environment spans Moldova/Romania/Ukraine/Germany/Spain/Philippines/US; Egypt-based eligibility not stated, posted 7 Dec.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 17,
-      "timesSeen": null
+      "postingAgeDays": 19
     },
     {
       "id": "prime-source-front-end-noc-engineer-tier-1-cairo-linkedin-raw",
@@ -1948,8 +2446,7 @@
       "snippet": "0-1 year NOC/Service Desk/IT Operations, fresh grads welcome, 24/7 shift rotation, Smart Village. Found on company page; posting date and direct apply link unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "accenture-network-security-engineer-jeddah-qualifyafrica-raw",
@@ -1964,8 +2461,7 @@
       "snippet": "Onsite Jeddah, operate/support network security services; bachelor's in CS/IT/Cybersecurity or equivalent; no nationality restriction, sponsorship not mentioned, last checked 26 Nov 2026. Experience level not shown, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "ey-cyber-risk-regulatory-internship-cairo-iagora-raw",
@@ -1980,8 +2476,7 @@
       "snippet": "Internship/working student in EY Cyber, Risk & Regulatory Cairo: cyber risk analysis, governance, Responsible AI, reports; students from business/engineering/technology; strong English, German/Dutch valuable. Direct apply page not isolated.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "bdo-associate-it-advisory-akilconnect-raw",
@@ -1996,8 +2491,7 @@
       "snippet": "IT Advisory associate supporting technology risk, IT audit and cybersecurity engagements, control testing and vulnerability assessment; 1-3 years. Opened page returned Opportunity Not Found and location was not shown, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 30,
-      "timesSeen": null
+      "postingAgeDays": 32
     },
     {
       "id": "live-in-the-cloud-me-junior-it-help-desk-dubai-glassdoor-raw",
@@ -2012,8 +2506,7 @@
       "snippet": "Glassdoor Dubai IT technician listing (crawled 6 days ago, Dec 2026): Junior IT Help Desk Support Technician, Dubai, AED 1,500-2,000 employer provided, Easy Apply; log, update and close support tickets. Direct job page, exact posted date, experience and workplace type not verified - raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "fawry-plus-junior-it-support-engineer-egjobank-raw",
@@ -2028,8 +2521,7 @@
       "snippet": "0-2 years, first/second-level support, Windows, TCP/IP/DNS/DHCP, ticketing, branch visits, shifts/on-call. Page opened with full details but published date is old (2026-07-23), so confirm still open before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 154,
-      "timesSeen": null
+      "postingAgeDays": 156
     },
     {
       "id": "mashreq-network-engineer-egypt-linkedin-raw",
@@ -2044,8 +2536,7 @@
       "snippet": "Entry level, full-time banking Network Services role: network infrastructure administration, system administration, documentation, performance tuning, troubleshooting for onsite and work-from-home setups. Experience years and exact city/workplace not shown on opened page.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "boubyan-consulting-cybersecurity-analyst-kuwait-sha5r-raw",
@@ -2060,8 +2551,7 @@
       "snippet": "Cybersecurity Auditor/Analyst: readiness assessments, security control testing, gap identification and remediation with client control owners. Experience years not stated on page; verify junior eligibility before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 28,
-      "timesSeen": null
+      "postingAgeDays": 30
     },
     {
       "id": "ez-bank-it-network-engineer-cairo-applyedge-raw",
@@ -2076,8 +2566,7 @@
       "snippet": "Entry level per LinkedIn mirror, but responsibilities are advanced: ACI fabric/APIC, BGP/OSPF, F5 BIG-IP, Infoblox, Cisco voice, SolarWinds/Ivanti. Experience years not shown; verify level before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "tyler-technologies-associate-soc-analyst-freehire-raw",
@@ -2092,8 +2581,7 @@
       "snippet": "Entry-level 0-2 years, SIEM alert monitoring/triage/escalation, MITRE ATT&CK preferred. Published 2026-12-18. Location/workplace/country eligibility not shown on opened page, so unverified raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 6,
-      "timesSeen": null
+      "postingAgeDays": 8
     },
     {
       "id": "remotewriterglobal-it-helpdesk-support-specialist-raw",
@@ -2108,8 +2596,7 @@
       "snippet": "Entry-level remote helpdesk role, full training provided, no prior experience required; respond to hardware/software/network support requests by email and tickets. Listed as remote work worldwide with United States preferred, so Egypt eligibility is plausible but not explicitly confirmed; employer legitimacy and terms not independently verified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 6,
-      "timesSeen": null
+      "postingAgeDays": 8
     },
     {
       "id": "avensys-consulting-noc-engineer-riyadh-applyedge-raw",
@@ -2124,8 +2611,7 @@
       "snippet": "Published 2026-12-16. Experienced Dell Infrastructure NOC Engineers; SolarWinds, Dynatrace, network, Windows/Linux OS, shift-based. Years of experience not stated on page - verify 0-2yr eligibility before applying. Apply via page or email in listing.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 8,
-      "timesSeen": null
+      "postingAgeDays": 10
     },
     {
       "id": "inbox-business-technologies-information-security-engineer-riyadh-gulfhire-raw",
@@ -2140,8 +2626,7 @@
       "snippet": "Listed 18 Dec 2026 on GulfHire (sign-up wall for full posting/apply link). On-site Riyadh; monitor security, incident response, vulnerability remediation across network/cloud/endpoint/email. Years not shown in summary; GPEN, PLC/SCADA and ISO 27001 Lead Implementer listed - likely above junior, verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 6,
-      "timesSeen": null
+      "postingAgeDays": 8
     },
     {
       "id": "janna-partners-technical-support-engineer-cairo-yallashoghl-raw",
@@ -2156,8 +2641,7 @@
       "snippet": "Posted 2026-12-19, full-time Cairo, expected salary EGP 8,100. Fresh-graduate technical support: hardware/software support, install/maintain systems, fault reports, user training. Listing text is generic/SEO-style with no workplace type or direct employer contact shown - treat with caution and verify employer before sending documents.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 5,
-      "timesSeen": null
+      "postingAgeDays": 7
     },
     {
       "id": "granulartek-security-analyst-i-soc-remote-seamlesslife-raw",
@@ -2172,8 +2656,7 @@
       "snippet": "Full-time remote SOC analyst monitoring SIEM queues, triaging alerts, escalating per playbooks; basic SIEM/TCP-IP, $20-30/hr. Unverified: aggregator page gives no direct employer apply link and does not state Egypt/worldwide eligibility.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 6,
-      "timesSeen": null
+      "postingAgeDays": 8
     },
     {
       "id": "blu-omega-junior-system-security-analyst-remote-seamlesslife-raw",
@@ -2188,8 +2671,7 @@
       "snippet": "Full-time remote junior role: threat monitoring, vulnerability tracking, mitigation controls; foundational cybersecurity education/certs, $45k-65k. Unverified: aggregator page gives no direct employer apply link and does not state Egypt/worldwide eligibility.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 6,
-      "timesSeen": null
+      "postingAgeDays": 8
     },
     {
       "id": "vulnerability-assessment-analyst-cairo-tanqeeb-raw",
@@ -2204,8 +2686,7 @@
       "snippet": "Vulnerability scanning, CVSS prioritisation, remediation tracking, ISO 27001/PCI-DSS support; basic cybersecurity/networking, Tenable/Qualys/Rapid7 a plus. Company not named on opened page, experience years not stated - unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "it-help-desk-sharqia-tanqeeb-raw",
@@ -2220,8 +2701,7 @@
       "snippet": "Entry level 0-1 years, on-site day/night shift, telecom/technology, AD/network fundamentals. Company not named on opened page - unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 30,
-      "timesSeen": null
+      "postingAgeDays": 32
     },
     {
       "id": "wsp-junior-security-consultant-risk-management-linkedin-raw",
@@ -2236,8 +2716,7 @@
       "snippet": "Entry level, 1-3 years, security risk assessments/TVRA/CPTED - largely physical security, exact base/work mode unclear on page; kept raw.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "michael-page-network-security-implementation-engineer-abu-dhabi-bayt-raw",
@@ -2252,8 +2731,7 @@
       "snippet": "Borderline raw hit only: posted ~2 days ago, workplace and years not shown; Student/Internship career-level label but description asks proven hands-on network/security implementation experience, so junior eligibility unproven. Not counted as verified eligible.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 7,
-      "timesSeen": null
+      "postingAgeDays": 9
     },
     {
       "id": "vodafone-discover-iot-cloud-solutions-2027-egypt-raw",
@@ -2268,8 +2746,7 @@
       "snippet": "12-month Discover graduate rotations in IoT & Cloud Solutions, Egypt, fresh grads 2025/2026/Jan2027. Official page rendered as config JSON in text fetch, so not fully verified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 64,
-      "timesSeen": null
+      "postingAgeDays": 66
     },
     {
       "id": "orange-graduate-program-2027-raw",
@@ -2284,8 +2761,7 @@
       "snippet": "Applications open Jan 18, cybersecurity immersions possible. Requires graduate 2026 or Masters within 3 years, max 18 months experience; country/placement not stated, Egypt eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "deloitte-intern-cyber-enterprise-security-abu-dhabi-talentmate-raw",
@@ -2300,8 +2776,7 @@
       "snippet": "Full-stack/security intern, recent bachelor in CS/engineering, secure coding. Aggregator only, eligibility and dates unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "accenture-coop-security-managed-services-riyadh-qualify-raw",
@@ -2316,8 +2791,7 @@
       "snippet": "On-site Riyadh SOC/managed services, no nationality restriction. Gap: currently enrolled last-year students only; candidate graduated June 2026.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "kpmg-coop-program-riyadh-jeddah-khobar-raw",
@@ -2332,8 +2806,7 @@
       "snippet": "Advisory incl cybersecurity majors, 6 months, Arabic/English. Gap: senior students currently enrolled only; candidate is a graduate.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "sucafina-it-service-desk-agent-smartrecruiters-raw",
@@ -2348,8 +2821,7 @@
       "snippet": "Unverified location/workplace: opened page shows Sucafina service desk agent, 0-1 years, first point of contact, ticketing, hardware/software troubleshooting, networking knowledge, site visits/travel. Location and Egypt/Arab eligibility not shown, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "ei-technologies-mena-it-network-operations-support-smartrecruiters-raw",
@@ -2364,8 +2836,7 @@
       "snippet": "Unverified exact location/workplace: MENA consultancy with Dubai/Lebanon/Saudi offices covering Egypt and Gulf; IT helpdesk, network/systems ops, Windows/AD, TCP/IP/DNS/DHCP/VLAN/VPN/firewall basics. Requires 2-4 years, above candidate profile, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "crypto-com-security-it-support-engineer-lever-raw",
@@ -2380,8 +2851,7 @@
       "snippet": "Unverified location/experience/Egypt eligibility: endpoints, access, patching, support and vulnerability management; page mentions hybrid or remote set-up but no country, workplace or years required in opened text, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "wazuh-detection-engineer-threat-research-remote-raw",
@@ -2396,8 +2866,7 @@
       "snippet": "Early-career, 100% remote, 1-3 years SOC/detection/threat hunting/CTI, MITRE ATT&CK, Wazuh rules/Sigma/EQL/KQL/SPL, Python/Git. Page explicitly says: This position is not open for applications; submitted profiles reviewed once available. Egypt eligibility unconfirmed — monitor, do not treat as open.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 38,
-      "timesSeen": null
+      "postingAgeDays": 40
     },
     {
       "id": "eand-international-holding-cybersecurity-analyst-abu-dhabi-raw",
@@ -2412,8 +2881,7 @@
       "snippet": "Aggregator listing labelled Entry: SIEM monitoring, alert analysis, firewall/IDS logs, Sentinel/Splunk/QRadar/CrowdStrike familiarity, CEH an advantage, prior SOC experience an advantage not stated as required. No direct employer apply link or workplace type verified; old published date — verify on e& careers before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 181,
-      "timesSeen": null
+      "postingAgeDays": 183
     },
     {
       "id": "puvana-water-soc-analyst-egypt-techjunction-raw",
@@ -2428,8 +2896,7 @@
       "snippet": "SIEM/firewall monitoring, alert triage, incident response; bachelor's in cybersecurity/IT; minimum 2+ years SOC experience per aggregator; apply by email per original post. Older posting, experience at top of candidate range — unverified currency.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 60,
-      "timesSeen": null
+      "postingAgeDays": 62
     },
     {
       "id": "aspenview-junior-cti-analyst-saudi-mcafeeinstitute-raw",
@@ -2444,8 +2911,7 @@
       "snippet": "1-3 years CTI/SOC/IR, MITRE ATT&CK, IOC tracking, SIEM/SOAR/TIP platform, OSINT. Page header says Saudi Arabia but body gives no city/workplace/nationality rule and AspenView is a nearshore firm — eligibility and direct apply route unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "fortinet-channel-systems-engineer-cairo-naukrigulf-raw",
@@ -2460,8 +2926,7 @@
       "snippet": "Channel/pre-sales systems engineer, 0-5 years band on listing, network security aptitude (IPSEC, firewall, routing/switching), CISSP beneficial. Individual page returned no text on open, so exact experience floor and apply route unverified; pre-sales rather than SOC.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "xorlab-email-security-analyst-remotive-raw",
@@ -2476,8 +2941,7 @@
       "snippet": "24/7 managed email security: review/classify reported emails, analyse headers/links/attachments, escalate true positives. 1+ years SOC/email security or strong academic/project background. Egypt eligibility unconfirmed, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "frasers-group-junior-grc-analyst-smartrecruiters-raw",
@@ -2492,8 +2956,7 @@
       "snippet": "Technology GRC: risk assessments, ITGC controls testing, IAM assurance, third-party governance, ISO 27001/NIST CSF. Previous IT/audit/risk experience wanted; Egypt/remote eligibility unconfirmed, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "shn-cyber-soc-analyst-level-1-dice-raw",
@@ -2508,8 +2971,7 @@
       "snippet": "Opened listing: 24/7 SOC, SIEM/EDR/email alerts, Splunk/Sentinel/QRadar, MITRE ATT&CK; conflicting 1-2yr and 0-1yr requirements. Egypt eligibility unconfirmed, verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 9,
-      "timesSeen": null
+      "postingAgeDays": 11
     },
     {
       "id": "hr-talent-solutions-remote-it-help-desk-l1-raw",
@@ -2524,8 +2986,7 @@
       "snippet": "0-2 years, fresh graduates with IT certifications encouraged, rotational shifts. Aggregator listing not opened/verified; confirm employer and Egypt eligibility.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 7,
-      "timesSeen": null
+      "postingAgeDays": 9
     },
     {
       "id": "celonis-junior-information-security-analyst-raw",
@@ -2540,8 +3001,7 @@
       "snippet": "Compliance Engineering/GRC, ISO 27001/SOC 2/NIST, SQL/Python. Workplace country and Egypt eligibility unconfirmed; hybrid wording may exclude Egypt-based remote.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "salam-technology-soc-analyst-qatar-jobqatar-raw",
@@ -2556,8 +3016,7 @@
       "snippet": "One-year contract SOC Analyst in Qatar, posted 16 Dec 2026, apply before 30 Jan 2027. Watch/respond to security alerts, analyse incidents, write reports. Requirements only state experience in same field; preference for candidates already living locally in Qatar. Years, workplace type and SIEM stack not stated, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 8,
-      "timesSeen": null
+      "postingAgeDays": 10
     },
     {
       "id": "tawteen-junior-ot-scada-muscat-raw",
@@ -2572,8 +3031,7 @@
       "snippet": "0-2y fresh welcome Nama Dhofar OT; verified details in search, kept raw in this payload.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 44,
-      "timesSeen": null
+      "postingAgeDays": 46
     },
     {
       "id": "smartec-junior-network-cairo-raw",
@@ -2588,8 +3046,7 @@
       "snippet": "0-1y onsite CCNA mandatory immediate.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 70,
-      "timesSeen": null
+      "postingAgeDays": 72
     },
     {
       "id": "new-giza-help-desk-raw",
@@ -2604,8 +3061,7 @@
       "snippet": "Fresh to 2y Windows Office365.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 32,
-      "timesSeen": null
+      "postingAgeDays": 34
     },
     {
       "id": "pentabell-l1-security-alexandria-raw",
@@ -2620,8 +3076,7 @@
       "snippet": "2-3y stretch verify open.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 51,
-      "timesSeen": null
+      "postingAgeDays": 53
     },
     {
       "id": "it-planet-service-desk-cairo-raw",
@@ -2636,8 +3091,7 @@
       "snippet": "0-2y Cairo M365 networks.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "deloitte-cyber-student-brightstar-uae-gulftalent-raw",
@@ -2652,8 +3106,7 @@
       "snippet": "Full time, UAE, any nationality. Brightstar program supporting cyber engagements in Defense and Resilience, Cyber Operate and Enterprise Security. Qualifications: high achieving students in reputable universities, GPA above 2.5. Candidate graduated June 2026, so student eligibility and posted date/workplace type need confirmation before applying; willing to relocate from Egypt if eligible.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "vois-eg-discover-programme-2026-technology-flexa-raw",
@@ -2668,8 +3121,7 @@
       "snippet": "2-year Discover rotational programme for fresh graduates in VOIS Technology, with exposure areas including Cyber Security, DevOps and Cloud Engineering. Bachelor in computer science/computer engineering or relevant. Page does not show posted date, exact city or workplace type, and says apply only via official Vodafone Careers, so direct official apply link still needs verification.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "ntt-data-associate-security-platform-engineer-builtin-raw",
@@ -2684,8 +3136,7 @@
       "snippet": "Entry-level, on-site, 24/7 rotational shifts: SIEM/security tool monitoring, log monitoring, incident detection and response, SOC/CSIRT operations. CCNA preferred, CEH an advantage. Opened page does not state city/country, so Arab/Egypt eligibility is unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 28,
-      "timesSeen": null
+      "postingAgeDays": 30
     },
     {
       "id": "sba-grant-thornton-it-auditor-egypt-dayonejobs-raw",
@@ -2700,8 +3151,7 @@
       "snippet": "IT audit of information systems controls, IT general controls testing, compliance and incident/change management. Bachelor in IT/CS, 2-3 years related experience, ISO 27001/GRCP/ITIL a plus, Arabic and English fluent. Aggregator page; exact city, workplace type and direct employer apply link not shown, and experience is above fresh-graduate level.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 39,
-      "timesSeen": null
+      "postingAgeDays": 41
     },
     {
       "id": "illtip-security-operations-engineer-entry-remote-worldwide-raw",
@@ -2716,8 +3166,7 @@
       "snippet": "Entry-level, open to applicants anywhere in the world; first responder for security alerts, Tier 1 IT support. Employer unnamed on page, apply via app - unverified employer.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "kaust-llm-soc-analyst-internship-owlindex-raw",
@@ -2732,8 +3181,7 @@
       "snippet": "3-6 month KAUST internship on LLM assistant for SOC analysts; full listing/how to apply behind sign-in.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 11,
-      "timesSeen": null
+      "postingAgeDays": 13
     },
     {
       "id": "kaust-decentralized-soc-internship-owlindex-raw",
@@ -2748,8 +3196,7 @@
       "snippet": "3-6 month KAUST D-SOC research internship; sign-in required for full listing.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 11,
-      "timesSeen": null
+      "postingAgeDays": 13
     },
     {
       "id": "dautom-soc-analyst-l1-dubai-raw",
@@ -2764,8 +3211,7 @@
       "snippet": "Acknowledge/validate incidents, escalate to L2, SIEM/EDR false-positive analysis, SOAR ticketing. Experience/workplace not stated on opened page; older post.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 82,
-      "timesSeen": null
+      "postingAgeDays": 84
     },
     {
       "id": "flairstech-technical-support-specialist-cairo-linkedin-raw",
@@ -2780,8 +3226,7 @@
       "snippet": "Windows/IIS/SQL troubleshooting, hybrid Cairo EST shift; years not stated in main post (related posts say 2-3y). Apply maryam.hamed@flairstech.com.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 42,
-      "timesSeen": null
+      "postingAgeDays": 44
     },
     {
       "id": "ansary-laboratories-it-support-help-desk-cairo-linkedin-raw",
@@ -2796,8 +3241,7 @@
       "snippet": "Fresh-0-2y, PC maintenance, TCP/IP/DHCP/DNS, branch field visits; apply via WhatsApp in post. Older post, unverified currency.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 44,
-      "timesSeen": null
+      "postingAgeDays": 46
     },
     {
       "id": "alignerr-ai-emerging-tech-security-analyst-remote-linkedin-raw",
@@ -2812,8 +3256,7 @@
       "snippet": "Entry-level fully remote hourly contract $40-60/hr, probe/evaluate frontier AI models, threat modelling; CEH listed nice-to-have. Egypt eligibility not explicit on opened page - verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "bitfocus-it-systems-analyst-remote-greenhouse-raw",
@@ -2828,8 +3271,7 @@
       "snippet": "Fully distributed remote IT systems/help desk, IAM, security/compliance, 2+ years, $65-80k, apply by 2027-01-31. US benefits (401k) listed; Egypt eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "hire-hangar-msp-technical-support-specialist-remote-ashby-raw",
@@ -2844,8 +3286,7 @@
       "snippet": "Entry-level MSP IT support, AD/Azure AD, TCP/IP/DNS, US time zones, MSP experience mandatory, video application required. Egypt in search location list but page header differs - verify.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 110,
-      "timesSeen": null
+      "postingAgeDays": 112
     },
     {
       "id": "l1-soc-engineer-dubai-linkedin-post-raw",
@@ -2860,8 +3301,7 @@
       "snippet": "LinkedIn post: L1 SOC Engineers Dubai onsite for leading UAE telecom operator via global tech partner, 1-3 years SOC/security monitoring, based in UAE or able to join on short notice. Employer/apply route unverified - short-notice flag.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "tamara-associate-trust-safety-investigator-fincrimecareers-raw",
@@ -2876,8 +3316,7 @@
       "snippet": "Fresh 2026-12-15 fintech role: monitor/review transactions and alerts, investigations with playbooks, Arabic+English, shifts/weekends. Bachelor's CS/economics/statistics/finance, no years stated. Exact work location/workplace not shown on opened page, so unverified/raw; confirm Egypt/Arab location eligibility before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 9,
-      "timesSeen": null
+      "postingAgeDays": 11
     },
     {
       "id": "ncr-atleos-helpdesk-representative-giza-linkedin-raw",
@@ -2892,8 +3331,7 @@
       "snippet": "Entry-level banking helpdesk, Giza, incident management/ATM monitoring, rotating hours. Basic qualification: bilingual French/English (not in candidate profile) and previous helpdesk/customer support; 2+ years preferred. Kept raw due to French requirement and posting date not shown on opened page.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "envision-service-operations-specialist-digital-bank-firstjobby-raw",
@@ -2908,8 +3346,7 @@
       "snippet": "24/7 shift-based first-contact technical support via chat/tickets/email/phone for a digital bank; 1+ years customer-service/service-desk ideally fintech, Intercom/Zendesk/Jira familiarity. Originally posted Sep 2026 and still surfaced Dec 2026, so outside 3-day window; raw only, verify still open.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 104,
-      "timesSeen": null
+      "postingAgeDays": 106
     },
     {
       "id": "mutual-of-omaha-mortgage-jr-security-operations-analyst-workpivot-raw",
@@ -2924,8 +3361,7 @@
       "snippet": "True entry-level Jr SecOps: triage Microsoft Defender alerts, phishing/SOC escalations, threat hunting, vulnerability management. Little/no prior cyber experience expected. $62k-$75k. US benefits listed; Egypt eligibility unconfirmed - verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 7,
-      "timesSeen": null
+      "postingAgeDays": 9
     },
     {
       "id": "pycs-associate-security-analyst-nairobi-wehireafricans-raw",
@@ -2940,8 +3376,7 @@
       "snippet": "Early-career SOC monitoring with Wazuh/ESET/Splunk/Elastic, incident investigation, vulnerability management. 1-2 years SOC/IT/NOC, internships/labs considered. Nairobi listed, remote/Egypt eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 14,
-      "timesSeen": null
+      "postingAgeDays": 16
     },
     {
       "id": "versana-junior-grc-analyst-grcanalystjobs-raw",
@@ -2956,8 +3391,7 @@
       "snippet": "Early-career GRC: due diligence questionnaires, SOC 2 audit evidence, policies/controls. 0-4 years, no prior GRC required. $80k-$130k. Country eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 15,
-      "timesSeen": null
+      "postingAgeDays": 17
     },
     {
       "id": "hostpapa-it-support-analyst-remotive-raw",
@@ -2972,8 +3406,7 @@
       "snippet": "Remotive marks Worldwide. Internal IT support, onboarding/offboarding, hardware/software troubleshooting across countries. Experience level not stated in snippet; older than 3-day window, verify still open.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "flojics-it-support-technician-level-1-remote-egypt-bayt-raw",
@@ -2988,8 +3421,7 @@
       "snippet": "Bayt Egypt listing marked Yesterday: IT Support Technician (Level 1) for a Canadian managed service provider, remote based in Egypt, user account management, software troubleshooting, backup checks. Official Flojics careers page confirms Level 1 role, Remote (Egypt), full-time; experience requirements were not shown on the opened page, so kept as raw pending verification.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 8,
-      "timesSeen": null
+      "postingAgeDays": 10
     },
     {
       "id": "nextciso-junior-grc-analyst-remote-workpivot-raw",
@@ -3004,8 +3436,7 @@
       "snippet": "Tuition-free 6-7 month Junior GRC Analyst apprenticeship for career changers with little/no technical experience; policy maintenance, control evaluation, risk and vendor assessments. Page opened; Egypt eligibility and pay not stated, US federal-law EEO language present, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 9,
-      "timesSeen": null
+      "postingAgeDays": 11
     },
     {
       "id": "msm-technology-help-desk-technician-remote-snpro-raw",
@@ -3020,8 +3451,7 @@
       "snippet": "Junior/entry-level fully remote Tier I/II help desk for a Government client, 0-2 years, Microsoft 365, ticketing/SLA work. Page opened; Egypt eligibility not stated and government-client context may imply local authorization, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 9,
-      "timesSeen": null
+      "postingAgeDays": 11
     },
     {
       "id": "remotewriterglobal-junior-tech-support-generalist-raw",
@@ -3036,8 +3466,7 @@
       "snippet": "Entry-level fully remote tech support via chat/email, no prior experience, training provided, stated remote worldwide (US preferred). Page opened; pay only 'competitive entry-level' and employer legitimacy/details thin, similar retitled variants from same company previously tracked, so kept raw not verified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 9,
-      "timesSeen": null
+      "postingAgeDays": 11
     },
     {
       "id": "american-hospital-dubai-it-security-analyst-naukrigulf-raw",
@@ -3052,8 +3481,7 @@
       "snippet": "2-4 years IT security, healthcare preferred, CISSP mentioned in listing summary; individual Naukrigulf page rendered blank so unverified. Arab role, relocation note applies.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 16,
-      "timesSeen": null
+      "postingAgeDays": 18
     },
     {
       "id": "versatile-solutions-siem-system-engineer-cairo-naukrigulf-raw",
@@ -3068,8 +3496,7 @@
       "snippet": "0-5 years, Cairo; deploy/maintain SIEM, log sources, use cases. Direct job URL not exposed in search results, listing page only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 16,
-      "timesSeen": null
+      "postingAgeDays": 18
     },
     {
       "id": "sita-security-analyst-soc-cairo-naukrigulf-raw",
@@ -3084,8 +3511,7 @@
       "snippet": "1-3 years, Cairo, monitoring/investigating alerts with EDR/XDR per Naukrigulf listing; distinct place from known SITA Amman role. Direct URL not exposed, 30+ days ago in listing.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "eogic-junior-cybersecurity-analyst-cairo-listed-raw",
@@ -3100,8 +3526,7 @@
       "snippet": "Up to ~2 years, energy/OT cybersecurity and governance, Cairo Egypt listed among assignment locations, continuous recruitment with no fixed closing date and no posted date; workplace/assignment not guaranteed, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "multibank-group-junior-technical-support-engineer-dubai-raw",
@@ -3116,8 +3541,7 @@
       "snippet": "Published 2026-12-14; opened page had only company boilerplate, secondary snippet says junior 1-2 years help desk, Microsoft 365/Windows, partly remote within UAE. Requirements unverified, raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "sami-airbus-it-specialist-riyadh-raw",
@@ -3132,8 +3556,7 @@
       "snippet": "On-site entry level, suits 0-3 years, help desk/SLA tickets/accounts/VPN/Wi-Fi/email; dated 2026-12-13 just outside 3-day window, raw rather than fresh verified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 11,
-      "timesSeen": null
+      "postingAgeDays": 13
     },
     {
       "id": "soum-risk-compliance-intern-riyadh-raw",
@@ -3148,8 +3571,7 @@
       "snippet": "On-site Riyadh intern for final-year/fresh graduates incl. Information Systems, Arabic+English, risk register/RCSA/KRIs/SAMA research; finance-compliance GRC, dated 2026-12-13 just outside window.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 11,
-      "timesSeen": null
+      "postingAgeDays": 13
     },
     {
       "id": "roche-diagnostics-kuwait-cybersecurity-intern-raw",
@@ -3164,8 +3586,7 @@
       "snippet": "12-month rotational internship, no work experience required, fresh graduates preferred, ISO 27001/NIST CSF/network security; posted 2026-11-26 outside window, raw older still-open check.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 28,
-      "timesSeen": null
+      "postingAgeDays": 30
     },
     {
       "id": "secops24-soc-siem-analyst-remote-linkedin-raw",
@@ -3180,8 +3601,7 @@
       "snippet": "24x7 SOC, remote, 1-3 years, rotational shifts. Splunk/Sentinel/QRadar, CrowdStrike EDR, log analysis/IR. Egypt eligibility not stated on post; verify before applying. Apply by email per post.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 31,
-      "timesSeen": null
+      "postingAgeDays": 33
     },
     {
       "id": "madar-junior-microsoft-365-engineer-workable-raw",
@@ -3196,8 +3616,7 @@
       "snippet": "Saudi digital logistics platform; 1-2 years M365/IT support, Entra ID, Exchange/SharePoint, security/compliance, DNS SPF/DKIM/DMARC. Location/workplace not shown on opened page, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 37,
-      "timesSeen": null
+      "postingAgeDays": 39
     },
     {
       "id": "zaintech-information-security-professional-workable-raw",
@@ -3212,8 +3631,7 @@
       "snippet": "2-4 years info security/SOC, ISO 27001, CEH listed, Arabic+English mandatory, CISO Office review of SOC/VA reports. Location/workplace not shown, unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 44,
-      "timesSeen": null
+      "postingAgeDays": 46
     },
     {
       "id": "bloomreach-security-compliance-analyst-greenhouse-raw",
@@ -3228,8 +3646,7 @@
       "snippet": "GRC team, audits, ISO security standards, SOC 2 exposure, virtual-first/remote. Country eligibility for Egypt not stated on page.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "lodgify-it-support-engineer-lever-raw",
@@ -3244,8 +3661,7 @@
       "snippet": "1+ year IT support/helpdesk, Windows/macOS/Linux, Jira, SSO/MDM, CrowdStrike, Fortinet/Zscaler. Remote-first but Egypt eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 15,
-      "timesSeen": null
+      "postingAgeDays": 17
     },
     {
       "id": "payter-soc-engineer-recruitee-raw",
@@ -3260,8 +3676,7 @@
       "snippet": "Build SOC, SIEM detection, GCP/Workspace, PCI evidence, on-call. Hands-on SOC/IR experience required; country eligibility not stated.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 80,
-      "timesSeen": null
+      "postingAgeDays": 82
     },
     {
       "id": "sirar-stc-soc-analyst-specialist-l1-qureos-raw",
@@ -3276,8 +3691,7 @@
       "snippet": "MSOC 1st response: monitor/analyse/respond to customer security events, categorise/prioritise/investigate/report alerts via ticketing/email, IoC checks, false-positive resolution, escalate to 2nd level. Bachelor's cybersecurity/CS/IT, CCNA Security/CompTIA/Security+, 0-1 year. Location/workplace not shown; may overlap previously tracked sirar Jeddah L1 role - verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 434,
-      "timesSeen": null
+      "postingAgeDays": 436
     },
     {
       "id": "telecom-egypt-junior-noc-engineer-linkedin-raw",
@@ -3292,8 +3706,7 @@
       "snippet": "Via LinkedIn repost: 0-2y networking/telecom, Bachelor's communications/electronics/computer engineering, CCNA required, TCP/IP/OSI/VLAN/subnetting, OSPF/BGP basics, NMS/ticketing, Cisco/Juniper CLI, 24/7 shifts. Strict residence screening (New Cairo/Shorouk/Badr/near New Administrative Capital, National ID address) and CV by email per post - eligibility depends on candidate residence; verify official channel.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "fixed-solutions-cyber-security-consultant-l1-hirebase-raw",
@@ -3308,8 +3721,7 @@
       "snippet": "Entry-level L1 consultant, Cairo, in-person/full-time, penetration testing and vulnerability assessment (web/network/mobile), findings reports; 0-2 years; OWASP Top 10/ASVS, MITRE ATT&CK. Raw: aggregator page only, no direct employer apply URL verified; posted 2026-12-02 outside 3-day window.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "help-ag-cyber-automation-intern-dubai-talentmate-raw",
@@ -3324,8 +3736,7 @@
       "snippet": "Managed Security Services cyber-automation/SOAR intern: FortiSOAR, Python, AI/ML models and APIs; CS/IS/AI degree, Python/ML familiarity. Raw: no posted date, workplace mode, duration, nationality restriction or direct employer apply route shown.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "fortinet-systems-engineer-riyadh-linkedin-raw",
@@ -3340,8 +3751,7 @@
       "snippet": "Search snippet: Fortinet Riyadh, entry level, full-time, computer/network security, ~11 days old. Raw/caution: opened page stripped description/requirements, years unverified; comparable Fortinet SecOps Systems Engineer roles require 5+ years — verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "world-business-lenders-cyber-security-analyst-remote-sponsorapply-raw",
@@ -3356,8 +3766,7 @@
       "snippet": "Entry-level, prior professional experience not required. Monitor alerts/logs, incident response support, vuln scans, endpoint/email/identity controls. Preferred Defender/Sentinel/Entra, SIEM. Fully remote, 9-6 Eastern. Confirm Egypt-based eligibility before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "lee-enterprises-junior-grc-analyst-remotenex-raw",
@@ -3372,8 +3781,7 @@
       "snippet": "Part-time developmental Junior GRC Analyst, internship/academic experience welcome, possible full-time after 90-day review. Egypt eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 12,
-      "timesSeen": null
+      "postingAgeDays": 14
     },
     {
       "id": "nextech-soc-analyst-l1-abu-dhabi-qureos-raw",
@@ -3388,8 +3796,7 @@
       "snippet": "AED 12,000-12,500/month, 24/7 rotational, only immediate joiners currently in UAE; mandatory 4G/5G + RAN experience, profiles without it not considered. Splunk/Sentinel mentioned. Flagged raw due mandatory telecom gap and immediate in-country start.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 339,
-      "timesSeen": null
+      "postingAgeDays": 341
     },
     {
       "id": "iconnect-junior-penetration-tester-dubai-jobsboard-raw",
@@ -3404,8 +3811,7 @@
       "snippet": "Junior, 1+yr pentest/lab/CTF, CEH advantage; immediate joiner based in UAE required, so relocation timing is a blocker. Unverified direct apply route.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 16,
-      "timesSeen": null
+      "postingAgeDays": 18
     },
     {
       "id": "supabase-secops-engineer-remotive-raw",
@@ -3420,8 +3826,7 @@
       "snippet": "Entry-level Product Security SecOps role: first responder for security alerts, triage/escalation, customer security inbox, Tier 1 IT/SSO/MDM. Prior technical support, IT helpdesk or junior SOC experience. Remotive says work from anywhere/hire globally, but follow-the-sun slots are NZ/Australia, Sri Lanka and US Eastern and another mirror lists 16 APAC countries, so verify Egypt eligibility on the application form before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "commerce-grc-analyst-i-remoteglide-raw",
@@ -3436,8 +3841,7 @@
       "snippet": "Early-career GRC Analyst I, 0-2 years (internships count): third-party risk questionnaires, vendor register, SOC 2/ISO 27001/PCI-DSS evidence and audit support. Salary $49,729-$73,130 described as a national range and no eligible-country list was shown, so Egypt-based eligibility is unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "tensorpass-support-specialist-afroremote-raw",
@@ -3452,8 +3856,7 @@
       "snippet": "Full-time junior (1-3 years) fully remote support specialist: answer users by email, reproduce bugs, keep help pages current; Arabic/French listed as a plus; equity mentioned, cash salary not stated; closes 2026-12-28. Board flags that Africa eligibility is not confirmed outright - check application form.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "orion-technical-support-specialist-rotational-wuzzuf-raw",
@@ -3468,8 +3871,7 @@
       "snippet": "First-line technical support across Rehab/Madinaty/Celia/Sahel/Noor; bachelor's preferred, proven IT support experience; posted 2026-12-06, outside 3-day window, unverified in full.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 18,
-      "timesSeen": null
+      "postingAgeDays": 20
     },
     {
       "id": "mts-software-technical-support-specialist-cairo-linkedin-raw",
@@ -3484,8 +3886,7 @@
       "snippet": "Fresh graduates welcome, no experience required, training provided; Abbasiya Cairo, 9-6; LinkedIn post only, apply via jobs@mts-soft.com per post.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 15,
-      "timesSeen": null
+      "postingAgeDays": 17
     },
     {
       "id": "cyber-boss-consulting-cybersecurity-analyst-remote-workpivot-raw",
@@ -3500,8 +3901,7 @@
       "snippet": "Entry-level contract, remote, $49,920-$78,855/yr. Monitor alerts/logs, vulnerability reviews, NIST 800-53/ISO 27001 compliance support, Defender/Sentinel familiarity helpful. Egypt-based eligibility NOT confirmed on page, so raw only - verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "link-datacenter-vulnerability-assessment-analyst-cairo-applyedge-raw",
@@ -3516,8 +3916,7 @@
       "snippet": "Vulnerability scanning/prioritization, patching cycles, remediation tracking, ISO 27001/PCI-DSS alignment; basic cybersecurity/networking, CVSS, Windows/Linux. Workplace type and years of experience not shown; posted 2026-12-02, outside 3-day window, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "ey-mena-early-careers-opportunities-accaglobal-raw",
@@ -3532,8 +3931,7 @@
       "snippet": "Graduates within last 18 months, technology among eligible disciplines, Consulting/Assurance/Tax/Parthenon. Wording targets MENA nationals studying abroad or recent graduates building careers across MENA; Egypt-based eligibility ambiguous and role is not cyber-specific, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 20,
-      "timesSeen": null
+      "postingAgeDays": 22
     },
     {
       "id": "vodafone-egypt-cyber-sec-front-line-tech-specialist-giza-raw",
@@ -3548,8 +3946,7 @@
       "snippet": "24/7 front-line monitoring of security systems, early alerting, basic troubleshooting and escalation; 1 year technology experience preferred. Opened page returned mostly config JSON and posted date/open status could not be confirmed, so raw only despite strong SOC fit.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "pwc-etic-sap-security-graduate-program-cairo-raw",
@@ -3564,8 +3961,7 @@
       "snippet": "Intern/Trainee graduate program snippet, older posting and snippet body appears mismatched; not opened/verified, raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 79,
-      "timesSeen": null
+      "postingAgeDays": 81
     },
     {
       "id": "accenture-security-managed-service-associate-riyadh-gulftalent-raw",
@@ -3580,8 +3976,7 @@
       "snippet": "SOC monitoring and alert triage support, but snippet requires currently enrolled final-year bachelor's student; candidate graduated June 2026, so student-eligibility gap. Raw only, older posting.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 116,
-      "timesSeen": null
+      "postingAgeDays": 118
     },
     {
       "id": "metax-soc-analyst-level-1-qatar-aconite-raw",
@@ -3596,8 +3991,7 @@
       "snippet": "SOC Analyst Level 1, 1-year contract in Qatar, LogRhythm SIEM, 24/7 shifts, ideal 2+ years cybersecurity operations, readiness for client interviews in Qatar. Third-party sourced listing, original apply route not verified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 11,
-      "timesSeen": null
+      "postingAgeDays": 13
     },
     {
       "id": "red-tic-administrateur-securite-casablanca-snpro-raw",
@@ -3612,8 +4006,7 @@
       "snippet": "Freelance Cybersecurity Administrator via RED TIC, Casablanca onsite, RSSI/SOC/CERT scope, EDR/AV/MFA/log centralization, suits 2-5 years operational security. French/freelance terms unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "cybershield-soc-cyber-incident-escalation-monitor-remote-raw",
@@ -3628,8 +4021,7 @@
       "snippet": "SOC Cyber Incident Escalation Monitor, fully remote, Egypt listed among 16 eligible countries, 1-3 years SOC/network monitoring. Aggregator listing, employer legitimacy/apply route unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 14,
-      "timesSeen": null
+      "postingAgeDays": 16
     },
     {
       "id": "pwc-etic-cybersecurity-graduate-program-cairo-drjobpro-raw",
@@ -3644,8 +4036,7 @@
       "snippet": "ETIC Cybersecurity Graduate Program, Cairo, Intern/Trainee level, posted 11 Dec 2026. Generic description; possible overlap with previously tracked PwC ETIC cybersecurity internship, so kept raw pending direct PwC verification.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 13,
-      "timesSeen": null
+      "postingAgeDays": 15
     },
     {
       "id": "ataccama-junior-security-compliance-specialist-lever-raw",
@@ -3660,8 +4051,7 @@
       "snippet": "Run customer security questionnaires/RFP responses; ISO 27001/SOC 2/NIST familiarity; ideally 1-2 years, strong graduates considered. Location/workplace and Egypt eligibility not shown on opened page, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 15,
-      "timesSeen": null
+      "postingAgeDays": 17
     },
     {
       "id": "kravet-cyber-security-help-desk-specialist-recruitee-raw",
@@ -3676,8 +4066,7 @@
       "snippet": "Help Desk Cyber Analyst: security tickets, EDR/DLP/FIM, vulnerability scans, log review; 1-2 years; $55-65k. Location/workplace not shown, Egypt eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 13,
-      "timesSeen": null
+      "postingAgeDays": 15
     },
     {
       "id": "sophos-threat-analyst-intern-ashby-raw",
@@ -3692,8 +4081,7 @@
       "snippet": "MDR Threat Analyst Intern: triage cyber threats, escalate, research IOCs. Page says remote within specified location and candidates must reside/be authorised there, but location not shown in extraction.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 13,
-      "timesSeen": null
+      "postingAgeDays": 15
     },
     {
       "id": "egs-system-administrator-intern-smartrecruiters-raw",
@@ -3708,8 +4096,7 @@
       "snippet": "Sysadmin intern: Windows Server/AD, networking, hardware/cabling, end-user support. Location/workplace not shown on opened page, eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "tabby-information-security-analyst-i-pentester-globalvc-raw",
@@ -3724,8 +4111,7 @@
       "snippet": "Structured entry point into offensive security, learning OWASP Top 10 and MITRE ATT&CK, supporting validation of security posture. Opened page showed no location, workplace type, experience band or posted date, so unverified; confirm Arab-country/remote-Egypt eligibility before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "help-ag-cybersecurity-intern-qureos-raw",
@@ -3740,8 +4126,7 @@
       "snippet": "6-month Help AG internship incl. Cyber Defence (SOC) Associate Security Analyst intern track, SIEM/EDR/NDR/TIP, graduate eligible, monthly stipend. Location, work mode and current openness not confirmed on page; published date shown is old, verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 429,
-      "timesSeen": null
+      "postingAgeDays": 431
     },
     {
       "id": "accenture-soc-intern-riyadh-coop-raw",
@@ -3756,8 +4141,7 @@
       "snippet": "SOC Intern Riyadh: SIEM/EDR alert monitoring, phishing/malware triage, Sentinel/Splunk/QRadar exposure preferred, recently completed degree accepted. KSA COOP framing and April published date mean eligibility for an Egypt-based graduate and current openness are unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 262,
-      "timesSeen": null
+      "postingAgeDays": 264
     },
     {
       "id": "axis-pay-cyber-security-engineer-soc-analyst-egypt-raw",
@@ -3772,8 +4156,7 @@
       "snippet": "Egypt, hybrid, minimum 1 year IT security handling SIEM/firewall/IPS/WAF, CEH/ECIH/CHFI or SIEM/firewall cert considered, SOC reporting and SIEM correlation rules. Page says posted 6+ months ago, so freshness/openness unconfirmed - raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "remote-chat-global-it-support-specialist-remote-raw",
@@ -3788,8 +4171,7 @@
       "snippet": "Permanent full-time remote entry-level IT support: Windows/Mac/mobile troubleshooting, network services and collaboration tools, documentation. Global technology company, full training, no country restriction stated on page — Egypt eligibility unconfirmed, verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "talentpool-junior-security-consultant-uae-raw",
@@ -3804,8 +4186,7 @@
       "snippet": "Entry-level 0-2 years, security assessments, vulnerability management, incident response support, ISO 27001/NIST, CEH a plus. No employer, city, date or workplace shown on page, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "versatile-solutions-it-ops-system-engineers-cairo-naukrigulf-raw",
@@ -3820,8 +4201,7 @@
       "snippet": "0-5 years, Cairo, system/network administration and security, published 2026-12-07 per search result; detail page rendered blank when opened, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 17,
-      "timesSeen": null
+      "postingAgeDays": 19
     },
     {
       "id": "dlp-technical-support-officer-cairo-yallashoghl-raw",
@@ -3836,8 +4216,7 @@
       "snippet": "Arabic listing dated 2026-12-15, no experience required, user technical support and troubleshooting. Aggregator listing, employer details unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 9,
-      "timesSeen": null
+      "postingAgeDays": 11
     },
     {
       "id": "ghadir-technology-technical-support-cairo-morgan-raw",
@@ -3852,8 +4231,7 @@
       "snippet": "Arabic listing published 2026-12-13, full-time Cairo technical support. Aggregator listing, requirements unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 11,
-      "timesSeen": null
+      "postingAgeDays": 13
     },
     {
       "id": "alignerr-application-security-analyst-remote-linkedin-raw",
@@ -3868,8 +4246,7 @@
       "snippet": "Hourly contract 10-40h/week, $38-60/hr, remote. Requires 2+ years application/product/software security and OWASP Top 10 - above fresh-grad level, kept raw/unverified as stretch.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 16,
-      "timesSeen": null
+      "postingAgeDays": 18
     },
     {
       "id": "alignerr-cloud-security-analyst-remote-linkedin-raw",
@@ -3884,8 +4261,7 @@
       "snippet": "Hourly contract 10-40h/week, $38-60/hr, remote, entry-level tag. Requires 2+ years hands-on production cloud (AWS/GCP/Azure IAM/networking) - stretch, kept raw.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "crossing-hurdles-cybersecurity-expert-remote-linkedin-raw",
@@ -3900,8 +4276,7 @@
       "snippet": "Short-term contract 30-40h/week, $19-25/hr, remote, associate level. Strong vuln research/AppSec, secure code review, Go/Python/Node/Rust required - experience level unclear, kept raw.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "owens-minor-junior-soc-analyst-remote-himalayas-raw",
@@ -3916,8 +4291,7 @@
       "snippet": "Entry level 0-1 year fresh graduates welcome, remote SOC triage 24x7. Himalayas shows India timezone; Egypt based eligibility unconfirmed, verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 30,
-      "timesSeen": null
+      "postingAgeDays": 32
     },
     {
       "id": "remotenex-jr-security-operations-analyst-remote-raw",
@@ -3932,8 +4306,7 @@
       "snippet": "True entry level remote SecOps, Defender alerts phishing SOC escalations. US style benefits 401K PPO suggest US eligibility; Egypt based eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 13,
-      "timesSeen": null
+      "postingAgeDays": 15
     },
     {
       "id": "deloitte-cyber-security-event-monitoring-analyst-apply-raw",
@@ -3948,8 +4321,7 @@
       "snippet": "Global SOC analyst: SIEM/EDR alert investigation, phishing, malware/network analysis, 24x7 follow-the-sun 9-hour shifts. Published 2026-12-14. Location, work mode and Egypt eligibility not shown on opened page (en_US site, limited immigration sponsorship) — verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 10,
-      "timesSeen": null
+      "postingAgeDays": 12
     },
     {
       "id": "ey-cairo-consulting-graduate-program-fy27-iagora-raw",
@@ -3964,8 +4336,7 @@
       "snippet": "iAgora summary: EY Cairo Consulting Graduate Program FY27 for recent graduates within 24 months, Arabic/English, MENA travel, nationals only. No direct EY apply page verified in this sweep — check EY careers before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "misr-technology-services-jr-info-sec-analyst-jobsboard-raw",
@@ -3980,8 +4351,7 @@
       "snippet": "Junior Information Security Analyst supports MTS Information Security and Cybersecurity posture by assisting in monitoring, analyzing and improving security controls. Posted 2026-12-13, Heliopolis. Aggregator page truncated: work mode, full requirements and direct employer apply link not visible; older Qureos version of same title/company exists, verify it is a fresh repost before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 11,
-      "timesSeen": null
+      "postingAgeDays": 13
     },
     {
       "id": "zinad-ctf-challenge-author-program-raw",
@@ -3996,8 +4366,7 @@
       "snippet": "Seeking undergrads and fresh grads to create offensive and defensive cybersecurity challenges (Crypto, Forensics, Reverse Engineering, Web, Log analysis). No location, date or work mode stated on page; cybersecurity-adjacent content role, not SOC.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "dge-trading-junior-soc-analyst-wellfound-raw",
@@ -4012,8 +4381,7 @@
       "snippet": "Junior, 0-2 years: monitor alerts, triage incidents, maintain asset/account inventories, follow up phishing reports; degree/bootcamp/self-study, networks/OS/attack patterns, logs. Egypt eligibility UNCONFIRMED: listing says remote within EU time zones with a Bulgarian employment contract, which may require EU work authorization — confirm Egypt-based eligibility before applying. Posted 2026-12-03 (outside 3-day window), apply by 31 Jan 2027.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 21,
-      "timesSeen": null
+      "postingAgeDays": 23
     },
     {
       "id": "remotewriterglobal-junior-it-support-specialist-raw",
@@ -4028,8 +4396,7 @@
       "snippet": "Entry-level, no prior experience required, full training; support requests, laptops/phones/accounts, password and security steps. Location stated as remote worldwide (US preferred). UNVERIFIED: pay only 'competitive entry-level, details on application' and employer legitimacy not confirmed — verify before sharing documents. A near-identical IT Helpdesk Support Specialist posting from the same site dated 2026-12-14 was also seen.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 11,
-      "timesSeen": null
+      "postingAgeDays": 13
     },
     {
       "id": "deloitte-intern-cyber-ai-abu-dhabi-gulftalent-raw",
@@ -4044,8 +4411,7 @@
       "snippet": "AI/emerging tech intern, Abu Dhabi, any nationality, 0-1 yrs; but centred on ML/GenAI, FastAPI/React/Node, Azure and 5-10 project portfolio - low fit for SOC profile, unverified as target role.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "infrastructure-monitoring-analyst-eye-on-glass-l1-riyadh-tanqeeb-raw",
@@ -4060,8 +4426,7 @@
       "snippet": "0-2 yrs, 24x7 infrastructure monitoring/NOC L1, Dynatrace/SolarWinds/ServiceNow, Windows/AD/networking. Employer not named on page, so raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 28,
-      "timesSeen": null
+      "postingAgeDays": 30
     },
     {
       "id": "pwc-etic-it-support-internship-cairo-linkedin-raw",
@@ -4076,8 +4441,7 @@
       "snippet": "Intern/Trainee IT support, Cairo. Job posting end date 2026-12-14 - apply today if interested. Degree/skills fields largely blank on page, hence raw.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "dawam-it-help-desk-specialist-egypt-bayt-raw",
@@ -4092,8 +4456,7 @@
       "snippet": "Bayt listing summary: implement data security rules, manage end-user equipment/inventory, troubleshoot hardware/software in Egypt. Direct job URL not extracted from listing page; verify experience/workplace before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "ceer-specialist-it-operations-riyadh-naukrigulf-raw",
@@ -4108,8 +4471,7 @@
       "snippet": "0-3 years, Riyadh. ITSM tools administration/configuration/improvement, incident/problem/change management, ITIL. Direct Naukrigulf job URL not extracted; Arab-country role, relocation from Egypt willing.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 15,
-      "timesSeen": null
+      "postingAgeDays": 17
     },
     {
       "id": "qatar-advanced-technology-help-desk-l1-doha-naukrigulf-raw",
@@ -4124,8 +4486,7 @@
       "snippet": "1-3 years, Doha. First-level technical support, incidents/service requests, ITIL. Direct job URL not extracted from Naukrigulf listing; Arab-country role.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 26,
-      "timesSeen": null
+      "postingAgeDays": 28
     },
     {
       "id": "honeywell-industrial-cybersecurity-engineer-i-dubai-raw",
@@ -4140,8 +4501,7 @@
       "snippet": "Aggregator listing: onsite Dubai, junior, 1+ years, 1-2 years cybersecurity/networking/IT; fresh graduates with strong knowledge may be considered. Direct employer apply page not verified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 34,
-      "timesSeen": null
+      "postingAgeDays": 36
     },
     {
       "id": "dxc-windows-virtualization-adfs-associate-fresh-graduate-ksa-raw",
@@ -4156,8 +4516,7 @@
       "snippet": "DXC Future Leaders graduate program KSA post lists this fresh-graduate associate role alongside Cybersecurity Associate; direct job page not opened, based-in-Saudi wording applies.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "oman-soc-analyst-l1-indeed-raw",
@@ -4172,8 +4531,7 @@
       "snippet": "Indeed Oman list shows SOC Analyst L1 suitable for 1-2 years or talented fresh graduates, in person, RO600-1000/month. Employer name and direct job URL not extracted from list page; verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "confidential-it-support-engineer-arabic-dubai-naukrigulf-raw",
@@ -4188,8 +4546,7 @@
       "snippet": "1-4 years, Arabic mandatory, device configuration and ERP support; benefits snippet mentions company visa, medical insurance, accommodation and transport. Individual Naukrigulf page rendered blank, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 42,
-      "timesSeen": null
+      "postingAgeDays": 44
     },
     {
       "id": "guc-junior-network-engineer-new-cairo-raw",
@@ -4204,8 +4561,7 @@
       "snippet": "Onsite New Cairo, junior networking, switch configuration, HPE/Aruba desirable, on-call duties; aggregator checked GUC site 2026-12-10. Direct GUC apply URL not extracted, so raw.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "2p-it-technical-support-intern-linkedin-raw",
@@ -4220,8 +4576,7 @@
       "snippet": "6-month entry-level/fresh graduate internship: helpdesk, Windows, Active Directory, Microsoft 365, networking. Opened page did not state work location/country, so eligibility unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 15,
-      "timesSeen": null
+      "postingAgeDays": 17
     },
     {
       "id": "kpmg-graduate-internship-saudi-qarera-raw",
@@ -4236,8 +4591,7 @@
       "snippet": "6-month graduate internship, degree completed, no prior full-time experience, GPA 3/4 or 4/5, fluent English/Arabic; Advisory majors include Cybersecurity/Information Security. Aggregator page, nationality/visa eligibility and date not stated - verify on KPMG careers.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "vodafone-discover-customer-excellence-2027-egypt-raw",
@@ -4252,8 +4606,7 @@
       "snippet": "12-month Discover programme, fresh graduates 2025/2026/Jan 2027; enterprise connectivity, cloud and security support. Page returned site config, details from snippet; military-service condition needs confirmation. Distinct from known Vodafone Discover Cyber Security role.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 64,
-      "timesSeen": null
+      "postingAgeDays": 66
     },
     {
       "id": "vodafone-discover-technology-it-2027-egypt-raw",
@@ -4268,8 +4621,7 @@
       "snippet": "12-month Discover IT rotations for fresh graduates 2025/2026/Jan 2027; Microsoft Entra ID, Active Directory, Exchange, Microsoft 365, Azure, Intune. Opened page unreadable beyond config; verify details and military-service condition.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "deloitte-iam-engineer-cairo-raw",
@@ -4284,8 +4636,7 @@
       "snippet": "0-3 years cybersecurity preferably identity, hybrid Cairo; IAM/PAM tools SailPoint/Saviynt/CyberArk/Okta/AD/Azure AD. Still listed but posted April 2026, stale - confirm still open.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 248,
-      "timesSeen": null
+      "postingAgeDays": 250
     },
     {
       "id": "deloitte-data-protection-engineer-cairo-raw",
@@ -4300,8 +4651,7 @@
       "snippet": "Aggregator labelled entry level; 1-3 years cybersecurity with data protection, DLP/CASB, classification, DAM, SIEM integration. No date; verify on Deloitte careers.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "deloitte-cybersecurity-engineer-cairo-gulftalent-raw",
@@ -4316,8 +4666,7 @@
       "snippet": "Full time, hybrid per listing, any nationality; opened page showed only company boilerplate, no requirements or experience level - eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "asal-technologies-soc-analyst-jordan-linkedin-raw",
@@ -4332,8 +4681,7 @@
       "snippet": "Monitor/triage alerts, investigate endpoint/firewall/auth logs, threat hunts. Welcomes 1-3 years SOC/NOC/IT security or strong graduates with lab experience. Work from any ASAL office; direct apply link only via LinkedIn shortlink, not verified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 31,
-      "timesSeen": null
+      "postingAgeDays": 33
     },
     {
       "id": "deloitte-analyste-soc-niveau-1-casablanca-linkedin-raw",
@@ -4348,8 +4696,7 @@
       "snippet": "LinkedIn similar-jobs shows Deloitte Analyste SOC Niveau 1 in Casablanca posted ~3 days ago; Joobaz Dec 1 summary lists it. Requirements/language (French likely) and direct apply URL not verified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 23,
-      "timesSeen": null
+      "postingAgeDays": 25
     },
     {
       "id": "chalhoub-associate-it-help-desk-cairo-naukrigulf-raw",
@@ -4364,8 +4711,7 @@
       "snippet": "1+ years IT support/helpdesk, head office/retail/Cairo Airport Duty Free, rotational 24/7 on-call. Page rendered empty on open, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 37,
-      "timesSeen": null
+      "postingAgeDays": 39
     },
     {
       "id": "aift-junior-mid-ai-security-analyst-vulcan-greenhouse-raw",
@@ -4380,8 +4726,7 @@
       "snippet": "0-2 years cybersecurity/AI; GCC roles: Arabic for multilingual testing and ability to deliver in country. Location/workplace and Egypt/Arab eligibility need confirmation before verified inclusion.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "forward-financing-information-security-analyst-ashby-raw",
@@ -4396,8 +4741,7 @@
       "snippet": "Information Security Analyst I, 0-2 years, alert triage CrowdStrike, MITRE ATT&CK nice-to-have. Egypt remote eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 35,
-      "timesSeen": null
+      "postingAgeDays": 37
     },
     {
       "id": "trinetix-junior-noc-engineer-workable-raw",
@@ -4412,8 +4756,7 @@
       "snippet": "1-2 years NOC/network support, TCP/IP routing/switching, CCNA nice-to-have. Workplace/location and Egypt eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 24,
-      "timesSeen": null
+      "postingAgeDays": 26
     },
     {
       "id": "everience-junior-it-administrator-smartrecruiters-raw",
@@ -4428,8 +4771,7 @@
       "snippet": "0-6 months experience, IT service desk Windows/Office 365. Location/workplace unconfirmed; foreign onsite would be excluded.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "cyber-force-soc-analyst-level-i-cairo-careers-raw",
@@ -4444,8 +4786,7 @@
       "snippet": "Careers page lists SOC Analyst Level I, entry level up to 1 year, Cairo Egypt: investigate security alerts from first signal to documented conclusion. No direct job-page apply URL extracted; apply via careers form. Distinct title from previously tracked Junior Cyber Defense Operations Analyst.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 17,
-      "timesSeen": null
+      "postingAgeDays": 19
     },
     {
       "id": "socopac-cybersecurity-incident-response-compliance-analyst-smartrecruiters-raw",
@@ -4460,8 +4801,7 @@
       "snippet": "SmartRecruiters via Jobs for Humanity, AED 0-10000 monthly, SIEM/SOC monitoring, incident response/forensics, Nessus, WAF/EDR. ATS page states no experience band, workplace type or posted date; Abu Dhabi location from aggregator mirror, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "asymmetric-research-associate-security-engineer-it-ashby-raw",
@@ -4476,8 +4816,7 @@
       "snippet": "Fully remote associate security/IT role: macOS endpoints, CrowdStrike, Google Workspace, onboarding/offboarding, SOC 2/ISO 27001 evidence. Experience via IT support/internship/coursework accepted. Egypt eligibility not stated on posting, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 30,
-      "timesSeen": null
+      "postingAgeDays": 32
     },
     {
       "id": "archirodon-junior-it-end-user-support-smartrecruiters-raw",
@@ -4492,8 +4831,7 @@
       "snippet": "First-level hardware/software/LAN helpdesk tickets, Windows infrastructure, Office 365, minimum 1 year end-user support. Location and workplace type not stated on ATS page, so unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "cib-career-opportunities-it-security-soc-hireft-raw",
@@ -4508,8 +4846,7 @@
       "snippet": "On-site full-time, posted about 1 month ago. Open tech opportunities including IT Security, Information Security Management and Security Operations Center; fresh graduates or experienced professionals invited. Specific role, experience band and direct Taleo posting not verified from aggregator page.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "ez-bank-security-operations-engineer-linkedin-raw",
@@ -4524,8 +4861,7 @@
       "snippet": "Associate level, full-time banking. Configure/maintain IDS, endpoint protection and SIEM for banking operations, monitor security tools, compliance baselines, connection approvals. Experience years and workplace type not shown on accessible page.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "ez-bank-it-security-engineer-applyedge-raw",
@@ -4540,8 +4876,7 @@
       "snippet": "FortiGate/Palo Alto firewalls, EDR, PKI, PAM, vulnerability management, SOC incident support, CBE/PCI DSS evidence. No experience band or workplace type shown; scope may exceed junior level, verify before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "soc-analyst-doha-tanqeeb-raw",
@@ -4556,8 +4891,7 @@
       "snippet": "Qatar operations SOC Analyst: monitor SIEM alerts, analyse incidents and threats. Joining timeframe 2 weeks, maximum 1 month - flag relocation timing. Company, experience, workplace type and visa/relocation not stated.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 21,
-      "timesSeen": null
+      "postingAgeDays": 23
     },
     {
       "id": "group-ib-cert-analyst-tier-1-careers-raw",
@@ -4572,8 +4906,7 @@
       "snippet": "Tier 1 CERT analyst: analytics and continuous monitoring of web resources, detection/handling of phishing, online fraud, trademark misuse; bachelor's or equivalent, network/Internet protocol understanding, English fluency, ability to work with remote teams. Page opened and verified for duties, but work location and Egypt-remote eligibility are not stated and text focuses on spreading activities in Central Asia, so kept raw pending location confirmation.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "edgeq-junior-cybersecurity-analyst-palify-raw",
@@ -4588,8 +4921,7 @@
       "snippet": "Remote security operations: monitor SIEM alerts (Splunk/Sentinel), triage, vulnerability scans, IR documentation. 0-3 years. Egypt/worldwide eligibility not stated on page - confirm before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 14,
-      "timesSeen": null
+      "postingAgeDays": 16
     },
     {
       "id": "remotelytalents-junior-cybersecurity-analyst-djinni-raw",
@@ -4604,8 +4936,7 @@
       "snippet": "Curate Python vulnerability database, review CVEs/commits/changelogs. Fully remote B2B, USD salary. No posting date or Egypt eligibility stated - confirm before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "it-security-ct-junior-cti-analyst-naukrigulf-raw",
@@ -4620,8 +4951,7 @@
       "snippet": "1-3 years, any nationality on Naukrigulf, collect/analyse multi-source threat intel, TTPs and IOCs. Naukrigulf page rendered blank and the SmartRecruiters mirror titles it Saudi National, so nationality eligibility must be confirmed before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 16,
-      "timesSeen": null
+      "postingAgeDays": 18
     },
     {
       "id": "infinites-hr-cyber-threat-monitoring-soc-dubai-naukrigulf-raw",
@@ -4636,8 +4966,7 @@
       "snippet": "0-5 years, 24x7 SOC, SIEM investigation with Sentinel/Splunk/QRadar, incident response, CEH desirable. Broad specialist band and Naukrigulf page rendered blank; verify level, end client and relocation path.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 20,
-      "timesSeen": null
+      "postingAgeDays": 22
     },
     {
       "id": "talentin-junior-cybersecurity-analyst-dubai-raw",
@@ -4652,8 +4981,7 @@
       "snippet": "Entry level recent graduates/final-year students, onsite Dubai healthcare client, alert review/escalation, vulnerability tracking, SIEM familiarity a plus. Employer unnamed and no posting date, so kept raw.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "al-ghurair-graduate-analyst-cyber-ops-dubai-raw",
@@ -4668,8 +4996,7 @@
       "snippet": "Graduate level, internship preferred not mandatory, alert monitoring, incident support, vulnerability management, ISO 27001 advantageous, any nationality. Third-party aggregator listing; verify on original employer posting before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 23,
-      "timesSeen": null
+      "postingAgeDays": 25
     },
     {
       "id": "ifza-soc-analyst-dubai-bayt-raw",
@@ -4684,8 +5011,7 @@
       "snippet": "Bayt category summary: monitor security incidents, implement measures, ensure regulatory compliance in Dubai. Individual job URL, experience level and date not exposed, so verify level is L1/junior before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "ghobash-it-help-desk-cairo-bayt-raw",
@@ -4700,8 +5026,7 @@
       "snippet": "Bayt category summary: troubleshooting systems/equipment, network security, backup software, Office 365, ITIL and SLAs in Cairo. Individual URL, experience and date not exposed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "scarlettai-soc-analyst-remote-raw",
@@ -4716,8 +5041,7 @@
       "snippet": "Junior remote SOC Analyst, 1+ years SOC/MDR/MSSP experience, Windows/Linux, AD/Entra, MITRE ATT&CK, SIEM/EDR (Splunk/Elastic/Defender), KQL/SPL a plus, approx $22k/year estimated. Employer unnamed and no country eligibility stated, so Egypt eligibility must be confirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 17,
-      "timesSeen": null
+      "postingAgeDays": 19
     },
     {
       "id": "remotenex-infosec-grc-analyst-raw",
@@ -4732,8 +5056,7 @@
       "snippet": "Fresh 2026-12-12 listing, recent graduates/young professionals, junior 1-3 years, ISO 27001/42001, HIPAA/GDPR, ISC2 CC within onboarding. Employer, country and Egypt eligibility not shown; hybrid wording suggests a specific base country.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 12,
-      "timesSeen": null
+      "postingAgeDays": 14
     },
     {
       "id": "nasuni-grc-analyst-emea-uk-raw",
@@ -4748,8 +5071,7 @@
       "snippet": "Early-career GRC, 2+ years, SOC 1/2 and ISO 27001 assessments, third-party risk, access reviews. Location given as EMEA/UK and London/EMEA remote; whether Egypt-based candidates can be hired is unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 16,
-      "timesSeen": null
+      "postingAgeDays": 18
     },
     {
       "id": "alpaca-cyber-ai-risk-analyst-emea-raw",
@@ -4764,8 +5086,7 @@
       "snippet": "Remote EMEA, 1+ years cybersecurity/GRC (internships/coursework welcome), prior GRC not required, ISO 27001/SOC 2/NIST CSF. Posted 2026-11-10, outside window; aggregator page, verify direct Alpaca apply link and Egypt eligibility.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 44,
-      "timesSeen": null
+      "postingAgeDays": 46
     },
     {
       "id": "supportyourapp-tech-support-consultant-egypt-raw",
@@ -4780,8 +5101,7 @@
       "snippet": "Fully remote talent bench explicitly targeting Egypt among other countries, email/chat tech support, C1 English, 1+ year technical support, USD pay. Talent pool with no guaranteed start; aggregator URL, find direct SupportYourApp application.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "elitejob-junior-it-support-officer-remote-raw",
@@ -4796,8 +5116,7 @@
       "snippet": "0-2 years, recent graduates encouraged, first-line remote support, Windows/macOS/Linux, Microsoft 365, ticketing, 100% remote work from anywhere. Aggregator copy with no direct apply link; verify employer legitimacy before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 16,
-      "timesSeen": null
+      "postingAgeDays": 18
     },
     {
       "id": "remotewriterglobal-junior-appsec-engineer-raw",
@@ -4812,8 +5131,7 @@
       "snippet": "Beginner-friendly fully remote AppSec role, no prior security experience, training provided, worldwide with USA preferred. Same publisher as a previously tracked IT support listing; verify legitimacy and Egypt eligibility carefully before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 13,
-      "timesSeen": null
+      "postingAgeDays": 15
     },
     {
       "id": "crossworkers-it-cybersecurity-intern-cairo-career180-raw",
@@ -4828,8 +5146,7 @@
       "snippet": "Internship for students and recent graduates: monitor IT systems and network infrastructure, cybersecurity protocols, vulnerability identification, security audits, documentation and IT support. Page shows no posting date or work mode, so verify it is still open.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "honeywell-intern-bachelors-cyber-sec-cairo-applyedge-raw",
@@ -4844,8 +5161,7 @@
       "snippet": "Cairo cybersecurity intern supporting risk assessments, vulnerability scans, security policies, audits and compliance. Aggregator page is sparse and other mirrors suggest current students are preferred, so verify eligibility for a 2026 graduate and the direct apply link.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "it-help-desk-intern-new-cairo-linkedin-raw",
@@ -4860,8 +5176,7 @@
       "snippet": "6-month onsite internship in New Cairo for students or fresh graduates: Windows, hardware and networking basics, troubleshooting, military status completed or exempted. Employer not named in the post; applications by email to a sourceqs.com address, so verify the company first.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 19,
-      "timesSeen": null
+      "postingAgeDays": 21
     },
     {
       "id": "technical-support-specialist-cairo-tanqeeb-raw",
@@ -4876,8 +5191,7 @@
       "snippet": "First-line technical support across Rehab, Madinaty, Celia, Sahel and Noor locations, rotational shifts, hardware/software/network troubleshooting and user accounts. Employer is generic and proven IT support experience is asked without a years band, so verify employer and level.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 18,
-      "timesSeen": null
+      "postingAgeDays": 20
     },
     {
       "id": "dubizzle-it-support-engineer-dubai-raw",
@@ -4892,8 +5206,7 @@
       "snippet": "Dubai IT support role, 3-6 months experience preferred, AED 4500-5000, troubleshooting, system installation, network support, MFA, firewall policies and vulnerability monitoring. Employer unnamed and immediate joining requested, so verify company, visa path and joining flexibility from Egypt.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 28,
-      "timesSeen": null
+      "postingAgeDays": 30
     },
     {
       "id": "ratpdev-jr-soc-engineer-cairo-takeoff-raw",
@@ -4908,8 +5221,7 @@
       "snippet": "Junior SOC Engineer supporting monitoring and incident response in Cairo, described as 0-3 years and suitable for 0-2 years. Listing is from August 2026 and the page renders almost no detail, so verify it is still open before applying; distinct from the previously tracked RATP GRC role.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 142,
-      "timesSeen": null
+      "postingAgeDays": 144
     },
     {
       "id": "personal-project-soc-analyst-cairo-applyedge-raw",
@@ -4924,8 +5236,7 @@
       "snippet": "Full-time onsite Cairo SOC analyst: monitor tools and dashboards, triage, threat hunting, threat intelligence, detection tuning, MITRE ATT&CK, CEH beneficial. Employer name and experience band are unclear, so verify the organisation is a real employer before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 22,
-      "timesSeen": null
+      "postingAgeDays": 24
     },
     {
       "id": "talentmate-soc-analyst-level-1-abu-dhabi-raw",
@@ -4940,8 +5251,7 @@
       "snippet": "Employer/date/workplace/years not shown. Bachelor CS/InfoSec, TCP/IP/OSI, SIEM/SOAR, Splunk/Sentinel preferred, CCNA CyberOps/CySA+ preferred; 4G/5G security operations exposure required, rotational shifts. Raw: freshness and employer unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "deloitte-intern-cyber-ksa-uae-glassdoor-raw",
@@ -4956,8 +5266,7 @@
       "snippet": "0-1 year, 3-6 month internship, fluent Arabic+English, bachelor Cyber/CS/Data Science; security operations/governance/compliance familiarity. Raw: posted date not shown, Dubai/Riyadh split unclear.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "trio-telecom-helpdesk-coordinator-egypt-linkedin-raw",
@@ -4972,8 +5281,7 @@
       "snippet": "NOC Help Desk, 0-3 years fresh graduates welcome, monitor network alarms, fault analysis, WO/TT, SLA escalation, 12-hour shifts, CCNA a plus; communication engineering and 2G/3G/LTE knowledge asked. Apply jobs@trio-telecom.com per post.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 20,
-      "timesSeen": null
+      "postingAgeDays": 22
     },
     {
       "id": "pwc-cybersecurity-new-grad-iam-cairo-simplify-raw",
@@ -4988,8 +5296,7 @@
       "snippet": "In-person Cairo, typically 0-4 years, IAM/Entra ID/Active Directory/SSO/MFA, prior IAM not required; page said confirmed live in last 24 hours when checked. Raw: older posting, distinct from tracked PwC ETIC roles.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 58,
-      "timesSeen": null
+      "postingAgeDays": 60
     },
     {
       "id": "gulf-air-analyst-cyber-security-bahrain-recruitarabia-raw",
@@ -5004,8 +5311,7 @@
       "snippet": "Junior/associate, 0-2 years, Defender XDR/Sentinel, Nessus/Qualys, cloud security; Bahrain HQ. Page lists closing 25 Nov 2026 yet also days-left counter, so availability unverified - raw only.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 31,
-      "timesSeen": null
+      "postingAgeDays": 33
     },
     {
       "id": "cybrella-tier-1-junior-soc-analyst-raw",
@@ -5020,8 +5326,7 @@
       "snippet": "0-2 years, SIEM monitoring/log analysis, Splunk/QRadar bonus, CEH preferred, 24/7 shifts. Raw: location/workplace/remote eligibility and posted date not stated on page, cannot verify Egypt/Arab eligibility.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "it-valley-junior-network-implementation-engineer-linkedin-raw",
@@ -5036,8 +5341,7 @@
       "snippet": "0-2 years, fresh graduates welcome, CCNA, TCP/IP/VLAN/routing-switching, Cisco/Huawei, cabling/fiber; post shown as 4d old on company page, apply jobs@itvalley.net per post. Raw: company-page post, no standalone job page/date.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "remote-writer-global-it-support-specialist-raw",
@@ -5052,8 +5356,7 @@
       "snippet": "Entry level, no experience necessary, worldwide remote wording includes Egypt but US preferred. Raw low-confidence: thin listing, pay/terms only on application, legitimacy uncorroborated.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 12,
-      "timesSeen": null
+      "postingAgeDays": 14
     },
     {
       "id": "accenture-soc-analyst-l1-kuwait-thejob-raw",
@@ -5068,8 +5371,7 @@
       "snippet": "Early-career SOC role, 24x7 monitoring, SIEM/SOAR/EDR triage, 1-3 years, CEH/SC-200 advantage. Body text describes the role as L1/L2 and another mirror says closed, so status and level need confirming before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 26,
-      "timesSeen": null
+      "postingAgeDays": 28
     },
     {
       "id": "tanqeeb-soc-analyst-level-1-rabat-raw",
@@ -5084,8 +5386,7 @@
       "snippet": "SIEM monitoring with QRadar, LogRhythm and Splunk, MITRE ATT&CK, 1-3 years, CEH desired. Company not shown on page and fluent French plus English is required, so kept as raw.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 28,
-      "timesSeen": null
+      "postingAgeDays": 30
     },
     {
       "id": "talentmate-associate-security-analyst-dubai-raw",
@@ -5100,8 +5401,7 @@
       "snippet": "Entry-level Dubai SOC/SIEM triage role, fresh graduates eligible, Sentinel/Defender, Linux, Wireshark and ISO 27001 preferred, Arabic an advantage. Employer unnamed on Talentmate and no posting date shown, so verify employer and visa path before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "stc-tier-1-soc-analyst-riyadh-theelitejob-raw",
@@ -5116,8 +5416,7 @@
       "snippet": "Aggregator listing dated 2026-12-12 claiming STC Enterprise Cyber Defense Tier 1 SOC in Riyadh, onsite, QRadar/Splunk, SAR 14,000-22,000. No experience requirements and no direct STC apply link shown; verify on official STC careers before trusting.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 12,
-      "timesSeen": null
+      "postingAgeDays": 14
     },
     {
       "id": "underdefense-soc-analyst-l1-remote-raw",
@@ -5132,8 +5431,7 @@
       "snippet": "Remote/office 24/7 SOC L1, Splunk/Sentinel/Elastic familiarity, practical SOC experience, no years minimum and no country restriction stated. Mirror said posted about 6 days before 2026-12-12; Egypt eligibility not explicitly confirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "cxperts-it-help-desk-cairo-linkedin-raw",
@@ -5148,8 +5446,7 @@
       "snippet": "0-1 year IT Help Desk, Mall El Boustan Downtown Cairo, rotational/overnight shifts, salary stated as 11K in post. Published 2026-12-04, just outside the 3-day window; apply by email per post.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 20,
-      "timesSeen": null
+      "postingAgeDays": 22
     },
     {
       "id": "barq-systems-soc-analyst-tier-1-linkedin-raw",
@@ -5164,8 +5461,7 @@
       "snippet": "SOC Analyst Tier 1 at BARQ Systems, Cairo jobs hashtag, published 2026-11-24. Post page rendered only title and date; experience and workplace unverified, application shortlink not resolved.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 30,
-      "timesSeen": null
+      "postingAgeDays": 32
     },
     {
       "id": "mednet-egypt-junior-cyber-security-officer-bayt-raw",
@@ -5180,8 +5476,7 @@
       "snippet": "Junior officer monitoring security incidents, assisting security deployment and audits; foundational IT security and networking. Individual job URL not exposed on Bayt category page; experience and date unverified.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "cyber-force-junior-cyber-defense-analyst-glassdoor-raw",
@@ -5196,8 +5491,7 @@
       "snippet": "Hybrid Cairo, 0-1 year SOC/cyber defense, labs and CTFs count, one cert required. A mirror marked the role expired with an April 2026 date, so live status is doubtful.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "odyssey-cybersecurity-analyst-soc-l1-qureos-raw",
@@ -5212,8 +5506,7 @@
       "snippet": "Entry-level L1 SIEM triage, 24/7 shifts, Egypt. Published 2025-10-30, well outside the window and likely stale.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 420,
-      "timesSeen": null
+      "postingAgeDays": 422
     },
     {
       "id": "tis-soc-analyst-l1-bayt-raw",
@@ -5228,8 +5521,7 @@
       "snippet": "Cairo SOC L1 for a Riyadh-based provider, 1 year IT/Security operations, SIEM/SOAR/EDR knowledge, rotational shifts. Page metadata dated 2025-12-10, stale despite still being listed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 379,
-      "timesSeen": null
+      "postingAgeDays": 381
     },
     {
       "id": "migrationit-soc-analyst-builtin-raw",
@@ -5244,8 +5536,7 @@
       "snippet": "In-office Cairo SOC analyst labelled junior but asking at least 2 years information security; host triage and malware analysis. Borderline stretch, end client unnamed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 36,
-      "timesSeen": null
+      "postingAgeDays": 38
     },
     {
       "id": "altovita-infosec-analyst-himalayas-raw",
@@ -5260,8 +5551,7 @@
       "snippet": "Fully remote multi-country team, ISO 27001, SOC 2 and GDPR support, no years minimum stated. Page did not explicitly confirm worldwide, EMEA or Egypt eligibility.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 35,
-      "timesSeen": null
+      "postingAgeDays": 37
     },
     {
       "id": "chainguard-grc-analyst-emea-joblaze-raw",
@@ -5276,8 +5566,7 @@
       "snippet": "Junior GRC, fully remote EMEA, 2+ years information security, SOC 2 and ISO 27001, GBP salary band suggests possible UK hiring entity; Egypt eligibility unconfirmed.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 57,
-      "timesSeen": null
+      "postingAgeDays": 59
     },
     {
       "id": "gruve-soc-analyst-l1-defender-jobzyl-raw",
@@ -5292,8 +5581,7 @@
       "snippet": "Remote junior L1 Defender triage, 1-3 years. Aggregator page states no country eligibility and no direct apply URL.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "sirar-stc-soc-l1-jeddah-qureos-raw",
@@ -5308,8 +5596,7 @@
       "snippet": "0-1 year MSOC first-response triage, CCNA Security or Security+; excellent fit but published 2026-03-10, likely stale.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 289,
-      "timesSeen": null
+      "postingAgeDays": 291
     },
     {
       "id": "ctm360-entry-cyber-threat-analyst-smartrecruiters-raw",
@@ -5324,8 +5611,7 @@
       "snippet": "Fresh graduate or maximum 1 year, OSINT threat triage. Page states candidate must be located in Bahrain, a major eligibility gap from Cairo.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": null,
-      "timesSeen": null
+      "postingAgeDays": null
     },
     {
       "id": "vam-systems-soc-analyst-doha-builtin-raw",
@@ -5340,8 +5626,7 @@
       "snippet": "Entry-level in-office SIEM monitoring in Doha, very sparse requirements, join within 2 weeks to 1 month. Verify source and visa path before applying.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 29,
-      "timesSeen": null
+      "postingAgeDays": 31
     },
     {
       "id": "jari-solutions-it-support-trainee-alion-raw",
@@ -5356,8 +5641,7 @@
       "snippet": "Fresh graduates encouraged, no experience required, CCNA preferred, Arabic and English. KSA relocation with no sponsorship stated.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 26,
-      "timesSeen": null
+      "postingAgeDays": 28
     },
     {
       "id": "premier-egypt-noc-engineer-techjunction-raw",
@@ -5372,8 +5656,7 @@
       "snippet": "1+ years NOC monitoring, TCP/IP, DNS, routing and switching, CCNA nice to have, alert triage and escalation.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 28,
-      "timesSeen": null
+      "postingAgeDays": 30
     },
     {
       "id": "pwc-etic-cyber-grc-graduate-openedcareer-raw",
@@ -5388,8 +5671,7 @@
       "snippet": "Intern/trainee graduate program, prior cyber experience not required, ISO 27001 and NIST exposure. Posted 2026-10-06 with a long posting window.",
       "missingVerification": "",
       "eligibilityNote": "",
-      "postingAgeDays": 79,
-      "timesSeen": null
+      "postingAgeDays": 81
     }
   ]
 }
